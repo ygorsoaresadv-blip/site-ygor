@@ -9,7 +9,7 @@
 import { readdir, readFile, writeFile, mkdir, rm } from "node:fs/promises";
 
 const SITE = "https://ygor.blog";
-const VERSAO = "20261115";
+const VERSAO = "20270103";
 const TEMAS = ["Rescisão", "Jornada", "Vínculo", "Salário", "Saúde e segurança", "Processo", "Categorias", "Além do trabalho"];
 const TEMA_PADRAO = "Direito do Trabalho";
 
@@ -82,10 +82,10 @@ const parte = (nome, prefixo) => partes[nome].replaceAll("{{raiz}}", prefixo).re
 function cardHtml(p, { prefixo = "", compacto = false, extra = "" } = {}) {
   const resumo = !compacto && p.resumo ? `\n  <p class="card__resumo">${esc(resumir(p.resumo, 150))}</p>` : "";
   const rodape = compacto ? "" : `\n  <span class="card__rodape"><span>${dataCurta(p.data)} · ${p.minutos} min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>`;
-  const foto = !compacto && p.imagem ? `\n  <span class="card__foto"><img src="${esc(caminho(p.imagem, prefixo))}" alt="" loading="lazy" decoding="async"></span>` : "";
+  const foto = ""; // capas não aparecem no site (só na prévia de compartilhamento, og:image)
   return `<a class="card${compacto ? " card--compacto" : ""}${extra}" href="${prefixo}${p.url}">${foto}
   <span class="card__tag">${esc(p.tema)}</span>
-  <h3 class="card__titulo">${esc(p.titulo)}</h3>${resumo}${rodape}
+  <h3 class="card__titulo${p.titulo.length > 62 ? " card__titulo--longo" : ""}">${esc(p.titulo)}</h3>${resumo}${rodape}
 </a>`;
 }
 
@@ -118,7 +118,7 @@ for (const p of posts) {
     descricao: esc(resumir(p.resumo || p.titulo, 160)),
     canonica,
     ogImagem: esc(absoluta(p.imagem || "assets/img/ygor-hero.jpg")),
-    capa: p.imagem ? `<figure class="artigo__capa"><img src="${esc(caminho(p.imagem, "../"))}" alt="" decoding="async"></figure>` : "",
+    capa: "",
     data: p.data,
     dataExtenso: dataExtenso(p.data),
     tema: esc(p.tema),
@@ -156,7 +156,7 @@ home = trocar(home, "gerado:destaque", `<a class="tile tile--branco destaque rev
     ${destaque.resumo ? `<p class="lead">${esc(resumir(destaque.resumo, 200))}</p>` : ""}
     <span class="destaque__rodape"><span>${dataCurta(destaque.data)} · ${destaque.minutos} min de leitura</span><span class="mais">Ler artigo <span class="chev" aria-hidden="true">›</span></span></span>
   </div>
-  <div class="destaque__arte" aria-hidden="true">${destaque.imagem ? `<img src="${esc(caminho(destaque.imagem, ""))}" alt="" decoding="async">` : "<span>§</span>"}</div>
+  <div class="destaque__arte" aria-hidden="true"><img class="destaque__pinheiro" src="assets/img/marca/pinheiro-dourado.webp" alt="" decoding="async"></div>
 </a>`);
 home = trocar(home, "gerado:chips", [`<button type="button" class="chip" data-tema="" aria-pressed="true">Todos</button>`,
   ...temasUsados.map(t => `<button type="button" class="chip" data-tema="${esc(t)}" aria-pressed="false">${esc(t)}</button>`)].join("\n"));

@@ -13,41 +13,48 @@
 <meta property="og:description" content="Artigos sobre Direito do Trabalho, sem juridiquês.">
 <meta property="og:url" content="https://ygor.blog/">
 <meta property="og:image" content="https://ygor.blog/assets/img/ygor-hero.jpg">
-<meta name="theme-color" content="#fbfaf7">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230f3527'/%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-size='60' fill='%23a9852f' text-anchor='middle'%3E%C2%A7%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F6F1E6">
+<link rel="icon" type="image/png" href="assets/img/marca/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/img/marca/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Ygor Soares · Artigos" href="feed.xml">
-<link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/ygor-hero.webp" type="image/webp">
 <link rel="stylesheet" href="assets/css/fonts.css">
-<link rel="stylesheet" href="assets/css/site.css?v=20261115">
+<link rel="stylesheet" href="assets/css/site.css?v=20270103">
 <script>document.documentElement.classList.add('js');</script>
 <style>
   .wrap--tiles{display:flex;flex-direction:column;gap:clamp(12px,1.7vw,24px)}
 
   /* ---------- Capa: título do blog + foto ---------- */
-  .capa{margin-top:clamp(12px,1.7vw,24px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(28px,4.4vw,72px);padding:clamp(28px,4.4vw,64px) clamp(28px,4.4vw,64px) clamp(28px,4.4vw,64px) clamp(28px,5.6vw,88px)}
+  .capa{position:relative;isolation:isolate;margin-top:clamp(12px,1.7vw,24px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(28px,4.4vw,72px);padding:clamp(28px,4.4vw,64px) clamp(28px,4.4vw,64px) clamp(28px,4.4vw,64px) clamp(28px,5.6vw,88px)}
+  .capa::before{content:"";position:absolute;z-index:-1;left:-90px;bottom:-70px;width:min(560px,60%);aspect-ratio:404/487;background:url("assets/img/marca/pinheiro-dourado.webp") center/contain no-repeat;opacity:.07;pointer-events:none}
   .capa__texto{display:flex;flex-direction:column;align-items:flex-start}
-  .capa .eyebrow{font-size:clamp(15px,1.3vw,19px);margin-bottom:clamp(12px,1.2vw,18px)}
-  .capa .h1{font-size:clamp(46px,5.5vw,88px);margin-bottom:clamp(18px,1.9vw,28px)}
+  .capa__filete{width:120px;height:1px;background:var(--dourado);margin-bottom:clamp(20px,2vw,28px)}
+  .capa .eyebrow{margin-bottom:clamp(16px,1.6vw,24px)}
+  .capa__texto{container-type:inline-size}
+  .capa .nowrap{white-space:nowrap}
+  .capa .h1{font-size:min(clamp(50px,6.4vw,104px),16.8cqi);line-height:.98;margin-bottom:clamp(22px,2.2vw,32px)}
   .capa .lead{max-width:30em;font-size:clamp(18px,1.5vw,21px);margin-bottom:clamp(28px,2.8vw,40px)}
   .capa__meta{margin-top:18px;font-size:14px;color:var(--claro-3);font-variant-numeric:tabular-nums;text-align:left}
-  .capa__lado{display:flex;flex-direction:column;gap:12px;width:100%;max-width:500px;justify-self:end}
-  .capa__foto{aspect-ratio:4/5;border-radius:clamp(20px,2vw,26px);overflow:hidden;background:var(--verde-noite-2)}
-  .capa__foto img{width:100%;height:100%;object-fit:cover;object-position:60% 0}
-  .capa__redes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .capa__lado{display:flex;flex-direction:column;gap:16px;width:100%;max-width:460px;justify-self:end;padding-top:12px}
+  .capa__foto{position:relative;aspect-ratio:1/1;border-radius:22px;outline:1px solid var(--dourado);outline-offset:10px;overflow:hidden;background:var(--verde-noite)}
+  .capa__foto img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+  .capa__redes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
   .capa__redes .rede{padding-inline:12px}
 
   /* ---------- Artigo mais recente ---------- */
   .destaque{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);min-height:380px;color:var(--ink);transition:transform .35s var(--ease-out)}
   .destaque__texto{padding:clamp(28px,4.4vw,64px) clamp(28px,4.4vw,64px) clamp(28px,4.4vw,64px) clamp(28px,5.6vw,88px);display:flex;flex-direction:column;justify-content:center;gap:16px}
   .destaque__texto .lead{max-width:52ch}
+  main .destaque .h2{text-align:left;text-wrap:balance}
   .destaque__rodape{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;margin-top:8px;font-size:15px;color:var(--muted)}
-  .destaque__arte{position:relative;display:flex;align-items:center;justify-content:center;background:var(--tile);overflow:hidden}
+  .destaque__arte{position:relative;display:flex;align-items:center;justify-content:center;background:var(--verde-imperial);overflow:hidden}
+  .destaque__arte img.destaque__pinheiro{position:static;width:auto;height:72%;max-height:300px;object-fit:contain;transition:transform .8s var(--ease-out)}
   .destaque__arte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .destaque__arte span{font-family:var(--serif);font-style:normal;font-size:clamp(160px,18vw,260px);line-height:1;color:var(--ouro);opacity:.5;transition:transform .6s var(--ease-out)}
   @media (hover:hover) and (pointer:fine){
-    .destaque:hover{transform:translateY(-4px)}
-    .destaque:hover .destaque__arte img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .destaque:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px var(--dourado)}
+    .destaque:hover .destaque__pinheiro{transform:scale(1.04)}
   .destaque__arte span{transform:scale(1.04) rotate(-3deg)}
     .destaque:hover .chev{transform:translateX(3px)}
   }
@@ -63,7 +70,7 @@
   @media (max-width:900px){
     .capa{grid-template-columns:minmax(0,1fr);padding:32px 24px 24px}
     .capa__lado{max-width:none;justify-self:stretch}
-    .capa__foto{aspect-ratio:1/1.12}
+    .capa__foto{aspect-ratio:1/1}
     .destaque{grid-template-columns:minmax(0,1fr);min-height:0}
     .destaque__texto{padding:28px 24px 32px}
     .destaque__arte{order:-1;min-height:150px}
@@ -88,10 +95,11 @@
 <!-- parte:nav -->
 <header class="nav">
   <div class="wrap nav__inner">
-    <a href="index.html" class="logo" aria-label="Ygor Soares, início"><span class="logo__s" aria-hidden="true">§</span>Ygor Soares</a>
+    <a href="index.html" class="logo" aria-label="Ygor Soares, início"><img class="logo__emblema" src="assets/img/marca/emblema-verde.webp" alt="" width="300" height="420"><span class="logo__nome"><span class="logo__texto">Ygor Soares</span><span class="logo__desc">Direito do Trabalho</span></span></a>
     <div class="nav__lado">
       <nav class="nav__links nav__links--fixo" aria-label="Principal">
         <a href="index.html#artigos">Artigos</a>
+        <a href="calculadora.html">Calculadora</a>
       </nav>
       <div class="nav__redes">
         <a href="https://www.instagram.com/ygorsoares_bjj/" target="_blank" rel="noopener" aria-label="Instagram de Ygor Soares"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
@@ -108,7 +116,8 @@
     <section class="tile tile--escuro on-dark capa" aria-labelledby="capa-titulo">
       <div class="capa__texto surgir">
         <p class="eyebrow">Blog de Direito do Trabalho</p>
-        <h1 id="capa-titulo" class="h1">Seus direitos,<br> sem juridiquês.</h1>
+        <h1 id="capa-titulo" class="h1"><span class="nowrap">Seus direitos,</span><br> <span class="nowrap">sem juridiquês.</span></h1>
+        <span class="capa__filete" aria-hidden="true"></span>
         <p class="lead">Artigos para quem trabalha entender o que a lei garante, o que os tribunais vêm decidindo e o que isso muda na prática.</p>
         <a class="btn btn--claro btn--lg" href="#artigos">Ler os artigos</a>
         <!-- gerado:meta -->
@@ -119,7 +128,7 @@
         <div class="capa__foto">
           <picture>
             <source srcset="assets/img/ygor-hero.webp" type="image/webp">
-            <img src="assets/img/ygor-hero.jpg" alt="Ygor Soares de terno e gravata" width="720" height="1020" decoding="async" fetchpriority="high">
+            <img src="assets/img/ygor-hero.jpg" alt="Ygor Soares de terno escuro, camisa branca e gravata cinza" width="1122" height="1402" decoding="async" fetchpriority="high">
           </picture>
         </div>
         <div class="capa__redes">
@@ -140,7 +149,7 @@
     <p class="lead">O Decreto 13.173/2026 regulamenta o fim da escala 6x1: turnos de revezamento, 12x36 e novos divisores 210 e 200 da hora extra, artigo por artigo.</p>
     <span class="destaque__rodape"><span>21 de nov. de 2026 · 13 min de leitura</span><span class="mais">Ler artigo <span class="chev" aria-hidden="true">›</span></span></span>
   </div>
-  <div class="destaque__arte" aria-hidden="true"><span>§</span></div>
+  <div class="destaque__arte" aria-hidden="true"><img class="destaque__pinheiro" src="assets/img/marca/pinheiro-dourado.webp" alt="" decoding="async"></div>
 </a>
 <!-- /gerado:destaque -->
     </section>
@@ -178,14 +187,12 @@
   <span class="card__rodape"><span>21 de nov. de 2026 · 13 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
 <a data-tema="Rescisão" data-busca="demitir aposentado e discriminacao? caso casa da moeda o tst decidiu que demitir 212 empregados por ja serem aposentados e discriminacao etaria e manteve r$ 10 milhoes de dano moral coletivo. rescisao demissao de aposentado dispensa discriminatoria etarismo discriminacao por idade casa da moeda tst sdi-1 dano moral coletivo lei 9.029/1995 dispensa em massa aposentadoria e contrato de trabalho reintegracao estatuto da pessoa idosa direito do trabalho adi 1721" style="--d:80ms" class="card reveal" href="artigos/demitir-aposentado-e-discriminacao-caso-casa-da-moeda.html">
-  <span class="card__foto"><img src="/assets/img/uploads/capa-aposentado-casa-da-moeda2.png" alt="" loading="lazy" decoding="async"></span>
   <span class="card__tag">Rescisão</span>
   <h3 class="card__titulo">Demitir Aposentado é Discriminação? Caso Casa da Moeda</h3>
   <p class="card__resumo">O TST decidiu que demitir 212 empregados por já serem aposentados é discriminação etária e manteve R$ 10 milhões de dano moral coletivo.</p>
   <span class="card__rodape"><span>17 de nov. de 2026 · 15 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
 <a data-tema="Além do trabalho" data-busca="construi no terreno da sogra: tenho direito a indenizacao? construiu em terreno alheio? veja o que o codigo civil diz sobre acessao, benfeitorias, boa-fe, indenizacao, retencao e a aquisicao do solo. alem do trabalho construcao em terreno alheio construi no terreno da sogra acessao benfeitorias indenizacao por benfeitorias direito de retencao artigo 1.255 codigo civil boa-fe comodato direito de superficie usucapiao enriquecimento sem causa direito civil direito de propriedade posse de boa-fe" style="--d:160ms" class="card reveal" href="artigos/construi-no-terreno-da-sogra-tenho-direito-a-indenizacao.html">
-  <span class="card__foto"><img src="/assets/img/uploads/capa-terreno-da-sogra-selection.png" alt="" loading="lazy" decoding="async"></span>
   <span class="card__tag">Além do trabalho</span>
   <h3 class="card__titulo">Construí no Terreno da Sogra: Tenho Direito a Indenização?</h3>
   <p class="card__resumo">Construiu em terreno alheio? Veja o que o Código Civil diz sobre acessão, benfeitorias, boa-fé, indenização, retenção e a aquisição do solo.</p>
@@ -247,7 +254,7 @@
 </a>
 <a data-tema="Saúde e segurança" data-busca="freio com defeito e ordem para seguir viagem: tst reconhece dano tst condena transportadora apos motorista avisar sobre freio com defeito e ser mandado seguir viagem. entenda por que o dano moral existe mesmo sem acidente. saude e seguranca dano moral motorista de caminhao defeito no freio tst exposicao a risco seguranca do trabalho artigo 157 clt transportadora direito do trabalho responsabilidade do empregador sexta turma tst indenizacao trabalhista" style="--d:0ms" class="card reveal" href="artigos/freio-com-defeito-e-ordem-para-seguir-viagem-tst-reconhece-dano.html">
   <span class="card__tag">Saúde e segurança</span>
-  <h3 class="card__titulo">Freio com Defeito e Ordem para Seguir Viagem: TST Reconhece Dano</h3>
+  <h3 class="card__titulo card__titulo--longo">Freio com Defeito e Ordem para Seguir Viagem: TST Reconhece Dano</h3>
   <p class="card__resumo">TST condena transportadora após motorista avisar sobre freio com defeito e ser mandado seguir viagem. Entenda por que o dano moral existe mesmo sem…</p>
   <span class="card__rodape"><span>7 de set. de 2026 · 7 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
@@ -295,19 +302,19 @@
 </a>
 <a data-tema="Além do trabalho" data-busca="heranca pode ser dividida desigualmente? entenda a decisao do stj stj decide que herdeiros maiores e capazes podem partilhar bens em partes desiguais, desde que haja acordo e cessao de direitos formalizada. alem do trabalho heranca partilha desigual stj quinhoes hereditarios cessao de direitos hereditarios inventario artigo 2015 codigo civil artigo 2017 codigo civil itcmd direito das sucessoes renuncia de heranca nancy andrighi" style="--d:160ms" class="card reveal" href="artigos/heranca-pode-ser-dividida-desigualmente-entenda-a-decisao-do-stj.html">
   <span class="card__tag">Além do trabalho</span>
-  <h3 class="card__titulo">Herança Pode Ser Dividida Desigualmente? Entenda a Decisão do STJ</h3>
+  <h3 class="card__titulo card__titulo--longo">Herança Pode Ser Dividida Desigualmente? Entenda a Decisão do STJ</h3>
   <p class="card__resumo">STJ decide que herdeiros maiores e capazes podem partilhar bens em partes desiguais, desde que haja acordo e cessão de direitos formalizada.</p>
   <span class="card__rodape"><span>31 de jul. de 2026 · 7 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
 <a data-tema="Saúde e segurança" data-busca="estabilidade apos acidente de trabalho: como funciona na pratica entenda a estabilidade acidentaria de 12 meses, os requisitos do artigo 118 da lei 8.213/91 e como o tema 125 do tst ampliou esse direito. saude e seguranca estabilidade acidentaria artigo 118 lei 8213 sumula 378 tst tema 125 tst auxilio-doenca acidentario b91 nexo causal doenca ocupacional reintegracao ao emprego indenizacao substitutiva cat direito do trabalho" style="--d:0ms" class="card reveal" href="artigos/estabilidade-apos-acidente-de-trabalho-como-funciona-na-pratica.html">
   <span class="card__tag">Saúde e segurança</span>
-  <h3 class="card__titulo">Estabilidade Após Acidente de Trabalho: Como Funciona na Prática</h3>
+  <h3 class="card__titulo card__titulo--longo">Estabilidade Após Acidente de Trabalho: Como Funciona na Prática</h3>
   <p class="card__resumo">Entenda a estabilidade acidentária de 12 meses, os requisitos do artigo 118 da Lei 8.213/91 e como o Tema 125 do TST ampliou esse direito.</p>
   <span class="card__rodape"><span>30 de jul. de 2026 · 7 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
 <a data-tema="Rescisão" data-busca="nao pagar adicional de insalubridade pode gerar rescisao indireta tst decide que a supressao do adicional de insalubridade configura falta grave e autoriza rescisao indireta. entenda o caso e seus direitos. rescisao rescisao indireta adicional de insalubridade artigo 483 clt tst falta grave patronal agentes biologicos direitos trabalhistas banco de horas irregular verbas rescisorias trt-18 direito do trabalho jurisprudencia trabalhista" style="--d:80ms" class="card reveal" href="artigos/nao-pagar-adicional-de-insalubridade-pode-gerar-rescisao-indireta.html">
   <span class="card__tag">Rescisão</span>
-  <h3 class="card__titulo">Não Pagar Adicional de Insalubridade Pode Gerar Rescisão Indireta</h3>
+  <h3 class="card__titulo card__titulo--longo">Não Pagar Adicional de Insalubridade Pode Gerar Rescisão Indireta</h3>
   <p class="card__resumo">TST decide que a supressão do adicional de insalubridade configura falta grave e autoriza rescisão indireta. Entenda o caso e seus direitos.</p>
   <span class="card__rodape"><span>28 de jul. de 2026 · 6 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
@@ -319,7 +326,7 @@
 </a>
 <a data-tema="Categorias" data-busca="piso da enfermagem: diferencas salariais e divisor 220 na 12x36 entenda como calcular diferencas salariais do piso da enfermagem, os reflexos devidos e por que o divisor 220 se aplica a escala 12x36. categorias piso salarial enfermagem lei 14434/2022 artigo 15-a lei 7498 diferencas salariais enfermagem divisor 220 escala 12x36 tecnico de enfermagem auxiliar de enfermagem reflexos salariais fgts multa 40 direito do trabalho cebas sus" style="--d:0ms" class="card reveal" href="artigos/piso-da-enfermagem-diferencas-salariais-e-divisor-220-na-12x36.html">
   <span class="card__tag">Categorias</span>
-  <h3 class="card__titulo">Piso da Enfermagem: Diferenças Salariais e Divisor 220 na 12x36</h3>
+  <h3 class="card__titulo card__titulo--longo">Piso da Enfermagem: Diferenças Salariais e Divisor 220 na 12x36</h3>
   <p class="card__resumo">Entenda como calcular diferenças salariais do piso da enfermagem, os reflexos devidos e por que o divisor 220 se aplica à escala 12x36.</p>
   <span class="card__rodape"><span>23 de jul. de 2026 · 5 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
@@ -343,13 +350,13 @@
 </a>
 <a data-tema="Vínculo" data-busca="influenciador digital tem vinculo de emprego? entenda a subordinacao subordinacao algoritmica, criativa e estrutural: entenda como o influenciador digital pode ter direito a vinculo empregaticio. vinculo direito do trabalho influenciador digital vinculo empregaticio subordinacao algoritmica subordinacao criativa subordinacao estrutural lei 15.325/2026 profissional multimidia pejotizacao principio da alteridade principio da primazia da realidade clt artigo 2º clt artigo 3º criador de conteudo direitos trabalhistas marketing de influencia" style="--d:80ms" class="card reveal" href="artigos/influenciador-digital-tem-vinculo-de-emprego-entenda-a-subordinacao.html">
   <span class="card__tag">Vínculo</span>
-  <h3 class="card__titulo">Influenciador Digital Tem Vínculo de Emprego? Entenda a Subordinação</h3>
+  <h3 class="card__titulo card__titulo--longo">Influenciador Digital Tem Vínculo de Emprego? Entenda a Subordinação</h3>
   <p class="card__resumo">Subordinação algorítmica, criativa e estrutural: entenda como o influenciador digital pode ter direito a vínculo empregatício.</p>
   <span class="card__rodape"><span>17 de jul. de 2026 · 7 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
 <a data-tema="Saúde e segurança" data-busca="sofri violencia domestica e precisei me afastar do trabalho: tenho direito a receber salario? o stf decidiu que mulheres afastadas do trabalho por violencia domestica tem direito a receber salario ou auxilio. entenda como funciona. saude e seguranca violencia domestica direitos trabalhistas lei maria da penha afastamento trabalho mulheres vitimas inss medida protetiva direitos da mulher stf advogado trabalhista orientacao gratuita protecao da mulher" style="--d:160ms" class="card reveal" href="artigos/sofri-violencia-domestica-e-precisei-me-afastar-do-trabalho-tenho-direito-a-receber-salario.html">
   <span class="card__tag">Saúde e segurança</span>
-  <h3 class="card__titulo">Sofri violência doméstica e precisei me afastar do trabalho: tenho direito a receber salário?</h3>
+  <h3 class="card__titulo card__titulo--longo">Sofri violência doméstica e precisei me afastar do trabalho: tenho direito a receber salário?</h3>
   <p class="card__resumo">O STF decidiu que mulheres afastadas do trabalho por violência doméstica têm direito a receber salário ou auxílio. Entenda como funciona.</p>
   <span class="card__rodape"><span>13 de jul. de 2026 · 3 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
@@ -367,13 +374,13 @@
 </a>
 <a data-tema="Vínculo" data-busca="fui contratado como mei mas trabalho como empregado: quais sao os meus direitos? fui contratado como mei mas trabalho como empregado: quais sao os meus direitos?  cada vez mais trabalhadores relatam a mesma situacao: a empresa oferece o emprego, mas coloca uma condicao, voce precisa abrir um cnpj. as vezes e um mei, as vezes uma empresa simples. o contrato e assinado como &quot;prestacao de servicos&quot;, mas na pratica voce cumpre horario, recebe ordens, nao pode mandar outra pessoa no seu lugar e depende daquele trabalho para viver. se isso soa familiar, voce pode estar diante do que a lei chama de pejotizacao. vinculo pejotizacao pj ou clt reconhecimento de vinculo empregaticio mei trabalhador fraude trabalhista direitos trabalhistas verbas rescisorias fgts e 13º salario prazo para reclamacao trabalhista contratacao irregular como pj" style="--d:160ms" class="card reveal" href="artigos/fui-contratado-como-mei-mas-trabalho-como-empregado-quais-sao-os-meus-direitos.html">
   <span class="card__tag">Vínculo</span>
-  <h3 class="card__titulo">Fui contratado como MEI mas trabalho como empregado: quais são os meus direitos?</h3>
+  <h3 class="card__titulo card__titulo--longo">Fui contratado como MEI mas trabalho como empregado: quais são os meus direitos?</h3>
   <p class="card__resumo">Fui contratado como MEI mas trabalho como empregado: quais são os meus direitos?  Cada vez mais trabalhadores relatam a mesma situação: a empresa…</p>
   <span class="card__rodape"><span>12 de jul. de 2026 · 3 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
 <a data-tema="Rescisão" data-busca="fui demitido por justa causa: isso e legal? saiba como contestar fui demitido por justa causa: isso e mesmo legal? saiba como contestar  ser demitido por justa causa e uma das situacoes mais dificeis que um trabalhador pode enfrentar. alem de perder o emprego, voce perde boa parte dos direitos que teria numa demissao comum, e muitas vezes sem entender direito o que aconteceu. o problema e que, na pratica, nem toda justa causa aplicada pelo empregador e legal. rescisao demissao por justa causa justa causa clt contestar justa causa direitos trabalhistas motivos de justa causa reversao de justa causa perdao tacito verbas rescisorias reclamacao trabalhista advogado trabalhista" style="--d:0ms" class="card reveal" href="artigos/fui-demitido-por-justa-causa-isso-e-legal-saiba-como-contestar.html">
   <span class="card__tag">Rescisão</span>
-  <h3 class="card__titulo">Fui demitido por justa causa: isso é legal? Saiba como contestar</h3>
+  <h3 class="card__titulo card__titulo--longo">Fui demitido por justa causa: isso é legal? Saiba como contestar</h3>
   <p class="card__resumo">Fui demitido por justa causa: isso é mesmo legal? Saiba como contestar  Ser demitido por justa causa é uma das situações mais difíceis que um…</p>
   <span class="card__rodape"><span>12 de jul. de 2026 · 3 min</span><span>Ler <span class="chev" aria-hidden="true">›</span></span></span>
 </a>
@@ -408,33 +415,38 @@
       </div>
     </section>
 
+
   </div>
 </main>
 
 <!-- parte:rodape -->
-<footer class="rodape">
+<footer class="rodape on-dark">
   <div class="wrap">
-    <p class="rodape__aviso">Conteúdo informativo e educacional. Os artigos e as estimativas da calculadora não substituem a análise de um advogado sobre o seu caso.</p>
     <div class="rodape__grade">
-      <div class="rodape__col">
-        <span class="logo"><span class="logo__s" aria-hidden="true">§</span>Ygor Soares</span>
-        <span>Um blog sobre Direito do Trabalho, direto ao ponto.</span>
+      <div class="rodape__marca">
+        <a href="index.html" class="logo" aria-label="Ygor Soares, início"><img class="logo__emblema" src="assets/img/marca/emblema-dourado.webp" alt="" width="300" height="420" loading="lazy"><span class="logo__nome"><span class="logo__texto">Ygor Soares</span><span class="logo__desc">Direito do Trabalho</span></span></a>
       </div>
       <nav class="rodape__col" aria-label="Navegue">
         <strong>Navegue</strong>
+        <a href="index.html">Início</a>
         <a href="index.html#artigos">Artigos</a>
-        <a href="feed.xml">RSS</a>
-        <a href="privacidade.html">Política de Privacidade</a>
+        <a href="calculadora.html">Calculadora de rescisão</a>
       </nav>
       <div class="rodape__col">
+        <strong>Informações</strong>
+        <a href="privacidade.html">Política de Privacidade</a>
+        <a href="feed.xml">Assine o RSS</a>
+      </div>
+      <div class="rodape__col">
         <strong>Redes</strong>
-        <div class="redes">
-          <a class="rede" href="https://www.instagram.com/ygorsoares_bjj/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg> Instagram</a>
-          <a class="rede" href="https://www.linkedin.com/in/ygor-pinheiro-soares-b109342ba/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8 10.5v6M8 7.6v.1M12 16.5v-6M12 13.2c0-1.7 1.1-2.7 2.4-2.7s2.1.9 2.1 2.6v3.4"/></svg> LinkedIn</a>
+        <div class="rodape__redes">
+          <a href="https://www.instagram.com/ygorsoares_bjj/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg> Instagram</a>
+          <a href="https://www.linkedin.com/in/ygor-pinheiro-soares-b109342ba/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8 10.5v6M8 7.6v.1M12 16.5v-6M12 13.2c0-1.7 1.1-2.7 2.4-2.7s2.1.9 2.1 2.6v3.4"/></svg> LinkedIn</a>
         </div>
       </div>
     </div>
-    <p class="rodape__base">© 2026 Ygor Soares. Todos os direitos reservados.</p>
+    <p class="rodape__aviso">Conteúdo informativo e educacional. Os artigos e as estimativas da calculadora não substituem a análise de um advogado sobre o seu caso.</p>
+    <div class="rodape__base"><span>© 2026 Ygor Pinheiro Soares. Todos os direitos reservados.</span><a href="privacidade.html">Política de Privacidade</a></div>
   </div>
 </footer>
 <!-- /parte:rodape -->
@@ -443,7 +455,7 @@
 <a class="fab-calc" href="calculadora.html" aria-label="Calculadora de rescisão" title="Calculadora de rescisão"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg></a>
 <!-- /parte:atalho -->
 
-<script src="assets/js/site.js?v=20261115"></script>
+<script src="assets/js/site.js?v=20270102"></script>
 <script>
 // Os cards já vêm prontos no HTML (gerados por scripts/gerar-site.mjs).
 // Aqui só filtramos por tema e busca e mostramos a lista em blocos de 12.

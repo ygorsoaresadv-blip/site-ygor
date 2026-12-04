@@ -1,25 +1,29 @@
-<footer class="rodape">
+<footer class="rodape on-dark">
   <div class="wrap">
-    <p class="rodape__aviso">Conteúdo informativo e educacional. Os artigos e as estimativas da calculadora não substituem a análise de um advogado sobre o seu caso.</p>
     <div class="rodape__grade">
-      <div class="rodape__col">
-        <span class="logo"><span class="logo__s" aria-hidden="true">§</span>Ygor Soares</span>
-        <span>Um blog sobre Direito do Trabalho, direto ao ponto.</span>
+      <div class="rodape__marca">
+        <a href="{{raiz}}index.html" class="logo" aria-label="Ygor Soares, início"><img class="logo__emblema" src="{{raiz}}assets/img/marca/emblema-dourado.webp" alt="" width="300" height="420" loading="lazy"><span class="logo__nome"><span class="logo__texto">Ygor Soares</span><span class="logo__desc">Direito do Trabalho</span></span></a>
       </div>
       <nav class="rodape__col" aria-label="Navegue">
         <strong>Navegue</strong>
+        <a href="{{raiz}}index.html">Início</a>
         <a href="{{raiz}}index.html#artigos">Artigos</a>
-        <a href="{{raiz}}feed.xml">RSS</a>
-        <a href="{{raiz}}privacidade.html">Política de Privacidade</a>
+        <a href="{{raiz}}calculadora.html">Calculadora de rescisão</a>
       </nav>
       <div class="rodape__col">
+        <strong>Informações</strong>
+        <a href="{{raiz}}privacidade.html">Política de Privacidade</a>
+        <a href="{{raiz}}feed.xml">Assine o RSS</a>
+      </div>
+      <div class="rodape__col">
         <strong>Redes</strong>
-        <div class="redes">
-          <a class="rede" href="https://www.instagram.com/ygorsoares_bjj/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg> Instagram</a>
-          <a class="rede" href="https://www.linkedin.com/in/ygor-pinheiro-soares-b109342ba/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8 10.5v6M8 7.6v.1M12 16.5v-6M12 13.2c0-1.7 1.1-2.7 2.4-2.7s2.1.9 2.1 2.6v3.4"/></svg> LinkedIn</a>
+        <div class="rodape__redes">
+          <a href="https://www.instagram.com/ygorsoares_bjj/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg> Instagram</a>
+          <a href="https://www.linkedin.com/in/ygor-pinheiro-soares-b109342ba/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><path d="M8 10.5v6M8 7.6v.1M12 16.5v-6M12 13.2c0-1.7 1.1-2.7 2.4-2.7s2.1.9 2.1 2.6v3.4"/></svg> LinkedIn</a>
         </div>
       </div>
     </div>
-    <p class="rodape__base">© {{ano}} Ygor Soares. Todos os direitos reservados.</p>
+    <p class="rodape__aviso">Conteúdo informativo e educacional. Os artigos e as estimativas da calculadora não substituem a análise de um advogado sobre o seu caso.</p>
+    <div class="rodape__base"><span>© {{ano}} Ygor Pinheiro Soares. Todos os direitos reservados.</span><a href="{{raiz}}privacidade.html">Política de Privacidade</a></div>
   </div>
 </footer>
