@@ -22,13 +22,12 @@ Um aviso de método: os números sobre a crise financeira são os que o próprio
 
 ## Os números do caso
 
-- **Valor da causa:** R$ 862.654.915,03, correspondente ao total dos créditos inicialmente submetidos à mediação, com aplicação analógica do artigo 51, parágrafo 5º, da Lei 11.101/2005;
-- **Credores convidados:** cerca de 160 na petição inicial, com mais de R$ 862 milhões em créditos. Uma petição complementar, de 19 de novembro, ampliou a lista. Reportagens posteriores falam em cerca de 250 credores e aproximadamente R$ 1 bilhão, números que não constam do que li nos autos;
+- **Valor da causa:** R$ 862.654.915,03, correspondente ao total dos créditos inicialmente submetidos à mediação, sem considerar a dívida relativa ao estádio, com aplicação analógica do artigo 51, parágrafo 5º, da Lei 11.101/2005;
+- **Credores convidados:** cerca de 160 na petição inicial, com mais de R$ 862 milhões em créditos. Uma petição complementar, de 19 de novembro, ampliou a lista. Reportagens posteriores falam em cerca de 250 credores e aproximadamente R$ 1 bilhão;
 - **Endividamento total:** R$ 2,8 bilhões ao final do primeiro semestre de 2026, segundo a petição;
 - **Prazo da proteção:** 60 dias, contados do deferimento (decisão de 28 de novembro, o que leva a fim de janeiro de 2027, pela contagem simples);
 - **Câmara de mediação:** Med Arb RB, procedimento nº MED2026-000000000235;
 - **Órgão julgador:** 2ª Vara de Falências e Recuperações Judiciais do Foro Central Cível de São Paulo, por dependência ao Regime Centralizado de Execuções (RCE) do clube, processo nº 1189761-87.2024.8.26.0100;
-- **Advogados do clube:** Elias Mubarak Júnior, Carolina Christiano e João Paulo Bertarello Dalla Mulle;
 - **Agente de monitoramento nomeado:** Laspro Consultores Ltda., representada por Oreste Nestor de Souza Laspro.
 
 ## O que o Corinthians pediu, e o que não pediu
