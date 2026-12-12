@@ -1,5 +1,5 @@
 ---
-titulo: "Devolução em Dobro: STJ Fixa Tese e Afasta Modulação"
+titulo: "Devolução em dobro: STJ fixa tese e afasta modulação"
 data: 2026-09-25
 tema: Além do trabalho
 resumo: STJ decide que a devolução em dobro de cobrança indevida não exige má-fé
@@ -10,7 +10,7 @@ tags: devolução em dobro, cobrança indevida, Tema 929 STJ, artigo 42 CDC, boa
 ---
 # Cobraram algo indevido de você? STJ confirma que a devolução pode ser em dobro, mesmo sem provar má-fé do fornecedor
 
-Descobrir uma cobrança indevida na fatura já é irritante o suficiente. Pior ainda é passar meses tentando resolver isso com a empresa, sem sucesso, até finalmente conseguir a devolução, só que pelo valor exato, como se nada tivesse acontecido. O Superior Tribunal de Justiça acaba de reforçar, agora em caráter vinculante, que essa lógica está errada: em regra, quando o fornecedor cobra algo indevido e não corrige isso voluntariamente diante da reclamação do consumidor, ele pode ser obrigado a devolver o dobro do valor, não apenas o que cobrou a mais.
+Descobrir uma cobrança indevida na fatura já é irritante o suficiente. Pior ainda é passar meses tentando resolver isso com a empresa, sem sucesso, até finalmente conseguir a devolução, só que pelo valor exato, como se nada tivesse acontecido. O Superior Tribunal de Justiça decidiu, agora em caráter vinculante, que essa lógica está errada: em regra, quando o fornecedor cobra algo indevido e não corrige isso voluntariamente diante da reclamação do consumidor, ele pode ser obrigado a devolver o dobro do valor, não apenas o que cobrou a mais.
 
 ## O que estava em discussão
 
@@ -26,9 +26,9 @@ Na prática, isso significa que a tese vinculante fixada no Tema 929 vale de for
 
 ## A tese aprovada, em detalhe
 
-O texto final aprovado pela Corte Especial estabelece, em primeiro lugar, que a restituição em dobro do indébito, prevista no artigo 42, parágrafo único, do Código de Defesa do Consumidor, independe da natureza do elemento volitivo do fornecedor que fez a cobrança indevida. Em outras palavras, não importa se o fornecedor agiu de propósito ou não: o que importa é se a cobrança configura conduta contrária à boa-fé objetiva.
+O texto final aprovado pela Corte Especial estabelece, em primeiro lugar, que a restituição em dobro do indébito, prevista no artigo 42, parágrafo único, do Código de Defesa do Consumidor, independe da natureza do elemento volitivo do fornecedor que fez a cobrança indevida. Não importa se o fornecedor agiu de propósito ou não: o que importa é se a cobrança configura conduta contrária à boa-fé objetiva.
 
-A tese também esclarece como essa violação à boa-fé pode ser demonstrada na prática: a omissão ou a recusa do fornecedor em corrigir a cobrança, por exemplo diante de um pedido informal e prévio do próprio consumidor apontando a irregularidade, já é indício suficiente para embasar o pedido de devolução em dobro. Ou seja, se o consumidor reclama, mostra que a cobrança está errada, e a empresa simplesmente ignora ou se recusa a resolver, esse comportamento já sustenta a pretensão de receber o valor em dobro.
+A tese também esclarece como essa violação à boa-fé pode ser demonstrada na prática: a omissão ou a recusa do fornecedor em corrigir a cobrança, por exemplo diante de um pedido informal e prévio do próprio consumidor apontando a irregularidade, já é indício suficiente para embasar o pedido de devolução em dobro. Se o consumidor reclama, mostra que a cobrança está errada, e a empresa ignora ou se recusa a resolver, esse comportamento já sustenta a pretensão de receber o valor em dobro.
 
 ## De quem é o ônus de provar a boa-fé
 
@@ -36,9 +36,9 @@ Um dos pontos mais importantes da tese é a definição de quem precisa provar o
 
 ## Quando o fornecedor fica isento da devolução em dobro
 
-A tese também prevê uma hipótese de exceção, chamada de engano justificável. Se houver divergência jurisprudencial sobre o objeto da cobrança indevida, ou se a cláusula contratual que fundamentou a cobrança for posteriormente declarada nula, esse cenário configura engano justificável, afastando a sanção civil de devolução em dobro. Um exemplo prático dessa exceção: se uma empresa cobrou determinado valor com base numa cláusula contratual que, à época, parecia válida, e essa cláusula só veio a ser declarada nula depois, o fornecedor não pode ser automaticamente punido com a devolução em dobro por uma irregularidade que não era evidente no momento da cobrança.
+A tese também prevê uma hipótese de exceção, chamada de engano justificável. Se houver divergência jurisprudencial sobre o objeto da cobrança indevida, ou se a cláusula contratual que fundamentou a cobrança for posteriormente declarada nula, há engano justificável, e a devolução em dobro não se aplica. Um exemplo prático dessa exceção: se uma empresa cobrou determinado valor com base numa cláusula contratual que, à época, parecia válida, e essa cláusula só veio a ser declarada nula depois, o fornecedor não pode ser automaticamente punido com a devolução em dobro por uma irregularidade que não era evidente no momento da cobrança.
 
-Vale destacar que houve ainda uma proposta de tese alternativa, apresentada pelo ministro João Otávio de Noronha e acompanhada pelo ministro Raul Araújo, que não alterou o sentido da decisão, mas ampliou a redação de alguns pontos, como a exigência de que o pedido prévio do consumidor tenha sido devidamente protocolado junto ao fornecedor, e a inclusão expressa de controvérsia objetiva e plausível sobre a existência ou validade da relação contratual, inclusive em casos de alegação de fraude praticada por terceiro, como mais uma hipótese de engano justificável.
+O ministro João Otávio de Noronha apresentou uma tese alternativa, acompanhada pelo ministro Raul Araújo. Ela não mudou o sentido da decisão, mas detalhou dois pontos. Primeiro, o pedido prévio do consumidor precisa ter sido protocolado junto ao fornecedor. Segundo, uma dúvida objetiva e plausível sobre a existência ou a validade do contrato, inclusive quando há alegação de fraude de terceiro, também conta como engano justificável.
 
 ## Por que essa tese sendo vinculante muda o dia a dia dos processos
 
@@ -49,7 +49,7 @@ Por ter sido fixada em sede de recursos repetitivos, a tese do Tema 929 passa a 
 **Preciso provar que a empresa agiu de má-fé para ter direito à devolução em dobro?**
 Não. Segundo a tese fixada pelo STJ, a devolução em dobro independe da comprovação de má-fé, sendo suficiente que a cobrança indevida configure conduta contrária à boa-fé objetiva.
 
-**O que preciso fazer para reforçar meu pedido de devolução em dobro?**
+**O que preciso fazer para fortalecer meu pedido de devolução em dobro?**
 Reclamar formalmente com o fornecedor, de preferência com registro que possa ser comprovado depois, como protocolo, e-mail ou outro meio formal. A omissão ou recusa da empresa em corrigir a cobrança diante desse pedido já é indício suficiente para embasar a pretensão de devolução em dobro.
 
 **A empresa sempre terá que devolver em dobro qualquer cobrança indevida?**
@@ -63,7 +63,7 @@ A Corte Especial afastou a modulação dos efeitos temporais, o que significa qu
 
 ## O que fazer se você identificou uma cobrança indevida
 
-Reclame formalmente com o fornecedor assim que perceber a irregularidade, guardando comprovante dessa reclamação, seja protocolo, e-mail, print de chat de atendimento ou qualquer registro. Se a empresa se recusar a corrigir a cobrança ou simplesmente ignorar sua reclamação, esse comportamento já reforça seu direito à devolução em dobro, e não apenas do valor cobrado indevidamente.
+Reclame formalmente com o fornecedor assim que perceber a irregularidade, guardando comprovante dessa reclamação, seja protocolo, e-mail, print de chat de atendimento ou qualquer registro. Se a empresa se recusar a corrigir a cobrança ou ignorar sua reclamação, esse comportamento já sustenta seu direito à devolução em dobro, e não apenas do valor cobrado indevidamente.
 
 Diante de uma cobrança indevida não resolvida administrativamente, vale buscar orientação de um advogado especializado em Direito do Consumidor para avaliar a viabilidade de uma ação de devolução em dobro com base nessa tese do STJ.
 

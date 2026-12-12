@@ -1,5 +1,5 @@
 ---
-titulo: "Direito de Regresso da Seguradora: O Que É Sub-rogação"
+titulo: "Direito de regresso da seguradora: o que é sub-rogação"
 data: 2026-09-01
 tema: Além do trabalho
 resumo: Entenda como funciona o direito de regresso das seguradoras após
@@ -12,7 +12,7 @@ Bateu no carro segurado de outra pessoa? Entenda o direito de regresso da segura
 
 Um susto comum: você se envolve num acidente de trânsito, acha que resolveu tudo conversando com o outro motorista, talvez até tenha pago algo direto no local ou combinado um acordo informal, e meses depois recebe uma notificação de uma seguradora cobrando o conserto do carro inteiro. Isso acontece com mais frequência do que se imagina, e tem explicação jurídica precisa: é o exercício do direito de regresso, viabilizado por um instituto chamado sub-rogação.
 
-Entender como isso funciona evita duas armadilhas comuns: achar que um acordo com a vítima do acidente encerra qualquer risco de cobrança futura, ou, do lado oposto, aceitar pagar uma cobrança de seguradora sem saber se ela realmente tem legitimidade para exigir aquele valor.
+Entender como isso funciona evita duas armadilhas comuns: achar que um acordo com a vítima do acidente encerra qualquer risco de cobrança futura, ou, do lado oposto, aceitar pagar uma cobrança de seguradora sem saber se ela tem legitimidade para exigir aquele valor.
 
 O que é sub-rogação, em termos simples
 
@@ -24,11 +24,11 @@ A base legal: o artigo 786 do Código Civil
 
 O fundamento está no artigo 786 do Código Civil, segundo o qual, paga a indenização, o segurador se sub-roga, nos limites do valor respectivo, nos direitos e ações que competirem ao segurado contra o autor do dano. A jurisprudência trata essa hipótese como sub-rogação legal, ou seja, ela ocorre automaticamente por força da lei, independentemente da vontade do segurado ou do causador do acidente, no momento em que a seguradora efetua o pagamento.
 
-Vale destacar que essa sub-rogação legal, prevista no artigo 786, é tecnicamente diferente do que a lei chama, em outros contextos, de simples "direito de regresso". A distinção é sutil, mas juridicamente relevante: quando alguém paga uma dívida de terceiro por ter interesse direto nisso, como é o caso da seguradora, que paga porque contratualmente é obrigada a cobrir aquele risco, a lei trata isso como sub-rogação, transferindo integralmente a posição jurídica do credor original. Já quando o pagamento é feito por quem não tinha interesse direto na dívida, a lei trata como direito de regresso propriamente dito, um direito autônomo, e não uma simples transferência de posição.
+Essa sub-rogação legal, prevista no artigo 786, é tecnicamente diferente do que a lei chama, em outros contextos, de simples "direito de regresso". A distinção é sutil, mas juridicamente relevante: quando alguém paga uma dívida de terceiro por ter interesse direto nisso, como é o caso da seguradora, que paga porque contratualmente é obrigada a cobrir aquele risco, a lei trata isso como sub-rogação, transferindo integralmente a posição jurídica do credor original. Já quando o pagamento é feito por quem não tinha interesse direto na dívida, a lei trata como direito de regresso propriamente dito, um direito autônomo, e não uma simples transferência de posição.
 
 O que a seguradora pode cobrar, e de quem
 
-A seguradora só pode exigir do causador do dano o valor que efetivamente pagou ao segurado, descontada a franquia, quando essa franquia não integrar o valor indenizado. Não é possível cobrar mais do que foi de fato desembolsado, já que a sub-rogação transfere exatamente o crédito existente, nem mais, nem menos.
+A seguradora só pode exigir do causador do dano o valor que efetivamente pagou ao segurado, descontada a franquia, quando essa franquia não integrar o valor indenizado. Não é possível cobrar mais do que foi desembolsado, já que a sub-rogação transfere exatamente o crédito existente, nem mais, nem menos.
 
 Para que a ação regressiva tenha êxito, é preciso que fique comprovada a culpa do condutor apontado como causador do acidente. A jurisprudência costuma reconhecer o boletim de ocorrência como tendo presunção relativa de veracidade quanto à dinâmica do acidente, o que significa que ele vale como indício importante, mas pode ser contestado por prova em sentido contrário durante o processo.
 
@@ -38,13 +38,13 @@ Aqui está um dos pontos mais importantes, e mais mal compreendidos, sobre esse 
 
 Na prática, isso significa que, se você causa um acidente, procura a vítima diretamente, paga algo ou assina com ela um termo de quitação, renunciando a qualquer indenização futura, esse acordo não vale nada perante a seguradora dela. Se a vítima aciona o seguro depois, mesmo já tendo recebido algo de você, a seguradora continua com legitimidade para cobrar o reparo integral do causador do dano, porque o acordo particular entre vocês dois não tem efeito sobre o direito que passou a pertencer à seguradora no momento do pagamento.
 
-Esse entendimento já foi confirmado pelo Superior Tribunal de Justiça: mesmo diante de documento de renúncia assinado pela vítima em favor do causador do acidente, a seguradora manteve o direito de cobrar o ressarcimento, justamente pela regra de ineficácia de atos do segurado que prejudiquem o segurador.
+Esse entendimento já foi confirmado pelo Superior Tribunal de Justiça: mesmo diante de documento de renúncia assinado pela vítima em favor do causador do acidente, a seguradora manteve o direito de cobrar o ressarcimento, por causa da regra de ineficácia de atos do segurado que prejudiquem o segurador.
 
 A única exceção: quando o causador do dano já indenizou a vítima de boa-fé
 
 Existe uma mitigação importante a essa regra, também já reconhecida pela jurisprudência do STJ. Se o causador do acidente conseguir provar que já indenizou integralmente a vítima pelos prejuízos, agindo de boa-fé e na expectativa legítima de estar quitando por completo o dano causado, a ação regressiva da seguradora pode ser julgada improcedente contra ele.
 
-Nesse cenário específico, a solução jurídica não é deixar a seguradora sem ressarcimento, mas sim redirecionar a cobrança: ela deve voltar-se contra o próprio segurado, que agiu de má-fé contratual ao acionar a cobertura do seguro mesmo já tendo sido indenizado diretamente pelo causador do dano. Ou seja, quem acaba respondendo, nesse caso, é quem recebeu duas vezes pelo mesmo prejuízo, e não o causador do acidente que já havia pago de boa-fé.
+Nesse caso, a seguradora não fica sem ressarcimento. A cobrança muda de alvo: ela deve voltar-se contra o próprio segurado, que agiu de má-fé contratual ao acionar a cobertura do seguro mesmo já tendo sido indenizado diretamente pelo causador do dano. Quem responde, então, é quem recebeu duas vezes pelo mesmo prejuízo, e não o causador do acidente que já havia pago de boa-fé.
 
 Qual é o prazo para a seguradora cobrar?
 
@@ -52,7 +52,7 @@ A pretensão da seguradora contra o causador do dano se submete a prazo prescric
 
 Por que isso importa tanto para quem se envolve num acidente
 
-Para quem causa um acidente, a lição prática é clara: resolver informalmente com a vítima, sem envolver a seguradora dela desde o início, não elimina o risco de ser cobrado depois. Se a vítima aciona o seguro em algum momento posterior, mesmo já tendo recebido algo do causador, a seguradora pode entrar com ação regressiva pelo valor que efetivamente pagou.
+Se você causou um acidente, saiba que resolver informalmente com a vítima, sem envolver a seguradora dela desde o início, não elimina o risco de ser cobrado depois. Se a vítima aciona o seguro em algum momento posterior, mesmo já tendo recebido algo do causador, a seguradora pode entrar com ação regressiva pelo valor que efetivamente pagou.
 
 Para quem é vítima de um acidente e tem seguro, entender esse mecanismo ajuda a perceber por que, muitas vezes, é mais seguro acionar o seguro em vez de fechar acordos informais no local, já que o seguro assume a responsabilidade de buscar o ressarcimento junto ao causador, sem que a vítima precise litigar diretamente.
 

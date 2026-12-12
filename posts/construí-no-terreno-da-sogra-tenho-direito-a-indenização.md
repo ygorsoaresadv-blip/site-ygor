@@ -1,5 +1,5 @@
 ---
-titulo: "Construí no Terreno da Sogra: Tenho Direito a Indenização?"
+titulo: "Construí no terreno da sogra: tenho direito a indenização?"
 data: 2026-11-14
 resumo: >
   Construiu em terreno alheio? Veja o que o Código Civil diz sobre acessão,
@@ -19,7 +19,7 @@ A cena é conhecida de novela e, pior, de muita família real. O genro precisa d
 
 Muita gente acha que, nesse momento, não há nada a fazer, porque "a escritura está no nome dela". Mas o Código Civil brasileiro tem um conjunto de regras muito específicas para exatamente essa situação: quem constrói em terreno alheio, com ou sem autorização, mas de boa-fé. Há regras sobre indenização, sobre direito de ficar no imóvel até ser pago (o chamado direito de retenção) e, em casos mais raros, sobre a possibilidade de o construtor adquirir o próprio terreno. Há também regras duras para quem constrói de má-fé.
 
-Neste artigo, vamos destrinchar tudo isso: a diferença entre benfeitoria e acessão, o que diz o artigo 1.255 e os seguintes, o que o STJ já decidiu, o que muda quando existe autorização da família, quais são os prazos e o que fazer na prática para não perder dinheiro. Para facilitar a leitura, o caso do genro e da sogra será nosso fio condutor.
+Este artigo explica a diferença entre benfeitoria e acessão, o que diz o artigo 1.255 e os seguintes, o que o STJ já decidiu, o que muda quando existe autorização da família, quais são os prazos e o que fazer na prática para não perder dinheiro. Para facilitar a leitura, o caso do genro e da sogra será nosso fio condutor.
 
 ## Primeiro, o básico: o que é "construir em terreno alheio" para a lei?
 
@@ -57,7 +57,7 @@ O parágrafo único do artigo 1.255 prevê uma situação excepcional. Se a cons
 
 Imagine, num exemplo hipotético, um terreno que vale R$ 60 mil, onde alguém construiu, de boa-fé, uma casa avaliada em R$ 400 mil. Em vez de o dono do terreno ficar com a casa e indenizar o construtor, a lei inverte a lógica: quem construiu passa a ser o dono do solo e paga ao antigo proprietário o valor do terreno, fixado pelo juiz se não houver acordo.
 
-É uma exceção ao direito de propriedade e, justamente por isso, é aplicada com cautela. Três condições costumam pesar: a boa-fé do construtor, a diferença considerável entre o valor da obra e o do terreno, e o pagamento da indenização. Em um quintal de família, com casa simples, a regra raramente se encaixa, mas pode surgir em obras de grande porte.
+É uma exceção ao direito de propriedade, e por isso os juízes a aplicam com cautela. Três condições costumam pesar: a boa-fé do construtor, a diferença considerável entre o valor da obra e o do terreno, e o pagamento da indenização. Em um quintal de família, com casa simples, a regra raramente se encaixa, mas pode surgir em obras de grande porte.
 
 ### Artigo 1.256: quando os dois estão de má-fé
 
@@ -110,7 +110,7 @@ Não há, até onde pesquisei, uma tese única e vinculante do STJ que resolva a
 
 Muitas vezes, a autorização para construir é, juridicamente, um comodato: empréstimo gratuito de coisa não fungível (artigos 579 e seguintes do Código Civil). Duas regras do comodato costumam surgir na defesa do proprietário:
 
-- **Artigo 581:** se o comodato não tem prazo, presume-se o prazo necessário para o uso concedido. O comodante, salvo necessidade imprevista e urgente reconhecida pelo juiz, não pode suspender o uso antes disso. Ou seja, quem empresta um terreno "para construir uma casa e morar" dificilmente pode pedir de volta na semana seguinte;
+- **Artigo 581:** se o comodato não tem prazo, presume-se o prazo necessário para o uso concedido. O comodante, salvo necessidade imprevista e urgente reconhecida pelo juiz, não pode suspender o uso antes disso. Quem empresta um terreno "para construir uma casa e morar" dificilmente pode pedir de volta na semana seguinte;
 - **Artigo 584:** o comodatário não pode recobrar do comodante as despesas feitas com o uso e gozo da coisa emprestada. É o argumento clássico do proprietário: "tudo o que você gastou foi com o uso".
 
 O contra-argumento está na natureza do que foi feito. Despesas ordinárias de uso (limpeza, consumo, pequenas manutenções) são uma coisa. Uma casa inteira, que aumenta de modo permanente o valor do imóvel, é outra. Por isso a discussão se desloca para as regras de acessão e de enriquecimento sem causa, e não para o artigo 584 sozinho.
@@ -119,7 +119,7 @@ O contra-argumento está na natureza do que foi feito. Despesas ordinárias de u
 
 Uma dúvida frequente: depois de 10, 15 anos morando na casa, o genro pode virar dono por usucapião? Em geral, não, quando a ocupação começou por autorização. O artigo 1.208 do Código Civil diz que os atos de mera permissão ou tolerância não induzem posse. Sem posse própria (com ânimo de dono), não há usucapião.
 
-Existe a figura da inversão do caráter da posse, quando o ocupante, ao longo do tempo, passa a agir claramente como dono e contra a vontade do proprietário, mas ela exige prova robusta e costuma ser difícil. Não é um caminho para quem simplesmente foi autorizado.
+Existe a figura da inversão do caráter da posse, quando o ocupante, ao longo do tempo, passa a agir como dono, contra a vontade do proprietário. Ela exige prova forte e é difícil de demonstrar. Não serve para quem apenas recebeu autorização.
 
 ## Direitos de quem construiu de boa-fé
 
@@ -129,7 +129,7 @@ Se o construtor se enquadra como de boa-fé, o Código Civil lhe dá um conjunto
 
 Pelo artigo 1.255, há direito a ser indenizado pela construção. Para as benfeitorias, o artigo 1.219 assegura ao possuidor de boa-fé a indenização das necessárias e úteis. Quanto às voluptuárias, se não forem pagas, ele pode levantá-las, desde que o possa sem detrimento da coisa.
 
-Sobre o valor, o artigo 1.222 diz que o reivindicante (quem recupera o imóvel) indenizará o possuidor de boa-fé pelo valor atual das benfeitorias. Por analogia, é nessa linha que costuma se discutir a indenização pelas acessões: não apenas o que se gastou, mas quanto a obra vale hoje para o imóvel. O valor exato costuma ser fixado em perícia, na fase de liquidação.
+Sobre o valor, o artigo 1.222 diz que o reivindicante (quem recupera o imóvel) indenizará o possuidor de boa-fé pelo valor atual das benfeitorias. Por analogia, é nessa linha que costuma se discutir a indenização pelas acessões: conta quanto a obra vale hoje para o imóvel, e não só o que se gastou. O valor exato costuma ser fixado em perícia, na fase de liquidação.
 
 ### Direito de retenção
 
@@ -152,7 +152,7 @@ Quem constrói sabendo que o terreno é alheio e sem nenhuma permissão perde mu
 
 É a lei punindo quem se aproveita. Mas há um alerta: a má-fé não se presume, e o proprietário que assistiu à obra em silêncio pode ter a própria má-fé reconhecida, como dispõe o parágrafo único do artigo 1.256.
 
-## Quando o construtor realmente perde a propriedade do que construiu?
+## Quando o construtor perde o que construiu?
 
 Existem duas formas de "perda de propriedade" nesse tema, uma para cada lado, e vale separá-las.
 
@@ -174,7 +174,7 @@ Na regra geral do artigo 1.255, quem constrói em terreno alheio perde a constru
 
 O dono do terreno que quer a casa de volta costuma ajuizar ação de reintegração de posse (depois de notificar o ocupante, para constituí-lo em mora) ou ação reivindicatória. O ocupante que construiu, por sua vez, deve se defender e pedir, na própria contestação (ou em reconvenção), a indenização pelas acessões e benfeitorias e o reconhecimento do direito de retenção.
 
-Esse último ponto é decisivo. No REsp 1.836.846-PR (Terceira Turma, relatora ministra Nancy Andrighi, julgado em 22 de setembro de 2020), o STJ decidiu que, em ação possessória, não é possível reconhecer de ofício o direito à indenização por benfeitorias úteis ou necessárias: é preciso pedir. No caso, o réu era revel, não contestou e perdeu a chance. A lição para quem constrói é simples: peça expressamente a indenização e a retenção na primeira oportunidade processual.
+Esse último ponto é decisivo. No REsp 1.836.846-PR (Terceira Turma, relatora ministra Nancy Andrighi, julgado em 22 de setembro de 2020), o STJ decidiu que, em ação possessória, não é possível reconhecer de ofício o direito à indenização por benfeitorias úteis ou necessárias: é preciso pedir. No caso, o réu era revel, não contestou e perdeu a chance. Se você construiu, peça expressamente a indenização e a retenção na primeira oportunidade processual.
 
 ### Prazo para cobrar a indenização
 
@@ -190,7 +190,7 @@ Em quase toda disputa desse tipo, o jogo é decidido na prova. Quem construiu de
 - **Provas do investimento:** notas fiscais de material, comprovantes de pagamento de mão de obra, extratos bancários, empréstimos tomados para a obra;
 - **Provas da obra:** fotos e vídeos em diferentes etapas, projeto e ART ou RRT do profissional, alvará de construção, se houver;
 - **Provas da posse:** contas de água, luz, internet e IPTU em nome do ocupante, comprovantes de residência, correspondências;
-- **Avaliação:** um laudo de engenheiro ou avaliador sobre o valor da construção e do terreno, que será essencial para a indenização e para discutir o parágrafo único do artigo 1.255.
+- **Avaliação:** um laudo de engenheiro ou avaliador sobre o valor da construção e do terreno, que vai embasar a indenização e para discutir o parágrafo único do artigo 1.255.
 
 ### Como proteger a família antes de construir
 
@@ -208,7 +208,7 @@ Um documento simples, assinado e com testemunhas, já reduz muito o risco de uma
 
 Os exemplos abaixo são hipotéticos.
 
-**A casa do genro no quintal da sogra.** Marcelo construiu uma casa de dois quartos nos fundos do terreno da sogra, Dona Lúcia, com a autorização verbal dela e a ajuda da esposa, Carla. Gastou R$ 120 mil, guardou notas, fotos e mensagens de Dona Lúcia dizendo "pode fazer, é de vocês". Dois anos depois, após uma briga, ela exige a casa de volta. Marcelo pode defender-se pedindo a indenização pelo valor atual da construção, com fundamento no artigo 1.255, e a retenção do imóvel até o pagamento. O artigo 1.256, parágrafo único, reforça a tese de que a sogra acompanhou a obra sem se opor. A sogra poderia invocar o comodato e o artigo 584, e caberia ao juiz decidir qual leitura prevalece, pesando as provas. Se a casa vale muito mais que o terreno, também se poderia discutir o parágrafo único do artigo 1.255.
+**A casa do genro no quintal da sogra.** Marcelo construiu uma casa de dois quartos nos fundos do terreno da sogra, Dona Lúcia, com a autorização verbal dela e a ajuda da esposa, Carla. Gastou R$ 120 mil, guardou notas, fotos e mensagens de Dona Lúcia dizendo "pode fazer, é de vocês". Dois anos depois, após uma briga, ela exige a casa de volta. Marcelo pode defender-se pedindo a indenização pelo valor atual da construção, com fundamento no artigo 1.255, e a retenção do imóvel até o pagamento. O artigo 1.256, parágrafo único, sustenta a tese de que a sogra acompanhou a obra sem se opor. A sogra poderia invocar o comodato e o artigo 584, e caberia ao juiz decidir qual leitura prevalece, pesando as provas. Se a casa vale muito mais que o terreno, também se poderia discutir o parágrafo único do artigo 1.255.
 
 **O lote errado.** Roberto comprou, de boa-fé, um lote de quem se apresentava como dono, registrou contrato e construiu uma casa. Depois, o verdadeiro proprietário apareceu. Roberto agiu de boa-fé, sem autorização do dono real, mas com justo título aparente. Tem direito a indenização e a retenção, e a discussão sobre o parágrafo único do artigo 1.255 pode surgir se a casa valer bem mais que o solo.
 
@@ -224,7 +224,7 @@ Os exemplos abaixo são hipotéticos.
 Como regra, sim: pelo artigo 1.255 do Código Civil, quem edifica em terreno alheio perde a construção em favor do proprietário do terreno. Mas, se estava de boa-fé, tem direito a indenização, e pode ainda exercer o direito de retenção até ser pago, segundo a orientação do STJ.
 
 **Construir com autorização da sogra garante indenização?**
-A autorização é um forte indício de boa-fé e de que a sogra não pode simplesmente retomar a casa sem pagar. Mas a jurisprudência dos tribunais não é uniforme, e o resultado depende das provas, de como a autorização foi dada e de se o caso é tratado como comodato ou como acessão indenizável.
+A autorização é um forte indício de boa-fé e de que a sogra não pode retomar a casa sem pagar. Mas a jurisprudência dos tribunais não é uniforme, e o resultado depende das provas, de como a autorização foi dada e de se o caso é tratado como comodato ou como acessão indenizável.
 
 **Posso ficar com o terreno se a casa valer mais?**
 Em casos excepcionais, sim. O parágrafo único do artigo 1.255 permite que o construtor de boa-fé adquira o solo se a construção exceder consideravelmente o valor do terreno, mediante indenização fixada pelo juiz. Não é automático e depende de decisão judicial.

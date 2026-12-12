@@ -1,5 +1,5 @@
 ---
-titulo: "Assédio Moral no Trabalho: O Que É e Como Reunir Provas"
+titulo: "Assédio moral no trabalho: o que é e como reunir provas"
 data: 2026-07-12
 tema: Saúde e segurança
 resumo: "O assédio moral no trabalho adoece, humilha e muitas vezes faz a pessoa
@@ -44,7 +44,7 @@ O assédio moral pode gerar:
 
 ## Como reunir provas
 
-A prova é essencial. Algumas formas de documentar o assédio:
+Sem prova, o caso não anda. Algumas formas de documentar o assédio:
 
 * Salve mensagens, e-mails e prints que mostrem o tratamento recebido
 * Anote datas, horários e o que aconteceu em cada episódio

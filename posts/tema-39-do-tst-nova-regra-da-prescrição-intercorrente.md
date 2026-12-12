@@ -1,5 +1,5 @@
 ---
-titulo: "Tema 39 do TST: Nova Regra da Prescrição Intercorrente"
+titulo: "Tema 39 do TST: nova regra da prescrição intercorrente"
 data: 2026-09-23
 tema: Processo
 resumo: "TST fixa tese vinculante sobre prescrição intercorrente no Tema 39:
@@ -20,11 +20,11 @@ Ganhar uma ação na Justiça do Trabalho não é o fim da história. Depois da 
 
 A prescrição intercorrente ocorre quando, já na fase de execução de um processo, o credor deixa de tomar uma providência necessária para o processo avançar, e essa inércia se prolonga pelo prazo previsto em lei. Passado esse prazo, ele perde a possibilidade de continuar cobrando judicialmente aquele crédito, mesmo que o direito em si já tenha sido reconhecido por sentença.
 
-Até a reforma trabalhista de 2017, esse instituto simplesmente não existia na Justiça do Trabalho. A Súmula nº 114 do TST estabelecia, de forma expressa, que a prescrição intercorrente era inaplicável nos processos trabalhistas, entendimento sustentado principalmente no princípio do impulso oficial, segundo o qual cabia ao próprio juiz dar andamento aos atos de execução, independentemente de provocação das partes.
+Até a reforma trabalhista de 2017, esse instituto não existia na Justiça do Trabalho. A Súmula nº 114 do TST estabelecia, de forma expressa, que a prescrição intercorrente era inaplicável nos processos trabalhistas, entendimento sustentado principalmente no princípio do impulso oficial, segundo o qual cabia ao próprio juiz dar andamento aos atos de execução, independentemente de provocação das partes.
 
 ## A virada com a Lei nº 13.467/2017
 
-A Lei nº 13.467/2017, conhecida como reforma trabalhista, mudou esse cenário ao inserir o artigo 11-A na CLT, prevendo prazo de dois anos para a prescrição intercorrente, contado a partir do momento em que o exequente deixa de cumprir determinação judicial no curso da execução. Na sequência, a Instrução Normativa nº 41/2018 do TST estabeleceu que esse prazo só poderia começar a correr quando a determinação descumprida fosse posterior a 11 de novembro de 2017, data de entrada em vigor da reforma.
+A Lei nº 13.467/2017, conhecida como reforma trabalhista, mudou isso ao inserir o artigo 11-A na CLT, prevendo prazo de dois anos para a prescrição intercorrente, contado a partir do momento em que o exequente deixa de cumprir determinação judicial no curso da execução. Na sequência, a Instrução Normativa nº 41/2018 do TST estabeleceu que esse prazo só poderia começar a correr quando a determinação descumprida fosse posterior a 11 de novembro de 2017, data de entrada em vigor da reforma.
 
 O problema é que, com o tempo, surgiram divergências entre as Turmas do TST sobre como aplicar essa regra, especialmente em relação a execuções que já estavam em curso antes da mudança legislativa. Diante dessa insegurança jurídica, a controvérsia foi levada ao Pleno do Tribunal para a fixação de um precedente vinculante, o que resultou na tese do Tema 39.
 
@@ -40,13 +40,13 @@ Na prática, isso encerra uma discussão que gerava decisões conflitantes: não
 
 ### II. Como a intimação precisa ser feita
 
-O Pleno estabeleceu requisitos rigorosos para que a intimação seja capaz de iniciar a contagem do prazo prescricional. Ela precisa ser específica, cominatória, ou seja, precisa advertir claramente sobre a consequência do descumprimento, e contextualizada à realidade daquele processo específico, deixando claro que a paralisação decorre exclusivamente da inércia do credor.
+O Pleno estabeleceu requisitos rigorosos para que a intimação seja capaz de iniciar a contagem do prazo prescricional. Ela precisa ser específica e cominatória, isto é, avisar com clareza o que acontece se o credor não cumprir, e contextualizada à realidade daquele processo específico, deixando claro que a paralisação decorre exclusivamente da inércia do credor.
 
 Com isso, o TST vedou expressamente o uso de intimações padronizadas, automáticas ou genéricas para esse fim. Uma intimação eletrônica que segue apenas um modelo padrão de sistema, sem indicar especificamente o que o credor precisa fazer e o risco de não fazê-lo, não é suficiente para deflagrar a contagem do prazo.
 
 ### III. A exigência de intimação pessoal do credor
 
-A tese também determina que, além da intimação do advogado, é necessária a intimação pessoal do próprio credor, ou seja, do trabalhador. O raciocínio do Tribunal é que a prescrição intercorrente configura ato de despojamento de um direito já reconhecido, decorrente de inércia injustificada, e uma consequência dessa gravidade exige que o próprio titular do crédito seja diretamente comunicado, não bastando que o advogado tenha sido intimado.
+A tese também determina que, além da intimação do advogado, é necessária a intimação pessoal do próprio credor, o trabalhador. O raciocínio do Tribunal é que a prescrição intercorrente configura ato de despojamento de um direito já reconhecido, decorrente de inércia injustificada, e uma consequência dessa gravidade exige que o próprio titular do crédito seja diretamente comunicado, não bastando que o advogado tenha sido intimado.
 
 ### IV. O direito de ser ouvido antes da extinção
 
@@ -56,7 +56,7 @@ Isso significa que, antes de decretar a prescrição intercorrente, o juízo pre
 
 ## Por que essa tese é vinculante, e o que isso muda na prática
 
-O julgamento ocorreu na modalidade de incidente de recursos repetitivos, o que confere à tese fixada caráter vinculante para toda a Justiça do Trabalho, em todas as instâncias. Isso significa que juízes de primeiro grau e desembargadores dos Tribunais Regionais do Trabalho passam a ser obrigados a seguir esse entendimento ao julgar casos envolvendo prescrição intercorrente, o que deve reduzir significativamente a insegurança jurídica que existia sobre o tema.
+O julgamento ocorreu na modalidade de incidente de recursos repetitivos, o que confere à tese fixada caráter vinculante para toda a Justiça do Trabalho, em todas as instâncias. Isso significa que juízes de primeiro grau e desembargadores dos Tribunais Regionais do Trabalho passam a ser obrigados a seguir esse entendimento ao julgar casos envolvendo prescrição intercorrente, o que deve reduzir bastante a insegurança jurídica que existia sobre o tema.
 
 ## O que isso significa para quem tem um processo em fase de execução
 
@@ -73,7 +73,7 @@ Sim, desde que a inércia do credor decorra do descumprimento de uma ordem judic
 Não. O TST vedou expressamente o uso de intimações padronizadas, automáticas ou genéricas. A intimação precisa ser específica, cominatória e contextualizada à realidade daquele processo.
 
 **Basta intimar o advogado do trabalhador para que o prazo comece a correr?**
-Não. A tese exige a intimação pessoal do próprio credor, além da intimação do advogado, justamente por se tratar de uma decisão que pode extinguir um direito já reconhecido.
+Não. A tese exige a intimação pessoal do próprio credor, além da intimação do advogado, porque se trata de uma decisão que pode extinguir um direito já reconhecido.
 
 **O juiz pode decretar a prescrição intercorrente sem ouvir o trabalhador antes?**
 Não. É nula a decisão que reconhece a prescrição intercorrente sem que antes a parte prejudicada tenha a oportunidade de apresentar algum fato que impeça essa extinção.
@@ -83,7 +83,7 @@ Sim. Por ter sido fixada em incidente de recursos repetitivos, a tese do Tema 39
 
 ## O que fazer se você tem um processo trabalhista em fase de execução
 
-Se você é trabalhador e tem um crédito reconhecido judicialmente ainda pendente de recebimento, é importante manter seus dados de contato atualizados junto ao processo e acompanhar regularmente as movimentações, já que a intimação pessoal é uma garantia importante, mas não dispensa atenção ao andamento do seu próprio caso.
+Se você é trabalhador e tem um crédito reconhecido judicialmente ainda pendente de recebimento, mantenha seus dados de contato atualizados no processo e acompanhe as movimentações. A intimação pessoal protege você, mas não substitui o acompanhamento do caso.
 
 Se você foi intimado, pessoalmente ou por meio do seu advogado, sobre alguma providência necessária na fase de execução, não deixe o prazo passar sem se manifestar, mesmo que a exigência pareça burocrática. Diante de qualquer dúvida sobre uma possível prescrição intercorrente em seu processo, seja como credor, seja como devedor, vale buscar orientação de um advogado trabalhista para avaliar a situação à luz dessa nova tese.
 

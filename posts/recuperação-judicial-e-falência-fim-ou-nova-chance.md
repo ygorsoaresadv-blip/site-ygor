@@ -1,5 +1,5 @@
 ---
-titulo: "Recuperação Judicial e Falência: Fim ou Nova Chance?"
+titulo: "Recuperação judicial e falência: fim ou nova chance?"
 data: 2026-10-25
 tema: Além do trabalho
 resumo: >2
@@ -17,7 +17,7 @@ tags: recuperação judicial, falência, Lei 11.101/2005, Lei
 
 Existe uma palavra que faz qualquer dono de negócio baixar a voz: falência. Para muita gente, pedir recuperação judicial é o mesmo que assumir o fracasso, o último capítulo antes de fechar as portas. Essa leitura é compreensível, mas está errada do ponto de vista jurídico, e ela custa caro. Empresários esperam demais para procurar ajuda, trabalhadores acham que perderam tudo no instante em que a empresa pede socorro ao Judiciário, e credores tratam o processo como se fosse um velório.
 
-A Lei nº 11.101/2005, a Lei de Recuperação de Empresas e Falências, foi desenhada com outra lógica. Para a empresa que ainda tem salvação, a recuperação judicial é um tempo extra, com proteção legal, para reorganizar dívidas e continuar de pé. Para a empresa que realmente não tem mais como funcionar, a falência não é o ponto final da atividade econômica: é o mecanismo que tira da mão de um negócio inviável as máquinas, o ponto comercial, a marca e a clientela, e as devolve ao mercado para que outra pessoa as faça render. A empresa morre, mas os meios de produção e, com sorte, os empregos, continuam.
+A Lei nº 11.101/2005, a Lei de Recuperação de Empresas e Falências, foi desenhada com outra lógica. Para a empresa que ainda tem salvação, a recuperação judicial é um tempo extra, com proteção legal, para reorganizar dívidas e continuar de pé. Para a empresa que não tem mais como funcionar, a falência não é o ponto final da atividade econômica: é o mecanismo que tira da mão de um negócio inviável as máquinas, o ponto comercial, a marca e a clientela, e as devolve ao mercado para que outra pessoa as faça render. A empresa morre, mas os meios de produção e, com sorte, os empregos, continuam.
 
 Neste artigo, vamos percorrer os dois caminhos com profundidade: o que diz a lei, o que o STJ, o STF e o TST já decidiram, como ficam os direitos do trabalhador, quais são os deveres do empresário e o que fazer em cada etapa. É um texto longo, de propósito, porque o tema não cabe em três parágrafos.
 
@@ -29,11 +29,11 @@ Repare na ordem das ideias. Não está escrito "punir o devedor" nem "garantir q
 
 A falência segue o mesmo raciocínio, só que por outro ângulo. Depois da reforma de 2020, o artigo 75 da lei afirma que a falência, ao afastar o devedor de suas atividades, visa a preservar e otimizar a utilização produtiva dos bens, ativos e recursos produtivos da empresa, inclusive os intangíveis. Em português claro: se o dono não consegue mais fazer o negócio funcionar, o direito retira o negócio da mão dele para que outro o faça funcionar. O alvo da lei é o patrimônio produtivo, não a pessoa.
 
-## Um panorama dos números: quem está pedindo recuperação judicial?
+## Os números: quem está pedindo recuperação judicial?
 
 Segundo levantamento da Serasa Experian divulgado em abril de 2026, o Brasil registrou em 2025 um total de 977 pedidos de recuperação judicial, alta de 5,5% sobre 2024, envolvendo 2.466 empresas. Os pedidos de falência somaram 698, queda de 19% no mesmo comparativo, e houve 62 pedidos de recuperação extrajudicial.
 
-Dois detalhes chamam atenção. O primeiro é o perfil: a agropecuária respondeu por 30,1% dos pedidos, praticamente empatada com serviços (30%), seguida pelo comércio (21,7%) e pela indústria (18,2%). Em 2012, o agro representava 1,3%. O segundo é a concentração: um único processo costuma reunir várias empresas do mesmo grupo, o que amplia o impacto nas cadeias produtivas. Ou seja, a recuperação judicial deixou de ser assunto de grande indústria em apuros e virou instrumento de gestão de crise em praticamente todos os setores.
+Dois detalhes chamam atenção. O primeiro é o perfil: a agropecuária respondeu por 30,1% dos pedidos, praticamente empatada com serviços (30%), seguida pelo comércio (21,7%) e pela indústria (18,2%). Em 2012, o agro representava 1,3%. O segundo é a concentração: um único processo costuma reunir várias empresas do mesmo grupo, o que amplia o impacto nas cadeias produtivas. A recuperação judicial deixou de ser assunto de grande indústria e passou a aparecer em quase todos os setores.
 
 ## O que diz a Lei 11.101/2005 e a reforma da Lei 14.112/2020
 
@@ -128,7 +128,7 @@ A Súmula 480 do STJ estabelece que o juízo da recuperação judicial não é c
 
 O STJ chegou a afetar a discussão sobre atos constritivos contra empresas em recuperação em execuções fiscais (Tema 987), mas a Primeira Seção, em 2021, retirou o tema da sistemática dos repetitivos e o cancelou, em razão da Lei 14.112/2020, que passou a prever expressamente que as execuções fiscais não são suspensas, admitida a substituição de constrições sobre bens essenciais pelo juízo da recuperação, em cooperação com o juízo da execução.
 
-### O limite de 150 salários mínimos na recuperação: divergência que merece atenção
+### O limite de 150 salários mínimos na recuperação: os tribunais divergem
 
 Esse é um ponto em que houve oscilação. O artigo 83, inciso I, limita a preferência trabalhista a 150 salários mínimos por credor na falência. Na recuperação, essa limitação não está expressa na lei. Em decisões de 2013 a 2015, o TJSP entendeu que o privilégio não poderia ser limitado nesse patamar na recuperação. O STJ, por sua vez, já admitiu que o plano, aprovado pela assembleia, equipare o excedente a crédito quirografário: no REsp 1.649.774/SP, a Terceira Turma (relator ministro Marco Aurélio Bellizze, 2019) reconheceu a possibilidade dessa equiparação consensual, e no REsp 1.812.143/MT, a Quarta Turma (ministro Marco Buzzi, 2021) decidiu que o limite pode ser aplicado na recuperação por deliberação da assembleia, se previsto expressamente no plano. Quem trabalha com o tema precisa, portanto, ler o plano com atenção.
 
@@ -156,17 +156,17 @@ Esses números mostram que o legislador trata o crédito trabalhista com atenç�
 
 Na falência, o artigo 83 estabelece a ordem de pagamento. Em primeiro lugar vêm os créditos derivados da legislação do trabalho, limitados a 150 salários mínimos por credor, e os decorrentes de acidente de trabalho, que não sofrem esse limite. Depois, os créditos com garantia real, até o valor do bem gravado, e na sequência os créditos tributários. O que exceder o limite de 150 salários mínimos é pago como crédito quirografário.
 
-Antes disso, o artigo 151 prevê que os créditos trabalhistas de natureza estritamente salarial vencidos nos três meses anteriores à decretação da falência, até o limite de 5 salários mínimos por trabalhador, sejam pagos tão logo haja disponibilidade em caixa. Em outras palavras, o último salário tem tratamento de emergência.
+Antes disso, o artigo 151 prevê que os créditos trabalhistas de natureza estritamente salarial vencidos nos três meses anteriores à decretação da falência, até o limite de 5 salários mínimos por trabalhador, sejam pagos tão logo haja disponibilidade em caixa. O último salário, portanto, tem tratamento de emergência.
 
 ### Como cobrar: habilitação e reclamação trabalhista
 
 O trabalhador tem dois caminhos, que não se excluem. O primeiro é a habilitação do crédito diretamente perante o administrador judicial, no prazo de 15 dias contados da publicação do edital com a relação de credores (artigo 7º, parágrafo 1º). O segundo é a reclamação trabalhista, na Justiça do Trabalho, quando o crédito ainda não está reconhecido ou há divergência sobre o valor.
 
-O artigo 6º, parágrafo 2º, resolve a questão da competência: as ações trabalhistas, inclusive as impugnações, serão processadas na Justiça do Trabalho até a apuração do respectivo crédito, que será inscrito no quadro geral de credores pelo valor determinado em sentença. Ou seja, a Justiça do Trabalho diz quanto é, e o juízo da recuperação ou da falência cuida de como será pago. O trabalhador não deve esperar para ajuizar a reclamação: prazos prescricionais continuam correndo.
+O artigo 6º, parágrafo 2º, resolve a questão da competência: as ações trabalhistas, inclusive as impugnações, serão processadas na Justiça do Trabalho até a apuração do respectivo crédito, que será inscrito no quadro geral de credores pelo valor determinado em sentença. A Justiça do Trabalho diz quanto é, e o juízo da recuperação ou da falência cuida de como será pago. O trabalhador não deve esperar para ajuizar a reclamação: prazos prescricionais continuam correndo.
 
 ### Súmula 388 do TST: sem multas contra a massa falida
 
-A Súmula 388 do TST estabelece que a massa falida não se sujeita à penalidade do artigo 467 nem à do artigo 477, parágrafo 8º, da CLT. Isto é, a multa por não pagar as verbas rescisórias no prazo e a multa de 50% sobre as verbas incontroversas não são aplicadas à massa falida. Vale lembrar que a súmula trata da massa falida, não da empresa em recuperação judicial, que continua sujeita às regras gerais.
+A Súmula 388 do TST estabelece que a massa falida não se sujeita à penalidade do artigo 467 nem à do artigo 477, parágrafo 8º, da CLT. Isto é, a multa por não pagar as verbas rescisórias no prazo e a multa de 50% sobre as verbas incontroversas não são aplicadas à massa falida. A súmula trata da massa falida, não da empresa em recuperação judicial, que continua sujeita às regras gerais.
 
 ### Sucessão trabalhista: quando o novo dono responde?
 
@@ -183,7 +183,7 @@ A regra geral é a separação entre patrimônio pessoal e patrimônio da empres
 
 ## E o empresário? Deveres e cuidados antes de pedir
 
-Pedir recuperação não é uma tábua de salvação automática. Alguns pontos merecem cuidado:
+Pedir recuperação não é uma tábua de salvação automática. Alguns cuidados:
 
 - **Não espere o caixa zerar:** o pedido tardio, com a empresa já sem estoque, sem fornecedor e sem crédito, dificulta a aprovação de um plano viável;
 - **Mantenha a contabilidade em dia:** os documentos exigidos no artigo 51 são numerosos, e a falta deles pode levar ao indeferimento da petição inicial;
@@ -228,7 +228,7 @@ Não necessariamente. A lei prevê a extinção das obrigações do falido, por 
 
 Recuperação judicial e falência são instrumentos jurídicos de gestão de crise, e não sentenças morais. A primeira dá tempo e proteção a quem ainda tem negócio viável. A segunda reorganiza o que sobrou de um negócio que não parou em pé, devolvendo ao mercado máquinas, imóveis, marcas e clientela, de modo que o prejuízo de um não se transforme no prejuízo de toda a cadeia.
 
-Para o empresário, o recado prático é procurar orientação jurídica e contábil cedo, enquanto ainda há ativo, caixa e credibilidade para negociar, e tratar as obrigações com empregados como prioridade absoluta. Para o trabalhador, o conselho é guardar toda a documentação do contrato, acompanhar o edital de credores, habilitar o crédito no prazo de 15 dias e, se necessário, ajuizar a reclamação trabalhista sem deixar prescrever o direito. Para o credor, vale lembrar que, muitas vezes, uma empresa viva e pagando em prazo maior vale mais do que uma massa falida liquidada em condições ruins.
+O empresário deve procurar orientação jurídica e contábil cedo, enquanto ainda há ativo, caixa e credibilidade para negociar, e tratar as obrigações com empregados como prioridade absoluta. Para o trabalhador, o conselho é guardar toda a documentação do contrato, acompanhar o edital de credores, habilitar o crédito no prazo de 15 dias e, se necessário, ajuizar a reclamação trabalhista sem deixar prescrever o direito. Para o credor, muitas vezes uma empresa viva e pagando em prazo maior vale mais do que uma massa falida liquidada em condições ruins.
 
 Se você é empresário, trabalhador ou credor em uma situação assim, procure um advogado de sua confiança para analisar o seu caso concreto. 
 
@@ -250,7 +250,7 @@ STF. ADI 3934, relator ministro Ricardo Lewandowski, julgada em 27 maio 2009. MI
 
 STJ. REsp 1.649.774/SP (3ª Turma, 2019) e REsp 1.812.143/MT (4ª Turma, 2021), sobre o limite de 150 salários mínimos na recuperação, conforme GRUPO GEN. Prazo para pagamento do crédito trabalhista na recuperação judicial. Disponível em: https://blog.grupogen.com.br/juridico/areas-de-interesse/trabalho/prazo-para-pagamento-do-credito-trabalhista-na-recuperacao-judicial/
 
-TST. Súmula nº 388. Massa falida. Arts. 467 e 477, § 8º, da CLT. Inaplicabilidade.
+TST. Súmula nº 388. Massa falida. Arts. 467 e 477, parágrafo 8º, da CLT. Inaplicabilidade.
 
 SERASA EXPERIAN (reproduzido por Portal Tela). Recorde de recuperações judiciais esconde mudança crítica. 6 abr. 2026. Disponível em: https://www.portaltela.com/noticias/economia/2026/04/06/recorde-de-recuperacoes-judiciais-esconde-mudanca-critica-aponta-serasa/
 

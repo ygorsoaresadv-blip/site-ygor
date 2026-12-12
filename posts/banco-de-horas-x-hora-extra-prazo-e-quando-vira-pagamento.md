@@ -1,5 +1,5 @@
 ---
-titulo: "Banco de Horas x Hora Extra: Prazo e Quando Vira Pagamento"
+titulo: "Banco de horas x hora extra: prazo e quando vira pagamento"
 data: 2026-07-20
 tema: Jornada
 resumo: Entenda como o banco de horas deve funcionar na CLT, os prazos de
@@ -27,35 +27,40 @@ Outra exigência que muita empresa ignora é o limite da jornada diária: mesmo 
 
 O prazo para compensar as horas acumuladas depende de como o banco de horas foi formalizado, e essa diferença é frequentemente omitida ou distorcida:
 
-**Acordo individual escrito:** o prazo máximo para compensação é de 6 meses, conforme o artigo 59, parágrafo 5º, da CLT.**Acordo ou convenção coletiva de trabalho:** o prazo pode chegar a 12 meses.**Compensação dentro do mesmo mês:** quando pactuada por acordo individual, inclusive tácito, o excesso de um dia precisa ser compensado ainda no mesmo mês, conforme o parágrafo 6º do mesmo artigo.
+- **Acordo individual escrito:** o prazo máximo para compensação é de 6 meses (artigo 59, parágrafo 5º, da CLT).
+- **Acordo ou convenção coletiva de trabalho:** o prazo pode chegar a 12 meses.
+- **Compensação dentro do mesmo mês:** quando o acordo é individual, mesmo tácito, o excesso de um dia precisa ser compensado no mesmo mês (parágrafo 6º do mesmo artigo).
 
 O prazo começa a contar a partir do encerramento de cada período estabelecido no acordo, não da data em que cada hora individualmente foi trabalhada. Na prática, a maioria dos acordos individuais adota períodos semestrais: o saldo acumulado entre janeiro e junho precisa ser zerado até o fim de junho. Se a empresa fecha o semestre e ainda existe saldo positivo de horas em favor do trabalhador, ela deixou o prazo vencer.
 
 ### O que acontece quando o prazo vence sem compensação
 
-Esse é o ponto que mais gera dúvida, e é também o mais importante: horas de banco de horas que não foram compensadas dentro do prazo não desaparecem e não podem simplesmente ser "zeradas" pela empresa no sistema. Elas se transformam, por força de lei, em horas extras devidas, com o adicional de no mínimo 50% sobre o valor da hora normal.
+Esse é o ponto que mais gera dúvida, e é também o mais importante: horas de banco de horas que não foram compensadas dentro do prazo não desaparecem e não podem ser "zeradas" pela empresa no sistema. Elas se transformam, por força de lei, em horas extras devidas, com o adicional de no mínimo 50% sobre o valor da hora normal.
 
 Isso não é um bônus, é o cumprimento do que já era devido desde o início. Quando o regime de compensação não é respeitado dentro do prazo legal, ele perde a validade em relação àquele saldo específico, e a Justiça do Trabalho reconhece jurisprudencialmente que o desrespeito ao prazo do artigo 59, parágrafo 5º, da CLT, gera direito ao pagamento das horas excedentes como extras.
 
-Além do valor da hora com adicional, essas horas extras não pagas no prazo geram reflexo em outras verbas, como férias, décimo terceiro salário, descanso semanal remunerado e FGTS. Ou seja, o problema não fica restrito ao valor da hora em si, ele se espalha por praticamente todo o pacote remuneratório do período.
+Além do valor da hora com adicional, essas horas extras não pagas no prazo geram reflexo em outras verbas, como férias, décimo terceiro salário, descanso semanal remunerado e FGTS. O problema não fica no valor da hora: ele se espalha por quase tudo o que você recebeu no período.
 
 ### O que diz a jurisprudência do TST
 
 A Súmula nº 85 do Tribunal Superior do Trabalho trata especificamente da validade e dos efeitos do regime de compensação de jornada, e é usada com frequência para resolver disputas sobre banco de horas mal aplicado. O entendimento consolidado é que o desrespeito às exigências legais, seja quanto ao acordo formal, seja quanto ao limite de jornada diária ou ao prazo de compensação, retira a validade do regime compensatório em relação às horas irregulares, gerando o direito ao pagamento delas como horas extras.
 
-Vale destacar também o artigo 59-B da CLT, incluído pela reforma trabalhista de 2017, que estabelece que a mera existência de horas extras habituais não anula, por si só, o acordo de compensação semanal. Isso significa que o trabalhador que faz hora extra ocasionalmente dentro de um sistema de compensação regular não perde automaticamente o direito ao regime, mas isso não afasta a obrigação de a empresa respeitar prazo, limite diário e formalização.
+Existe ainda o artigo 59-B da CLT, incluído pela reforma trabalhista de 2017, que estabelece que a mera existência de horas extras habituais não anula, por si só, o acordo de compensação semanal. Isso significa que o trabalhador que faz hora extra ocasionalmente dentro de um sistema de compensação regular não perde automaticamente o direito ao regime, mas isso não afasta a obrigação de a empresa respeitar prazo, limite diário e formalização.
 
 ### Situações comuns que geram direito a hora extra retroativa
 
 Na prática de escritórios trabalhistas, alguns padrões se repetem com frequência em casos de banco de horas mal administrado:
 
-a empresa mantém o saldo de horas acumulado por anos, sem nunca zerar, "empurrando" a compensação indefinidamente;o funcionário é desligado com saldo positivo de banco de horas que nunca foi pago nem compensado dentro do prazo;não existe acordo escrito nenhum, e a empresa trata informalmente qualquer excesso de jornada como "banco de horas";a jornada diária ultrapassa 10 horas de forma sistemática, mesmo com acordo assinado.
+- a empresa mantém o saldo acumulado por anos, sem nunca zerar, e "empurra" a compensação;
+- o funcionário é desligado com saldo positivo que nunca foi pago nem compensado no prazo;
+- não existe acordo escrito, e a empresa chama qualquer hora a mais de "banco de horas";
+- a jornada passa de 10 horas por dia com frequência, mesmo com acordo assinado.
 
 Em qualquer uma dessas situações, o trabalhador tem base para pleitear, judicialmente, o pagamento das horas como extras, com adicional e reflexos, mesmo que a empresa alegue que "isso é banco de horas".
 
 ### Como fica o saldo de banco de horas na rescisão
 
-Quando o contrato de trabalho termina, o saldo do banco de horas não pode simplesmente sumir. Se o saldo é positivo para o trabalhador, ou seja, ele acumulou mais horas do que compensou, esse saldo deve ser pago como horas extras no acerto rescisório, com o adicional legal. Se o saldo é negativo, quando o trabalhador compensou mais do que efetivamente deveu, a legislação e a jurisprudência trabalhista, em regra, não autorizam desconto desse saldo negativo na rescisão quando a dispensa parte da iniciativa do empregador, sendo esse um ponto que costuma gerar disputa e que depende da análise do caso concreto.
+Quando o contrato de trabalho termina, o saldo do banco de horas não pode sumir. Se o saldo é positivo para o trabalhador, ou seja, ele acumulou mais horas do que compensou, esse saldo deve ser pago como horas extras no acerto rescisório, com o adicional legal. Se o saldo é negativo, quando o trabalhador compensou mais do que efetivamente deveu, a legislação e a jurisprudência trabalhista, em regra, não autorizam desconto desse saldo negativo na rescisão quando a dispensa parte da iniciativa do empregador, sendo esse um ponto que costuma gerar disputa e que depende da análise do caso concreto.
 
 ### Perguntas frequentes
 

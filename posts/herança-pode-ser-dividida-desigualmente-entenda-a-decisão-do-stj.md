@@ -1,5 +1,5 @@
 ---
-titulo: Herança Pode Ser Dividida Desigualmente? Entenda a Decisão do STJ
+titulo: "Herança pode ser dividida desigualmente? Entenda a decisão do STJ"
 data: 2026-07-31
 tema: Além do trabalho
 resumo: STJ decide que herdeiros maiores e capazes podem partilhar bens em
@@ -22,7 +22,7 @@ O juízo de primeira instância recusou homologar essa partilha, sob o argumento
 
 ### O que a ministra relatora decidiu
 
-A relatora do caso, ministra Nancy Andrighi, explicou que a partilha amigável, prevista no artigo 2.015 do Código Civil, prestigia justamente a autonomia dos herdeiros, exigindo apenas que sejam capazes, estejam de acordo quanto à divisão dos bens e observem as formalidades legais.
+A relatora do caso, ministra Nancy Andrighi, explicou que a partilha amigável, prevista no artigo 2.015 do Código Civil, prestigia a autonomia dos herdeiros, exigindo apenas que sejam capazes, estejam de acordo quanto à divisão dos bens e observem as formalidades legais.
 
 Sobre a exigência de igualdade entre os quinhões, prevista no artigo 2.017 do mesmo código, a ministra esclareceu que essa orientação busca a maior igualdade possível, mas não impõe igualdade absoluta, já que o próprio texto legal reconhece que as particularidades de cada patrimônio e de cada grupo de herdeiros podem tornar essa igualdade matemática inviável.
 
@@ -32,7 +32,7 @@ O ponto central do voto está na natureza jurídica do que aconteceu entre os ir
 
 Um argumento levantado pelos tribunais de instâncias inferiores era o de que a diferença entre os quinhões configuraria uma doação disfarçada, sujeita à incidência do Imposto sobre Transmissão Causa Mortis e Doação, o ITCMD. A ministra Nancy Andrighi não descartou essa possibilidade tributária, mas separou claramente as duas questões: a eventual incidência do imposto sobre a cessão gratuita de direitos hereditários deve ser apreciada pelo fisco, conforme entendimento já fixado pela Primeira Seção do STJ no Tema 1.074, e essa análise tributária não pode servir de obstáculo para a homologação do acordo entre os herdeiros.
 
-Em outras palavras, se houver tributo devido em razão da diferença entre os quinhões, ele será cobrado depois, na esfera administrativa. Isso não autoriza o juiz do inventário a barrar a partilha combinada pela família.
+Se houver tributo devido em razão da diferença entre os quinhões, ele será cobrado depois, na esfera administrativa. Isso não autoriza o juiz do inventário a barrar a partilha combinada pela família.
 
 ### Por que essa decisão amplia a autonomia das famílias
 
@@ -42,9 +42,9 @@ Na prática, isso significa que o papel do juiz, diante de um acordo desse tipo,
 
 ### Atenção: essa decisão não se aplica a qualquer tipo de divisão desigual
 
-Um ponto importante para não gerar confusão: o STJ já havia analisado, em fevereiro de 2025, uma situação parecida, mas com desfecho diferente, envolvendo partilha antecipada de bens, ou seja, aquela feita em vida pelos próprios pais ou titulares do patrimônio, entre os futuros herdeiros. Naquele caso, o entendimento foi o de que a partilha antecipada só é válida se, no mínimo, metade do patrimônio for distribuída de forma igual entre os herdeiros.
+Para não confundir: o STJ já havia analisado, em fevereiro de 2025, uma situação parecida, mas com desfecho diferente, envolvendo partilha antecipada de bens, aquela feita em vida pelos próprios pais ou titulares do patrimônio, entre os futuros herdeiros. Naquele caso, o entendimento foi o de que a partilha antecipada só é válida se, no mínimo, metade do patrimônio for distribuída de forma igual entre os herdeiros.
 
-A decisão mais recente trata de uma situação diferente: partilha amigável dentro de um inventário já aberto, depois da morte do titular do patrimônio, com concordância expressa de todos os herdeiros maiores e capazes por meio de cessão de direitos. São contextos jurídicos distintos, e por isso é importante não generalizar o entendimento para qualquer situação envolvendo divisão desigual de bens entre familiares.
+A decisão mais recente trata de uma situação diferente: partilha amigável dentro de um inventário já aberto, depois da morte do titular do patrimônio, com concordância expressa de todos os herdeiros maiores e capazes por meio de cessão de direitos. São situações diferentes, e por isso não dá para generalizar o entendimento para qualquer situação envolvendo divisão desigual de bens entre familiares.
 
 ### O que essa decisão exige, na prática, para valer
 
@@ -69,7 +69,7 @@ A renúncia parcial da herança é vedada pelo ordenamento jurídico brasileiro.
 
 ### O que fazer se sua família está negociando uma partilha desigual
 
-Se você e os demais herdeiros chegaram a um consenso sobre dividir os bens de forma diferente da prevista em lei, o ponto mais importante é formalizar corretamente essa operação como cessão de direitos hereditários, e não deixar isso apenas combinado verbalmente ou registrado de forma informal. Reunir a documentação de todos os herdeiros, comprovando maioridade e capacidade civil plena, também é essencial para evitar questionamentos futuros.
+Se você e os demais herdeiros chegaram a um consenso sobre dividir os bens de forma diferente da prevista em lei, o ponto mais importante é formalizar corretamente essa operação como cessão de direitos hereditários, e não deixar isso apenas combinado verbalmente ou registrado de forma informal. Reunir a documentação de todos os herdeiros, comprovando maioridade e capacidade civil plena, também evita questionamentos futuros.
 
 Vale ainda se planejar quanto à possível incidência do ITCMD sobre a diferença entre os quinhões, já que essa cobrança pode ocorrer posteriormente pela via administrativa, mesmo com a partilha homologada.
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Equiparação Salarial: Regra e Exceções na CLT"
+titulo: "Equiparação salarial: regra e exceções na CLT"
 data: 2026-08-03
 tema: Salário
 resumo: Entenda os requisitos da equiparação salarial na CLT e, principalmente,
@@ -11,19 +11,19 @@ tags: equiparação salarial, artigo 461 CLT, Súmula 6 TST, exceções equipara
 ---
 ## Equiparação salarial: quando você tem direito ao mesmo salário do colega, e quando a lei diz que não
 
-Descobrir que um colega que faz exatamente o mesmo trabalho recebe mais do que você costuma doer de um jeito específico. Não é só sobre dinheiro, é sobre sentir que o esforço não está sendo reconhecido do mesmo jeito. A CLT prevê uma ferramenta específica para corrigir esse tipo de injustiça, chamada equiparação salarial, mas o detalhe que muita gente ignora é que essa regra vem cercada de exceções, e são justamente essas exceções que decidem a maioria dos processos sobre o tema.
+Descobrir que um colega que faz exatamente o mesmo trabalho recebe mais do que você costuma doer de um jeito específico. Não é só sobre dinheiro, é sobre sentir que o esforço não está sendo reconhecido do mesmo jeito. A CLT prevê uma ferramenta específica para corrigir esse tipo de injustiça, chamada equiparação salarial, mas o detalhe que muita gente ignora é que essa regra vem cercada de exceções, e são essas exceções que decidem a maioria dos processos.
 
 ### O que diz a lei sobre equiparação salarial
 
 O fundamento está no artigo 461 da CLT, que estabelece que, sendo idêntica a função, a todo trabalho de igual valor, prestado ao mesmo empregador, no mesmo estabelecimento, corresponderá igual salário, sem distinção de sexo, etnia, nacionalidade ou idade. O parágrafo 1º do mesmo artigo define trabalho de igual valor como aquele realizado com igual produtividade e com a mesma perfeição técnica, entre pessoas cuja diferença de tempo de serviço para o mesmo empregador não seja superior a quatro anos e a diferença de tempo na função não seja superior a dois anos.
 
-A Súmula nº 6 do Tribunal Superior do Trabalho complementa esse dispositivo com uma série de esclarecimentos importantes, entre eles o de que a equiparação exige que o empregado e o paradigma, ou seja, o colega mais bem pago usado como referência na comparação, exerçam a mesma função, desempenhando as mesmas tarefas, não importando se os cargos têm nomes diferentes no organograma da empresa. Também não é necessário que os dois trabalhem no mesmo turno, nem que respondam à mesma chefia direta.
+A Súmula nº 6 do Tribunal Superior do Trabalho detalha esse artigo. Um dos pontos: o empregado e o paradigma (o colega mais bem pago usado na comparação) precisam fazer as mesmas tarefas. Não importa se os cargos têm nomes diferentes no organograma. Também não é necessário que os dois trabalhem no mesmo turno, nem que respondam à mesma chefia direta.
 
 ### Os requisitos que precisam estar todos presentes
 
 Para que a equiparação salarial seja reconhecida, é preciso que, cumulativamente, existam:
 
-Faltando qualquer um desses elementos, a equiparação não se sustenta. E é exatamente aqui que entram as exceções que merecem atenção redobrada, porque, na prática forense, são elas que definem o resultado da maioria das disputas sobre o tema.
+Faltando qualquer um desses elementos, a equiparação não se sustenta. Agora as exceções, que na prática definem o resultado da maioria das disputas.
 
 ### As exceções que afastam o direito à equiparação salarial
 
@@ -39,7 +39,7 @@ Além do tempo na função, o parágrafo 1º do artigo 461 também prevê o crit
 
 #### 3. Existência de quadro de carreira homologado
 
-Quando a empresa possui um plano de cargos e salários organizado em carreira, devidamente homologado pelo Ministério do Trabalho e Emprego, a progressão salarial passa a ser regida pelas regras internas desse quadro, e não pela equiparação salarial comum. O item I da Súmula nº 6 do TST reforça essa exceção, ressalvando apenas o quadro de carreira de entidades de direito público, da administração direta, autárquica e fundacional, que dispensa a homologação, bastando aprovação por ato administrativo da autoridade competente.
+Quando a empresa possui um plano de cargos e salários organizado em carreira, devidamente homologado pelo Ministério do Trabalho e Emprego, a progressão salarial passa a ser regida pelas regras internas desse quadro, e não pela equiparação salarial comum. O item I da Súmula nº 6 do TST confirma essa exceção e ressalva apenas o quadro de carreira de entidades de direito público, da administração direta, autárquica e fundacional, que dispensa a homologação, bastando aprovação por ato administrativo da autoridade competente.
 
 Isso significa que, numa empresa com plano de carreira regularmente homologado, a diferença salarial entre dois empregados de mesma função pode decorrer legitimamente de critérios como tempo de serviço, avaliações de desempenho ou promoções internas previstas nesse plano, sem que isso configure violação ao direito de equiparação.
 
@@ -49,7 +49,7 @@ Uma exceção que parece óbvia, mas que na prática gera grande parte das dispu
 
 #### 5. Vantagem pessoal do paradigma
 
-Quando o salário mais alto do paradigma decorre de uma vantagem estritamente pessoal, e não da função exercida, como uma gratificação específica concedida por circunstância individual, a equiparação também não se aplica. O item VI da Súmula nº 6 do TST trata dessa hipótese ao esclarecer que, mesmo quando o desnível salarial teve origem em decisão judicial anterior que beneficiou o paradigma, isso é irrelevante para fins de equiparação, exceto justamente quando decorre de vantagem pessoal ou de tese jurídica já superada pela jurisprudência das Cortes Superiores.
+Quando o salário mais alto do paradigma decorre de uma vantagem estritamente pessoal, e não da função exercida, como uma gratificação específica concedida por circunstância individual, a equiparação também não se aplica. O item VI da Súmula nº 6 do TST trata dessa hipótese ao esclarecer que, mesmo quando o desnível salarial teve origem em decisão judicial anterior que beneficiou o paradigma, isso é irrelevante para fins de equiparação, exceto quando decorre de vantagem pessoal ou de tese jurídica já superada pela jurisprudência das Cortes Superiores.
 
 #### 6. Diferença de perfeição técnica ou produtividade comprovada
 
@@ -80,7 +80,7 @@ Apenas quando esse plano está organizado como quadro de carreira devidamente ho
 
 Reúna evidências concretas de que você e o colega mais bem pago exercem exatamente as mesmas tarefas: descrição de função, organograma, testemunhas que confirmem a rotina de trabalho de ambos e, se possível, documentos que demonstrem o tempo de cada um na função e na empresa. Verifique também se a empresa possui plano de carreira formalmente homologado, já que isso pode mudar completamente a análise do seu caso.
 
-Como cada uma dessas exceções pode se aplicar de forma distinta dependendo dos detalhes da sua situação, vale conversar com um advogado trabalhista para avaliar se seu caso realmente reúne os requisitos, ou se alguma das exceções legais pode afastar o direito.
+Como cada uma dessas exceções pode se aplicar de forma distinta dependendo dos detalhes da sua situação, converse com um advogado trabalhista para avaliar se o seu caso reúne os requisitos, ou se alguma das exceções legais pode afastar o direito.
 
 Se você quer continuar de olho nos seus direitos trabalhistas, segue o Ygor.blog no Instagram.
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Justiça Gratuita: STF Fixa R$ 5 Mil como Novo Parâmetro"
+titulo: "Justiça gratuita: STF fixa R$ 5 mil como novo parâmetro"
 data: 2026-09-03
 tema: Processo
 resumo: STF decide na ADC 80 que quem ganha até R$ 5 mil tem presunção de
@@ -14,7 +14,7 @@ tags: justiça gratuita, ADC 80, STF, Gilmar Mendes, artigo 790 CLT,
 
 Pedir para não pagar as custas de um processo sempre pareceu, para muita gente, uma formalidade quase automática: basta declarar que não tem condições e pronto. Essa lógica, que já vinha sendo questionada há anos, acabou de ganhar um marco bem mais rígido. Nesta quinta-feira, 3 de setembro, o Supremo Tribunal Federal decidiu, na ADC 80, fixar um valor objetivo de renda como parâmetro central para a concessão da Justiça gratuita, e a mudança não fica restrita à Justiça do Trabalho.
 
-Entender essa nova régua é essencial tanto para quem pretende entrar com uma ação e contava com o benefício quanto para empresas que enfrentam processos e sempre viram, do outro lado, a parte adversária dispensada de pagar custas quase sem questionamento.
+A nova régua importa tanto para quem pretende entrar com uma ação e contava com o benefício quanto para empresas que enfrentam processos e sempre viram, do outro lado, a parte adversária dispensada de pagar custas quase sem questionamento.
 
 ## O que estava em discussão na ADC 80
 
@@ -40,11 +40,11 @@ O ministro Gilmar Mendes abriu divergência, foi seguido pela maioria do plenár
 
 O parâmetro escolhido por Gilmar Mendes não foi aleatório: ele tomou como referência a faixa de isenção do Imposto de Renda, atualmente fixada pela Lei nº 15.270/2025. A lógica é vincular o critério de hipossuficiência processual a um indicador que já existe e é atualizado periodicamente pela legislação tributária, evitando que o valor fique defasado com o tempo, como havia acontecido com o critério anterior dos 40% do teto do RGPS.
 
-Segundo o próprio texto da tese fixada, se essa faixa de isenção do Imposto de Renda não for atualizada em determinado ano, o valor de referência para a Justiça gratuita será corrigido pelo IPCA, garantindo que o parâmetro continue acompanhando, ao menos parcialmente, a inflação.
+Segundo o próprio texto da tese fixada, se essa faixa de isenção do Imposto de Renda não for atualizada em determinado ano, o valor de referência para a Justiça gratuita será corrigido pelo IPCA, para acompanhar ao menos parte da inflação.
 
 ## O fim da autodeclaração como prova suficiente
 
-Um dos pontos mais relevantes da decisão é o que ela representa na prática para quem ganha mais de R$ 5 mil por mês: a simples declaração de que não tem condições de arcar com as custas processuais deixa de ser suficiente. É necessário apresentar comprovação concreta da insuficiência de recursos, o que pode incluir documentos como extratos bancários, declaração de imposto de renda, comprovantes de despesas fixas e outros elementos que demonstrem, de fato, a incapacidade financeira diante da renda declarada.
+Um dos pontos mais relevantes da decisão é o que ela representa na prática para quem ganha mais de R$ 5 mil por mês: a simples declaração de que não tem condições de arcar com as custas processuais deixa de ser suficiente. É necessário apresentar comprovação concreta da insuficiência de recursos, o que pode incluir documentos como extratos bancários, declaração de imposto de renda, comprovantes de despesas fixas e outros elementos que demonstrem a incapacidade financeira diante da renda declarada.
 
 Mesmo para quem está dentro da faixa de presunção, até R$ 5 mil, a proteção não é absoluta: a tese deixa claro que o juiz pode negar o benefício ao identificar patrimônio relevante ou renda familiar incompatível com a alegação de hipossuficiência, ainda que a renda individual do requerente esteja dentro do limite.
 
@@ -77,7 +77,7 @@ Sim. Esse parâmetro está vinculado à faixa de isenção do Imposto de Renda e
 
 ## O que isso muda na prática para quem pretende entrar com uma ação
 
-Se você recebe acima de R$ 5 mil e pretende pedir Justiça gratuita num processo futuro, já vale se organizar para reunir documentação que comprove concretamente sua incapacidade de arcar com as custas, como extratos bancários, comprovantes de despesas essenciais e declaração de imposto de renda, e não contar apenas com uma declaração simples de hipossuficiência.
+Se você recebe acima de R$ 5 mil e pretende pedir Justiça gratuita, comece a juntar provas de que não consegue pagar as custas: extratos bancários, comprovantes de despesas fixas e a declaração de imposto de renda. A declaração simples de hipossuficiência (o papel em que você afirma não ter dinheiro) não basta mais.
 
 Para quem já é parte em processos, ou pretende ajuizar ações em qualquer área do Direito, vale conversar com um advogado para entender exatamente como essa nova exigência se aplica ao seu caso concreto, já que a interpretação e a aplicação prática desses critérios pelos tribunais devem continuar se ajustando nos próximos meses.
 

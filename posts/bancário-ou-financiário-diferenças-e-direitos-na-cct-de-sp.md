@@ -1,5 +1,5 @@
 ---
-titulo: Bancário ou Financiário? Diferenças e Direitos na CCT de SP
+titulo: "Bancário ou financiário? Diferenças e direitos na CCT de SP"
 data: 2026-09-15
 tema: Categorias
 resumo: Entenda a diferença entre bancário e financiário, a jornada de 6 horas
@@ -16,7 +16,7 @@ Quem trabalha numa financeira, numa fintech de crédito ou numa correspondente b
 
 ## O que caracteriza um bancário
 
-A categoria bancária é regida por dispositivos próprios da CLT, especialmente os artigos 224 a 226, e abrange quem trabalha em bancos, casas bancárias e na Caixa Econômica Federal. A definição, no entanto, é mais ampla do que parece à primeira vista: também são considerados bancários os empregados de empresas de processamento de dados que prestam serviço exclusivamente para bancos do mesmo grupo econômico, conforme a Súmula nº 239 do TST, e trabalhadores terceirizados que atuam de forma exclusiva para instituições bancárias do mesmo conglomerado.
+A categoria bancária é regida por dispositivos próprios da CLT, especialmente os artigos 224 a 226, e abrange quem trabalha em bancos, casas bancárias e na Caixa Econômica Federal. A definição é mais ampla do que parece. Também são bancários os empregados de empresas de processamento de dados que prestam serviço exclusivamente para bancos do mesmo grupo econômico, conforme a Súmula nº 239 do TST, e trabalhadores terceirizados que atuam de forma exclusiva para instituições bancárias do mesmo conglomerado.
 
 O traço mais conhecido da categoria bancária é a jornada especial de 6 horas diárias e 30 horas semanais, prevista no artigo 224 da CLT, bem mais curta do que a jornada padrão de 8 horas diárias aplicável à maioria dos trabalhadores. Essa redução foi pensada em razão da natureza desgastante da atividade bancária, marcada por atenção constante, manuseio de valores e responsabilidade sobre operações de terceiros.
 
@@ -24,15 +24,15 @@ O traço mais conhecido da categoria bancária é a jornada especial de 6 horas 
 
 Financiário é o trabalhador que atua em empresas de crédito, financiamento ou investimento, também chamadas de financeiras, que não são tecnicamente bancos, mas exercem atividade financeira equiparável. A Súmula nº 55 do TST estabelece que essas empresas se equiparam aos estabelecimentos bancários para os efeitos do artigo 224 da CLT, o que significa que seus empregados também têm direito à jornada de 6 horas diárias, mesmo sem estarem formalmente vinculados a um banco.
 
-Um ponto de atenção reforçado pela jurisprudência recente: essa equiparação depende da atividade real exercida pela empresa, e não apenas do nome ou da formalidade contratual. O Tribunal Superior do Trabalho, através da tese vinculante fixada no IRR 261, em 2025, consolidou o entendimento de que empresas de crédito e financiamento se equiparam a estabelecimentos bancários para fins de jornada especial, independentemente da nomenclatura empresarial adotada. Isso significa que uma empresa chamada de "fintech" ou "correspondente bancário", mas que na prática analisa crédito, realiza empréstimos ou faz investimentos, pode ter seus trabalhadores reconhecidos como financiários, mesmo sem esse registro formal na CTPS, em razão do princípio da primazia da realidade, previsto no artigo 9º da CLT.
+A jurisprudência recente deixa claro que essa equiparação depende da atividade real exercida pela empresa, e não apenas do nome ou da formalidade contratual. O Tribunal Superior do Trabalho, através da tese vinculante fixada no IRR 261, em 2025, consolidou o entendimento de que empresas de crédito e financiamento se equiparam a estabelecimentos bancários para fins de jornada especial, independentemente da nomenclatura empresarial adotada. Isso significa que uma empresa chamada de "fintech" ou "correspondente bancário", mas que na prática analisa crédito, realiza empréstimos ou faz investimentos, pode ter seus trabalhadores reconhecidos como financiários, mesmo sem esse registro formal na CTPS, em razão do princípio da primazia da realidade, previsto no artigo 9º da CLT.
 
-## As diferenças que realmente importam na prática
+## As diferenças que importam na prática
 
 Apesar da jornada especial ser comum às duas categorias, bancário e financiário não são a mesma coisa, e essa distinção tem consequências jurídicas relevantes.
 
 **Convenção coletiva distinta.** Bancários têm sua CCT negociada entre a Fenaban, Federação Nacional dos Bancos, e o Comando Nacional dos Bancários, com o Sindicato dos Bancários e Financiários de São Paulo participando ativamente dessa mesa nacional. Já os financiários têm sua própria convenção, negociada com a Fenacrefi, Federação Interestadual das Instituições de Crédito, Financiamento e Investimento. Isso significa cláusulas de reajuste, benefícios e datas-base que podem seguir calendários e índices diferentes entre as duas categorias, mesmo estando ambas sob o guarda-chuva do mesmo sindicato em São Paulo.
 
-**Piso salarial diferente.** O piso da categoria bancária costuma ser superior ao piso da categoria financiária, refletindo negociações coletivas historicamente mais robustas do setor bancário tradicional, que envolve instituições de maior porte econômico.
+**Piso salarial diferente.** O piso da categoria bancária costuma ser superior ao piso da categoria financiária. Os bancos são instituições maiores, e o sindicato historicamente consegue acordos melhores com eles.
 
 **Benefícios específicos por CCT.** Ainda que a Súmula 55 do TST estenda o direito à jornada especial aos financiários, ela não estende automaticamente todos os demais benefícios previstos na CCT dos bancários, como determinados adicionais, participação nos lucros e resultados em moldes específicos ou cláusulas sociais próprias daquela negociação. Cada categoria segue os termos da própria convenção coletiva aplicável.
 
@@ -40,19 +40,19 @@ Apesar da jornada especial ser comum às duas categorias, bancário e financiár
 
 A negociação coletiva da categoria bancária costuma seguir calendário de data-base em 1º de setembro, com mesa única nacional envolvendo o Comando Nacional dos Bancários e a Fenaban. Para o período recente de negociação em 2026, a categoria avançou para garantir reposição integral da inflação, medida pelo INPC, além de aumento real adicional sobre salários e demais verbas, incluindo participação nos lucros e resultados e vales refeição e alimentação.
 
-Entre as conquistas mais recentes negociadas para a categoria bancária, destaca-se também a cláusula de direito à desconexão, voltada a assegurar que o tempo de descanso do bancário fora da jornada de trabalho seja efetivamente respeitado, um tema que ganhou força diante da intensificação do trabalho remoto e híbrido no setor.
+Uma conquista recente dos bancários é a cláusula de direito à desconexão: fora da jornada, o bancário não precisa responder ao trabalho. O tema ganhou força com o aumento do trabalho remoto e híbrido no setor.
 
 ## O que a CCT de São Paulo prevê para os financiários
 
 A categoria financiária segue negociação própria com a Fenacrefi, também com participação do Sindicato dos Bancários e Financiários de São Paulo, que representa ambas as categorias na capital paulista. Convenções coletivas recentes da categoria garantiram reposição da inflação medida pelo INPC, acrescida de ganho real sobre salários e demais verbas, além da manutenção de cláusulas sociais previamente conquistadas pela categoria.
 
-Vale destacar que, por vezes, as negociações dos financiários avançam num ritmo diferente das dos bancários, o que pode gerar defasagem temporária entre as duas categorias em determinados períodos, mesmo estando ambas representadas pelo mesmo sindicato profissional na cidade.
+Às vezes, as negociações dos financiários avançam num ritmo diferente das dos bancários, o que pode gerar defasagem temporária entre as duas categorias em determinados períodos, mesmo estando ambas representadas pelo mesmo sindicato profissional na cidade.
 
 ## A exceção da jornada: cargos de confiança e gerência
 
 Nem todo bancário ou financiário tem direito automático à jornada de 6 horas. O parágrafo 2º do artigo 224 da CLT excepciona os ocupantes de cargos de confiança, direção, gerência, fiscalização, chefia ou equivalentes, que recebam gratificação de função não inferior a um terço do salário do cargo efetivo. Para esses casos, a jornada pode chegar a 8 horas diárias, totalizando 44 horas semanais.
 
-A jurisprudência trabalhista é rigorosa, no entanto, ao exigir que o cargo de confiança seja real, com poderes efetivos de gestão, e não apenas nominal. Cabe ao empregador o ônus de comprovar que o trabalhador realmente exercia funções compatíveis com essa exceção, já que a regra geral, tanto para bancários quanto para financiários, continua sendo a jornada especial de 6 horas.
+A jurisprudência trabalhista é rigorosa, no entanto, ao exigir que o cargo de confiança seja real, com poderes efetivos de gestão, e não apenas nominal. Cabe ao empregador o ônus de comprovar que o trabalhador exercia funções compatíveis com essa exceção, já que a regra geral, tanto para bancários quanto para financiários, continua sendo a jornada especial de 6 horas.
 
 ## Por que essa distinção importa tanto para quem trabalha no setor em São Paulo
 
@@ -63,7 +63,7 @@ Nesses casos, o trabalhador pode buscar reconhecimento judicial do enquadramento
 ## Perguntas frequentes
 
 **Financiário tem direito à mesma jornada de 6 horas do bancário?**
-Sim. A Súmula nº 55 do TST equipara empresas de crédito, financiamento ou investimento aos estabelecimentos bancários para os efeitos do artigo 224 da CLT, garantindo aos financiários a mesma jornada especial.
+Sim. A Súmula nº 55 do TST equipara empresas de crédito, financiamento ou investimento aos estabelecimentos bancários para os efeitos do artigo 224 da CLT. Por isso, os financiários têm a mesma jornada especial.
 
 **Se minha empresa não me registrou como financiário, ainda tenho direito à jornada reduzida?**
 Pode ter, sim, dependendo da atividade real exercida. A jurisprudência aplica o princípio da primazia da realidade: se você analisa crédito, faz financiamentos ou trabalha com investimentos, a jornada de 6 horas pode ser reconhecida independentemente do registro formal na CTPS.

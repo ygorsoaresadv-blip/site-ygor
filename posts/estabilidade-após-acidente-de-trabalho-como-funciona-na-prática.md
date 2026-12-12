@@ -1,5 +1,5 @@
 ---
-titulo: "Estabilidade Após Acidente de Trabalho: Como Funciona na Prática"
+titulo: "Estabilidade após acidente de trabalho: como funciona na prática"
 data: 2026-07-30
 tema: Saúde e segurança
 resumo: Entenda a estabilidade acidentária de 12 meses, os requisitos do artigo
@@ -10,7 +10,7 @@ tags: estabilidade acidentária, artigo 118 lei 8213, Súmula 378 TST, Tema 125
 ---
 ## Sofreu acidente de trabalho? Entenda a estabilidade de 12 meses e quando ela existe mesmo sem afastamento longo
 
-Voltar ao trabalho depois de um acidente já é desafiador o suficiente sem ter que lidar, além disso, com o medo de ser demitido logo em seguida. Por isso a legislação brasileira criou uma proteção específica para esse momento: a estabilidade acidentária, um período em que a empresa fica impedida de dispensar o trabalhador sem justa causa, justamente para dar tempo de recuperação sem o peso adicional da insegurança no emprego.
+Voltar ao trabalho depois de um acidente já é desafiador o suficiente sem ter que lidar também com o medo de ser demitido logo em seguida. Por isso a legislação brasileira criou uma proteção específica para esse momento: a estabilidade acidentária, um período em que a empresa fica impedida de dispensar o trabalhador sem justa causa, para dar tempo de recuperação sem o peso adicional da insegurança no emprego.
 
 O que pouca gente sabe é que essa proteção passou por uma mudança importante na jurisprudência do Tribunal Superior do Trabalho recentemente, e hoje ela alcança situações que antes ficavam de fora. Entender como isso funciona pode ser a diferença entre aceitar uma demissão indevida e buscar a reintegração ao emprego ou uma indenização equivalente.
 
@@ -30,7 +30,7 @@ Isso significava, na prática, que o trabalhador que se acidentava mas ficava af
 
 ### A mudança recente: o Tema 125 do TST
 
-Esse cenário mais restritivo foi significativamente flexibilizado com a fixação da tese jurídica do Tema 125 do TST, que tem caráter vinculante e deve ser observada obrigatoriamente pelos Tribunais Regionais e Varas do Trabalho, diferente de uma súmula comum, que serve apenas como orientação.
+O Tema 125 do TST flexibilizou bastante essa regra, que tem caráter vinculante e deve ser observada obrigatoriamente pelos Tribunais Regionais e Varas do Trabalho, diferente de uma súmula comum, que serve apenas como orientação.
 
 A tese fixada nesse tema estabelece que é possível reconhecer o direito à estabilidade provisória do artigo 118 da Lei nº 8.213/91 mesmo que não tenha havido afastamento superior a 15 dias, nem a percepção do auxílio-doença acidentário, desde que fique comprovado o nexo causal ou concausal entre a doença e a atividade laboral.
 
@@ -40,7 +40,7 @@ Essa mudança amplia consideravelmente o alcance da proteção. Na prática, um 
 
 Outro ponto relevante, já previsto na segunda parte do item II da Súmula 378, é que a estabilidade pode ser reconhecida mesmo quando a doença profissional é constatada por perícia médica depois de o contrato de trabalho já ter sido encerrado. Se o laudo pericial, produzido no curso de uma ação trabalhista, confirma que a doença tem relação de causalidade com as atividades exercidas durante o contrato, o direito à estabilidade se mantém, ainda que o diagnóstico tenha vindo à tona apenas após a dispensa.
 
-Isso é especialmente relevante para doenças ocupacionais de desenvolvimento silencioso, como problemas relacionados à coluna, à audição ou lesões por esforço repetitivo, que muitas vezes só se manifestam de forma clara ou são diagnosticadas com precisão bem depois do afastamento formal do trabalhador da empresa.
+Isso é especialmente relevante para doenças ocupacionais de desenvolvimento silencioso, como problemas relacionados à coluna, à audição ou lesões por esforço repetitivo, que muitas vezes só aparecem ou são diagnosticadas bem depois do afastamento formal do trabalhador da empresa.
 
 ### Como funciona na prática, e o que fazer se a empresa demitir durante o período protegido
 
@@ -78,6 +78,6 @@ BRASIL. Lei nº 8.213, de 24 de julho de 1991. Dispõe sobre os Planos de Benef�
 
 TST. Súmula nº 378 do Tribunal Superior do Trabalho. Estabilidade Provisória. Acidente do Trabalho. Art. 118 da Lei nº 8.213/91. Disponível em: <https://www3.tst.jus.br/jurisprudencia/Sumulas_com_indice/Sumulas_Ind_351_400.html#SUM-378>
 
-RUEDIGER ADVOGADOS ASSOCIADOS. TST - Súmula nº 378 e tema nº 125 - Estabilidade Provisória de Emprego. 13 maio 2025. Disponível em: <https://ruediger.adv.br/tst-sumula-no-378-e-tema-no-125-estabilidade-provisoria-de-emprego/>
+RUEDIGER ADVOGADOS ASSOCIADOS. TST, Súmula nº 378 e tema nº 125: Estabilidade Provisória de Emprego. 13 maio 2025. Disponível em: <https://ruediger.adv.br/tst-sumula-no-378-e-tema-no-125-estabilidade-provisoria-de-emprego/>
 
 MARIA TEIXEIRA ADVOGADOS. Estabilidade acidentária: 12 meses e art. 118 da Lei 8.213/91. Disponível em: <https://mariateixeiraadv.com.br/estabilidade-acidentaria-art-118-lei-8213/>

@@ -1,5 +1,5 @@
 ---
-titulo: "Piso da Enfermagem: Diferenças Salariais e Divisor 220 na 12x36"
+titulo: "Piso da enfermagem: diferenças salariais e divisor 220 na 12x36"
 data: 2026-07-23
 tema: Categorias
 resumo: Entenda como calcular diferenças salariais do piso da enfermagem, os
@@ -23,9 +23,9 @@ Esses valores estão em vigor desde agosto de 2022 e, até hoje, não sofreram r
 
 ### Quem é obrigado a pagar o piso
 
-A obrigatoriedade do piso alcança tanto instituições públicas quanto entidades privadas, incluindo hospitais e clínicas filantrópicas detentoras do Certificado de Entidade Beneficente de Assistência Social, o chamado CEBAS. Instituições que prestam mais de 60% de seus atendimentos ao Sistema Único de Saúde se enquadram nos critérios de elegibilidade para receber assistência financeira federal destinada justamente a custear essa equalização salarial.
+A obrigatoriedade do piso alcança tanto instituições públicas quanto entidades privadas, incluindo hospitais e clínicas filantrópicas detentoras do Certificado de Entidade Beneficente de Assistência Social, o chamado CEBAS. Instituições que prestam mais de 60% de seus atendimentos ao Sistema Único de Saúde se enquadram nos critérios de elegibilidade para receber assistência financeira federal destinada a custear essa equalização salarial.
 
-Vale um esclarecimento importante sobre o setor privado: o Supremo Tribunal Federal decidiu que, nesse setor, o piso deve ser observado em harmonia com acordos e convenções coletivas de trabalho da categoria, o que pode gerar particularidades na aplicação conforme a base territorial e o sindicato profissional envolvido. Ainda assim, a regra geral é clara: o empregador que se enquadra nos critérios de recebimento de repasse federal se torna destinatário direto do custeio, e isso reforça sua obrigação de aplicar o piso corretamente ao trabalhador.
+Vale um esclarecimento importante sobre o setor privado: o Supremo Tribunal Federal decidiu que, nesse setor, o piso deve ser observado em harmonia com acordos e convenções coletivas de trabalho da categoria, o que pode gerar particularidades na aplicação conforme a base territorial e o sindicato profissional envolvido. Ainda assim, a regra geral é clara: o empregador que se enquadra nos critérios de recebimento de repasse federal recebe o custeio diretamente e, por isso, tem ainda mais obrigação de aplicar o piso corretamente ao trabalhador.
 
 ### Como identificar se você recebe menos do que deveria
 
@@ -41,7 +41,7 @@ A vigência plena dos novos patamares remuneratórios da enfermagem tem como mar
 
 Um dos pontos que mais gera controvérsia no cálculo de diferenças salariais de profissionais de enfermagem é o divisor usado para chegar ao valor da hora trabalhada, especialmente para quem cumpre escala 12x36, ou seja, 12 horas de trabalho seguidas de 36 horas de descanso.
 
-A jurisprudência consolidada do Tribunal Superior do Trabalho é firme nesse sentido: para a escala 12x36, o divisor aplicável é o 220. O TST já decidiu que em se tratando de trabalho submetido ao regime de 12x36 horas, o divisor adotado deve ser o 220. Em outro julgado, a Corte esclareceu o raciocínio por trás dessa regra, entendendo que no regime especial de 12x36, o trabalho extraordinário só se caracteriza quando a jornada semanal ultrapassa a 44ª hora, o que leva à adoção do divisor 220 para o cálculo do salário-hora.
+A jurisprudência consolidada do Tribunal Superior do Trabalho é firme: para a escala 12x36, o divisor aplicável é o 220. O TST já decidiu que em se tratando de trabalho submetido ao regime de 12x36 horas, o divisor adotado deve ser o 220. Em outro julgado, a Corte esclareceu o raciocínio por trás dessa regra, entendendo que no regime especial de 12x36, o trabalho extraordinário só se caracteriza quando a jornada semanal ultrapassa a 44ª hora, o que leva à adoção do divisor 220 para o cálculo do salário-hora.
 
 Na prática, esse divisor reflete a média de horas trabalhadas em um mês que tecnicamente possui quatro semanas e meia, e é ele que deve ser usado para transformar o valor mensal do piso em valor de hora, para fins de cálculo de horas extras e de diferenças salariais devidas a quem cumpre esse tipo de escala.
 
@@ -49,7 +49,7 @@ Na prática, esse divisor reflete a média de horas trabalhadas em um mês que t
 
 Outro erro comum de empregadores é tentar justificar um pagamento inferior ao piso alegando que a jornada 12x36 seria "reduzida" em comparação a jornadas convencionais. Esse argumento não encontra respaldo na jurisprudência trabalhista. O entendimento consolidado é o de que a validade desse regime especial já pressupõe uma compensação por meio de períodos maiores de descanso, sem que isso implique redução do valor remuneratório mensal integral.
 
-Ou seja, o profissional em regime 12x36 tem direito ao piso salarial completo da sua função, sem qualquer proporcionalização baseada na carga horária dessa escala especial. Reduzir o pagamento sob esse pretexto desvirtua a finalidade protetiva da norma e rompe o equilíbrio econômico do contrato de trabalho.
+O profissional em regime 12x36 tem direito ao piso salarial completo da sua função, sem qualquer proporcionalização baseada na carga horária dessa escala especial. Reduzir o pagamento sob esse pretexto desvirtua a finalidade protetiva da norma e rompe o equilíbrio econômico do contrato de trabalho.
 
 ### Os reflexos das diferenças salariais em outras verbas
 

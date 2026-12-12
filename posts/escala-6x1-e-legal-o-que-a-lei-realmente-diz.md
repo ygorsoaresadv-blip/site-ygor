@@ -1,5 +1,5 @@
 ---
-titulo: Escala 6x1 é Legal? O Que a Lei Realmente Diz
+titulo: "Escala 6x1 é legal? O que a lei diz"
 data: 2026-07-12
 tema: Jornada
 resumo: A escala 6x1, seis dias de trabalho para um de folga, é uma das mais
@@ -35,7 +35,7 @@ Mesmo sendo permitida, a escala 6x1 frequentemente esconde irregularidades que g
 
 ## O debate sobre o fim da escala 6x1
 
-Existe uma discussão em andamento sobre limitar ou extinguir a escala 6x1, com propostas que buscam garantir mais dias de descanso. É um tema em evolução, e mudanças podem ocorrer. Por isso, é importante acompanhar e, principalmente, conhecer os direitos que já existem hoje.
+Existe uma discussão em andamento sobre limitar ou extinguir a escala 6x1, com propostas que buscam garantir mais dias de descanso. É um tema em evolução, e mudanças podem ocorrer. Enquanto isso, conheça os direitos que já existem hoje.
 
 ## Quais são os seus direitos hoje
 

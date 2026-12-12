@@ -1,5 +1,5 @@
 ---
-titulo: Não Pagar Adicional de Insalubridade Pode Gerar Rescisão Indireta
+titulo: "Não pagar adicional de insalubridade pode gerar rescisão indireta"
 data: 2026-07-28
 tema: Rescisão
 resumo: TST decide que a supressão do adicional de insalubridade configura falta
@@ -11,9 +11,9 @@ tags: rescisão indireta, adicional de insalubridade, artigo 483 CLT, TST, falta
 ---
 ## Empresa não paga adicional de insalubridade? O TST diz que isso pode justificar sua saída com todos os direitos
 
-Receber menos do que deveria já é ruim. Receber menos do que deveria durante meses, mesmo sabendo que o direito existe, é um tipo diferente de desgaste, e a Justiça do Trabalho acabou de reforçar que esse desgaste tem nome jurídico e consequência prática: pode configurar falta grave do empregador, suficiente para o próprio trabalhador pedir o rompimento do contrato com direito a todas as verbas de uma demissão sem justa causa.
+Receber menos do que deveria já é ruim. Receber menos do que deveria durante meses, sabendo que o direito existe, desgasta. A Justiça do Trabalho decidiu que isso pode ser falta grave do empregador. Com ela, o próprio trabalhador pode romper o contrato e receber todas as verbas de uma demissão sem justa causa.
 
-Foi essa a conclusão da 2ª Turma do Tribunal Superior do Trabalho num caso envolvendo uma recepcionista de clínica oncológica que deixou de receber o adicional de insalubridade a que tinha direito. A decisão, divulgada nesta segunda-feira, 27 de julho, reforça um entendimento que vale para qualquer trabalhador na mesma situação, não apenas para quem atua na área da saúde.
+Foi essa a conclusão da 2ª Turma do Tribunal Superior do Trabalho num caso envolvendo uma recepcionista de clínica oncológica que deixou de receber o adicional de insalubridade a que tinha direito. A decisão, divulgada em 27 de julho, segue um entendimento que vale para qualquer trabalhador na mesma situação, não apenas para quem atua na área da saúde.
 
 ### O caso que chegou ao TST
 
@@ -33,15 +33,15 @@ Com esse entendimento, a Turma conheceu do recurso por violação ao artigo 483,
 
 ### Por que essa decisão importa para além do caso concreto
 
-O ponto mais relevante dessa decisão não é apenas o resultado a favor da trabalhadora, é o raciocínio jurídico usado para chegar até ele. Ele reforça que verbas de natureza salarial que deveriam ser pagas com regularidade, como o adicional de insalubridade, não são "detalhe" no contrato de trabalho. Deixar de pagá-las de forma reiterada rompe justamente o equilíbrio contratual que sustenta a relação de emprego, e isso tem peso jurídico suficiente para autorizar que o próprio trabalhador encerre o vínculo, sem precisar esperar ser demitido ou pedir demissão por conta própria, perdendo direitos no processo.
+O ponto mais relevante dessa decisão não é apenas o resultado a favor da trabalhadora, é o raciocínio jurídico usado para chegar até ele. Para o tribunal, verbas de natureza salarial que deveriam ser pagas com regularidade, como o adicional de insalubridade, não são "detalhe" no contrato de trabalho. Deixar de pagá-las mês após mês rompe o equilíbrio contratual que sustenta a relação de emprego, e isso tem peso jurídico suficiente para autorizar que o próprio trabalhador encerre o vínculo, sem precisar esperar ser demitido ou pedir demissão por conta própria, perdendo direitos no processo.
 
-Vale lembrar que a rescisão indireta funciona como o oposto de uma demissão comum pedida pelo trabalhador: quando reconhecida judicialmente, ela produz os mesmos efeitos de uma dispensa sem justa causa promovida pela empresa, garantindo acesso a aviso prévio, multa de 40% do FGTS, seguro-desemprego e demais verbas rescisórias integrais.
+A rescisão indireta é o oposto de uma demissão comum pedida pelo trabalhador: quando reconhecida judicialmente, ela produz os mesmos efeitos de uma dispensa sem justa causa promovida pela empresa, com aviso prévio, multa de 40% do FGTS, seguro-desemprego e demais verbas rescisórias integrais.
 
 ### Insalubridade não paga e rescisão indireta: o que precisa estar comprovado
 
 A decisão do TST não abre uma porta automática para qualquer trabalhador que ache que tem direito ao adicional. Alguns elementos precisam estar presentes e comprovados:
 
-No caso julgado, a sentença de primeira instância já havia afastado a tese de perdão tácito justamente porque a irregularidade se renovava mês a mês, o que reforça a gravidade contínua da conduta patronal.
+No caso julgado, a sentença de primeira instância já havia afastado a tese de perdão tácito porque a irregularidade se repetia todo mês.
 
 ### Perguntas frequentes
 
@@ -49,7 +49,7 @@ No caso julgado, a sentença de primeira instância já havia afastado a tese de
 Não necessariamente. É preciso que o descumprimento seja reiterado e que fique demonstrada a gravidade da falta, capaz de tornar insustentável a continuidade do vínculo, conforme avaliação do artigo 483, "d", da CLT.
 
 **O que é rescisão indireta e como ela difere de pedido de demissão?**
-É o reconhecimento judicial de que a empresa cometeu falta grave, permitindo ao trabalhador encerrar o contrato com os mesmos direitos de uma dispensa sem justa causa, diferente do pedido de demissão comum, que não gera acesso a multa do FGTS ou seguro-desemprego.
+É o reconhecimento judicial de que a empresa cometeu falta grave. Com ele, o trabalhador pode encerrar o contrato com os mesmos direitos de uma dispensa sem justa causa, diferente do pedido de demissão comum, que não gera acesso a multa do FGTS ou seguro-desemprego.
 
 **Preciso de laudo pericial para provar que tenho direito ao adicional de insalubridade?**
 Em regra sim. A caracterização da insalubridade depende de perícia técnica, conforme o artigo 195 da CLT, que confirma a exposição a agente nocivo acima dos limites legais.

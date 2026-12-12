@@ -1,5 +1,5 @@
 ---
-titulo: "Direitos dos Aeronautas: O Que Muda em Relação à CLT Comum"
+titulo: "Direitos dos aeronautas: o que muda em relação à CLT comum"
 data: 2026-08-28
 tema: Categorias
 resumo: "Entenda os direitos diferenciados dos aeronautas: limites de voo,
@@ -23,13 +23,13 @@ A própria lei prevê que a autoridade de aviação civil brasileira deve regula
 
 ### Limites de horas de voo e de pousos por jornada
 
-Um dos pontos mais característicos da Lei do Aeronauta é que ela não trabalha apenas com limite de horas trabalhadas, mas também com limite de pousos, já que cada pouso e decolagem representa um momento de maior exigência de concentração da tripulação. O artigo 31 da lei estabelece, por exemplo, que tripulantes empregados em determinado serviço aéreo têm direito a limites específicos conforme a composição da equipe: 8 horas de voo e 4 pousos, no caso de tripulação mínima ou simples, e até 11 horas de voo e 5 pousos, quando a tripulação é composta de forma reforçada.
+Um dos pontos mais característicos da Lei do Aeronauta é que ela não trabalha apenas com limite de horas trabalhadas, mas também com limite de pousos, já que cada pouso e decolagem representa um momento de maior exigência de concentração da tripulação. O artigo 31 da lei estabelece, por exemplo, que tripulantes empregados em determinado serviço aéreo têm direito a limites específicos conforme a composição da equipe: 8 horas de voo e 4 pousos, no caso de tripulação mínima ou simples, e até 11 horas de voo e 5 pousos, quando a tripulação é reforçada.
 
-Essa lógica de limitar tanto o tempo quanto a quantidade de manobras críticas não existe em praticamente nenhuma outra categoria profissional regida pela CLT, justamente porque nenhuma outra atividade combina, da mesma forma, jornada prolongada com decisões técnicas de altíssimo risco repetidas várias vezes ao longo do dia de trabalho.
+Essa lógica de limitar tanto o tempo quanto a quantidade de manobras críticas não existe em quase nenhuma outra categoria regida pela CLT, porque nenhuma outra atividade combina, da mesma forma, jornada prolongada com decisões técnicas de altíssimo risco repetidas várias vezes ao longo do dia de trabalho.
 
 ### O conceito de "viagem" e como ele muda a lógica da jornada
 
-Outro ponto que diferencia significativamente o aeronauta do trabalhador comum é o conceito de viagem, previsto no artigo 45 da lei, definido como o trabalho realizado pelo tripulante desde a saída de sua base contratual até o seu regresso. Uma viagem pode compreender mais de uma jornada, e o tripulante pode cumprir uma combinação de voos, passando inclusive por sua base contratual sem ser dispensado do serviço, desde que a programação siga a escala definida.
+Outro ponto que separa o aeronauta do trabalhador comum é o conceito de viagem, previsto no artigo 45 da lei, definido como o trabalho realizado pelo tripulante desde a saída de sua base contratual até o seu regresso. Uma viagem pode compreender mais de uma jornada, e o tripulante pode cumprir uma combinação de voos, passando inclusive por sua base contratual sem ser dispensado do serviço, desde que a programação siga a escala definida.
 
 Isso significa que o aeronauta pode ficar dias fora de casa, cumprindo diversas jornadas de trabalho dentro de uma única viagem, uma lógica de organização do tempo de trabalho que não tem equivalente direto nas relações trabalhistas comuns, onde jornada e dia de trabalho normalmente coincidem de forma mais simples.
 
@@ -37,15 +37,15 @@ Isso significa que o aeronauta pode ficar dias fora de casa, cumprindo diversas 
 
 A jornada de trabalho do aeronauta não termina no momento em que a aeronave pousa. Pela regra geral, ela se encerra 30 minutos após a parada do motor em voos domésticos, e 45 minutos após a parada em voos internacionais, tempo destinado a procedimentos pós-voo, como desembarque, entrega de relatórios e outras formalidades operacionais.
 
-Vale um esclarecimento importante sobre remuneração nesse ponto: a jurisprudência do Tribunal Superior do Trabalho já pacificou o entendimento de que as horas em solo do aeronauta já estão remuneradas dentro do salário fixo previsto em lei, não havendo que se falar em pagamento complessivo, ou seja, em cobrança adicional automática por esse período, salvo situações específicas previstas em norma coletiva ou quando extrapolados os limites legais.
+Sobre a remuneração: o Tribunal Superior do Trabalho já pacificou que as horas em solo do aeronauta estão pagas dentro do salário fixo previsto em lei. Por isso, não há pagamento adicional automático por esse período. As exceções são a norma coletiva que preveja outra coisa e o excesso dos limites legais.
 
 ### Intervalo para alimentação com regras próprias
 
-O artigo 64 da lei trata do intervalo para alimentação do tripulante, com uma peculiaridade importante: esse intervalo não é computado dentro da duração da jornada de trabalho, diferente da lógica geral aplicada à maioria dos trabalhadores da CLT. Isso reforça o quanto a legislação do aeronauta constrói uma contabilidade de tempo de trabalho totalmente própria, ajustada às particularidades da atividade em voo.
+O artigo 64 da lei trata do intervalo para alimentação do tripulante, com uma peculiaridade importante: esse intervalo não é computado dentro da duração da jornada de trabalho, diferente da lógica geral aplicada à maioria dos trabalhadores da CLT. A lei do aeronauta tem, portanto, um jeito próprio de contar o tempo de trabalho, feito para a atividade em voo.
 
 ### Ampliação da jornada e folgas compensatórias obrigatórias
 
-A lei também prevê situações em que a jornada pode ser ampliada, mediante contrapartida obrigatória em folgas. O artigo 50 permite, em determinadas hipóteses, ampliação da jornada em até 36 horas, mas condiciona essa ampliação à concessão de dois períodos adicionais de folga ao tripulante dentro do mesmo mês em que ocorreu a extrapolação. Essa exigência de compensação automática, vinculada por lei, é outro ponto que diferencia a categoria: o excesso de jornada não vira apenas hora extra em dinheiro, ele gera obrigatoriamente descanso equivalente, justamente pela preocupação com a fadiga acumulada.
+A lei também prevê situações em que a jornada pode ser ampliada, mediante contrapartida obrigatória em folgas. O artigo 50 permite, em determinadas hipóteses, ampliação da jornada em até 36 horas, mas condiciona essa ampliação à concessão de dois períodos adicionais de folga ao tripulante dentro do mesmo mês em que ocorreu a extrapolação. Essa exigência de compensação automática, vinculada por lei, é outro ponto que diferencia a categoria: o excesso de jornada não vira apenas hora extra em dinheiro, ele gera obrigatoriamente descanso equivalente, por causa da fadiga acumulada.
 
 ### Restrição rígida à terceirização
 
@@ -59,7 +59,7 @@ Também há regra própria para o cálculo de férias e décimo terceiro salári
 
 ### Convenção coletiva com peso relevante na categoria
 
-Além dos direitos previstos diretamente na lei, a Convenção Coletiva de Trabalho dos Aeronautas costuma agregar benefícios adicionais, como pisos salariais específicos por função, valores mínimos de diária de alimentação durante viagens e outras condições negociadas periodicamente entre o sindicato da categoria e as empresas aéreas. Isso reforça um traço já comum ao Direito do Trabalho brasileiro, mas especialmente relevante para essa categoria: a lei estabelece o piso de proteção, e a negociação coletiva frequentemente amplia esses direitos.
+Além dos direitos previstos diretamente na lei, a Convenção Coletiva de Trabalho dos Aeronautas costuma agregar benefícios adicionais, como pisos salariais específicos por função, valores mínimos de diária de alimentação durante viagens e outras condições negociadas periodicamente entre o sindicato da categoria e as empresas aéreas. Aqui vale uma regra comum a todo o Direito do Trabalho, com peso maior para essa categoria: a lei estabelece o piso de proteção, e a negociação coletiva frequentemente amplia esses direitos.
 
 ### Perguntas frequentes
 

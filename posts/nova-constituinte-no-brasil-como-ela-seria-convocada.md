@@ -1,5 +1,5 @@
 ---
-titulo: "Nova Constituinte no Brasil: Como Ela Seria Convocada?"
+titulo: "Nova constituinte no Brasil: como ela seria convocada?"
 data: 2026-10-23
 tema: Além do trabalho
 resumo: A Constituição de 1988 não prevê uma nova constituinte. Veja o que dizem
@@ -33,7 +33,7 @@ Aqui começa a divergência. Existem, em linhas gerais, duas correntes.
 
 A primeira, mais comum nas propostas já apresentadas, sustenta que o próprio Congresso poderia aprovar uma emenda constitucional que convoque a assembleia. Foi esse o desenho de iniciativas como a PEC 384/2009, que tratava de constituinte para a reforma política. A lógica é a seguinte: se só a PEC altera a Constituição, é por PEC que se criaria o mecanismo de convocação, com os três quintos exigidos em cada Casa e em dois turnos.
 
-O precedente histórico mais citado é o de 1985. A Emenda Constitucional nº 26 convocou os membros da Câmara e do Senado para se reunirem em Assembleia Nacional Constituinte, que começou a trabalhar em 1º de fevereiro de 1987. Ou seja, a Constituição atual nasceu de uma emenda à Constituição anterior. Só que aquele era um momento de transição de um regime autoritário para a democracia, com ordem jurídica diferente da atual, e por isso o paralelo é discutível.
+O precedente histórico mais citado é o de 1985. A Emenda Constitucional nº 26 convocou os membros da Câmara e do Senado para se reunirem em Assembleia Nacional Constituinte, que começou a trabalhar em 1º de fevereiro de 1987. A Constituição atual nasceu, portanto, de uma emenda à Constituição anterior. Só que aquele era um momento de transição de um regime autoritário para a democracia, com ordem jurídica diferente da atual, e por isso o paralelo é discutível.
 
 ### A via do plebiscito: consultar o povo antes
 
@@ -61,7 +61,7 @@ Os defensores respondem que a convocação seguiria procedimentos da própria or
 
 ## Constituinte exclusiva ou constituinte originária?
 
-A distinção é essencial para qualquer leitor que queira avaliar uma proposta.
+Quem quiser avaliar uma proposta precisa ter essa diferença em mente.
 
 A constituinte exclusiva, ou revisora, é a que nasce dentro da ordem atual, convocada por PEC ou autorizada por plebiscito, com tema delimitado. Ela tem um caminho jurídico defendido por parte da doutrina, ainda que contestado.
 
@@ -84,7 +84,7 @@ Se um dia houver proposta concreta, são estas as perguntas que ajudam a avaliá
 ## Perguntas frequentes
 
 **A Constituição de 1988 permite convocar uma nova constituinte?**
-Não há previsão expressa. O único caminho formal para alterar o texto é a PEC do artigo 60. Se uma constituinte pode ser convocada por esse meio é justamente o ponto em disputa entre os juristas.
+Não há previsão expressa. O único caminho formal para alterar o texto é a PEC do artigo 60. Se uma constituinte pode ser convocada por esse meio é o ponto em disputa entre os juristas.
 
 **O presidente da República pode convocar um plebiscito sobre constituinte?**
 Não diretamente. A competência para convocar plebiscito é exclusiva do Congresso Nacional, nos termos do artigo 49, inciso XV, e a iniciativa se faz por decreto legislativo apresentado por parlamentares.

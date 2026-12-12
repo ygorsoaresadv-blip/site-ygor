@@ -40,7 +40,7 @@ O decreto foi assinado pelo presidente Lula e pelo ministro do Trabalho, Luiz Ma
 
 ### Artigo 1º: a quem o decreto se aplica
 
-**Texto do artigo:** "Art. 1º Este Decreto dispõe sobre a duração normal do trabalho e o repouso semanal remunerado, na forma estabelecida na Emenda à Constituição nº 141, de 16 de outubro de 2026, observado o disposto na Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, na Lei nº 605, de 5 de janeiro de 1949, e na legislação específica. Parágrafo único. As disposições deste Decreto aplicam-se aos empregados urbanos, aos empregados rurais, aos empregados domésticos e, no que couber, aos trabalhadores avulsos, na forma estabelecida no art. 7º, caput, inciso XXXIV, e § 1º, da Constituição."
+**Texto do artigo:** "Art. 1º Este Decreto dispõe sobre a duração normal do trabalho e o repouso semanal remunerado, na forma estabelecida na Emenda à Constituição nº 141, de 16 de outubro de 2026, observado o disposto na Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, na Lei nº 605, de 5 de janeiro de 1949, e na legislação específica. Parágrafo único. As disposições deste Decreto aplicam-se aos empregados urbanos, aos empregados rurais, aos empregados domésticos e, no que couber, aos trabalhadores avulsos, na forma estabelecida no art. 7º, caput, inciso XXXIV, e parágrafo 1º, da Constituição."
 
 O artigo 1º diz do que o decreto trata e quem ele alcança. A nova jornada vale para quem trabalha na cidade, no campo e em casa de família, e também, no que for compatível, para os trabalhadores avulsos, como os portuários, que prestam serviço a várias empresas por meio de um sindicato ou órgão gestor.
 
@@ -64,7 +64,7 @@ Na 12x36, muito comum em hospitais, portarias e vigilância, a pessoa trabalha 1
 
 ### Artigo 4º: o descanso semanal e as escalas especiais ficam com o Ministério do Trabalho
 
-**Texto do artigo:** "Art. 4º Ato do Ministro de Estado do Trabalho e Emprego disporá sobre a aplicação do repouso semanal remunerado, na forma prevista na Lei nº 605, de 5 de janeiro de 1949, e dos regimes especiais de jornada, nos termos do disposto no art. 7º, § 3º, da Constituição."
+**Texto do artigo:** "Art. 4º Ato do Ministro de Estado do Trabalho e Emprego disporá sobre a aplicação do repouso semanal remunerado, na forma prevista na Lei nº 605, de 5 de janeiro de 1949, e dos regimes especiais de jornada, nos termos do disposto no art. 7º, parágrafo 3º, da Constituição."
 
 A Lei 605, de 1949, é a lei que regula o descanso semanal remunerado. Ela foi escrita para um único dia de folga, de 24 horas seguidas, de preferência no domingo. Já os regimes especiais são as escalas de setores que não param, como comércio, saúde e transporte, e que a emenda permite tratar de forma diferenciada.
 
@@ -72,7 +72,7 @@ A Lei 605, de 1949, é a lei que regula o descanso semanal remunerado. Ela foi e
 
 ### Artigo 5º: o novo cálculo do valor da hora
 
-**Texto do artigo:** "Art. 5º Aos empregados em qualquer atividade privada, sujeitos à duração normal do trabalho, será aplicado para o cálculo do salário-hora: I - o divisor 210, quando a duração normal máxima do trabalho for de quarenta e duas horas semanais; e II - o divisor 200, quando a duração normal máxima do trabalho for de quarenta horas semanais. Parágrafo único. O disposto neste artigo não afasta a aplicação de divisor inferior previsto em lei, convenção ou acordo coletivo de trabalho ou decorrente de jornada contratual inferior à duração normal semanal, e deverá prevalecer, em qualquer hipótese, o divisor mais favorável ao empregado."
+**Texto do artigo:** "Art. 5º Aos empregados em qualquer atividade privada, sujeitos à duração normal do trabalho, será aplicado para o cálculo do salário-hora: I, o divisor 210, quando a duração normal máxima do trabalho for de quarenta e duas horas semanais; e II, o divisor 200, quando a duração normal máxima do trabalho for de quarenta horas semanais. Parágrafo único. O disposto neste artigo não afasta a aplicação de divisor inferior previsto em lei, convenção ou acordo coletivo de trabalho ou decorrente de jornada contratual inferior à duração normal semanal, e deverá prevalecer, em qualquer hipótese, o divisor mais favorável ao empregado."
 
 Este é o artigo com efeito mais direto no bolso. O divisor é o número pelo qual se divide o salário mensal para chegar ao valor de uma hora de trabalho. Esse valor é a base da hora extra, do adicional noturno e de descontos por atraso. Na jornada de 44 horas, o divisor usado hoje é 220.
 
@@ -88,7 +88,7 @@ O parágrafo único protege quem já tem uma conta melhor. Se uma lei, a conven�
 
 **Texto do artigo:** "Art. 6º O Ministro de Estado do Trabalho e Emprego poderá editar atos complementares necessários à execução do disposto na Emenda à Constituição nº 141, de 16 de outubro de 2026, e neste Decreto."
 
-**O que muda:** nada de imediato. O artigo autoriza o Ministério do Trabalho a publicar novas normas, como portarias e instruções, para detalhar a aplicação da emenda e do decreto. Ou seja, o decreto não é a última palavra sobre a nova jornada.
+**O que muda:** nada de imediato. O artigo autoriza o Ministério do Trabalho a publicar novas normas, como portarias e instruções, para detalhar a aplicação da emenda e do decreto. O decreto não é a última palavra sobre a nova jornada.
 
 ### Artigo 7º: quando passa a valer
 

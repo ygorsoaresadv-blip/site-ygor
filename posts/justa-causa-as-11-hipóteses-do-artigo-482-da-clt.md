@@ -1,5 +1,5 @@
 ---
-titulo: "Justa Causa: As 11 Hipóteses do Artigo 482 da CLT"
+titulo: "Justa causa: as 11 hipóteses do artigo 482 da CLT"
 data: 2026-08-29
 tema: Rescisão
 resumo: Conheça todas as hipóteses de justa causa previstas no artigo 482 da
@@ -9,7 +9,7 @@ tags: justa causa, artigo 482 CLT, ato de improbidade, abandono de emprego,
   desídia, insubordinação, indisciplina, embriaguez habitual, reversão de justa
   causa, ônus da prova, direito do trabalho, verbas rescisórias
 ---
-Ser demitido por justa causa carrega um peso que vai além de perder o emprego. É uma marca que soa como acusação, e que tira do trabalhador o acesso a verbas rescisórias importantes, como aviso prévio, multa do FGTS e seguro-desemprego. Justamente por isso, a lei não deixa esse tipo de demissão à discricionariedade da empresa: existe uma lista fechada de motivos que autorizam a justa causa, e a Justiça do Trabalho costuma exigir prova robusta antes de validar qualquer um deles.
+Ser demitido por justa causa carrega um peso que vai além de perder o emprego. É uma marca que soa como acusação, e que tira do trabalhador o acesso a verbas rescisórias importantes, como aviso prévio, multa do FGTS e seguro-desemprego. Por isso, a lei não deixa esse tipo de demissão à discricionariedade da empresa: existe uma lista fechada de motivos que autorizam a justa causa, e a Justiça do Trabalho costuma exigir prova forte antes de validar qualquer um deles.
 
 Entender quais são essas hipóteses, e o que a jurisprudência exige para reconhecê-las, ajuda tanto o trabalhador que foi dispensado dessa forma a avaliar se a penalidade foi correta, quanto o empregador que precisa aplicar essa medida sem correr o risco de vê-la revertida judicialmente.
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Greve dos Ferroviários de SP: O Que a Lei Permite e Exige"
+titulo: "Greve dos ferroviários de SP: o que a lei permite e exige"
 data: 2026-08-04
 tema: Categorias
 resumo: Entenda os direitos e limites da greve dos ferroviários de SP contra a
@@ -12,7 +12,7 @@ tags: greve, direito de greve, Lei 7783/89, serviços essenciais, ferroviários
 
 A partir da meia-noite desta terça-feira, 4 de agosto, os trabalhadores das linhas 11-Coral, 12-Safira e 13-Jade do sistema ferroviário de São Paulo entraram em greve por tempo indeterminado. A categoria protesta contra falhas operacionais graves registradas desde que a concessionária Trivia Trens assumiu a gestão dessas linhas, incluindo um incêndio que destruiu um vagão da linha 12-Safira no dia 23 de julho e paralisou as três linhas por falha elétrica.
 
-Episódios como esse costumam gerar uma dúvida recorrente entre quem depende do transporte público: uma categoria pode simplesmente parar de trabalhar assim, sem mais? A resposta é sim, mas dentro de regras específicas, e o caso dos ferroviários paulistas ilustra bem como essas regras funcionam na prática.
+Episódios como esse costumam gerar uma dúvida recorrente entre quem depende do transporte público: uma categoria pode parar de trabalhar assim, sem mais? A resposta é sim, mas dentro de regras específicas, e o caso dos ferroviários paulistas ilustra bem como essas regras funcionam na prática.
 
 ### O que aconteceu
 
@@ -20,7 +20,7 @@ A assembleia que confirmou a paralisação ocorreu na sede do Sindicato dos Trab
 
 Em nota, a CPTM e o governo estadual afirmaram ter reiterado, durante a negociação, compromissos como a preservação dos postos de trabalho, a análise de projetos de lei de interesse da categoria e a possível inclusão dos trabalhadores no sistema de assistência à saúde dos servidores públicos estaduais. Ainda assim, a categoria optou por manter a paralisação.
 
-O estopim mais recente da crise foi o incêndio de um vagão apenas três dias depois de a Trivia Trens assumir a operação das linhas, episódio que levou o governo Tarcísio de Freitas a retomar o controle da gestão por 90 dias em conjunto com a concessionária, e que resultou na abertura de um inquérito civil pelo Ministério Público de São Paulo para apurar as falhas.
+O estopim mais recente foi o incêndio de um vagão três dias depois de a Trivia Trens assumir a operação das linhas. O governo Tarcísio de Freitas retomou o controle da gestão por 90 dias, junto com a concessionária, e o Ministério Público de São Paulo abriu um inquérito civil para apurar as falhas.
 
 ### O direito de greve é garantido pela Constituição, mas não é ilimitado
 
@@ -32,7 +32,7 @@ A lei exige, como regra geral, que a categoria tente antes a negociação coleti
 
 O transporte ferroviário urbano é classificado pela Lei de Greve como atividade essencial, ao lado de serviços como energia elétrica, água, saúde e telecomunicações. O artigo 11 da lei estabelece que, nesses casos, os sindicatos, os empregadores e os trabalhadores ficam obrigados a garantir, durante a greve, a prestação dos serviços indispensáveis ao atendimento das necessidades inadiáveis da comunidade, entendidas como aquelas que, se não atendidas, coloquem em perigo iminente a sobrevivência, a saúde ou a segurança da população.
 
-Foi com base nesse dispositivo que a CPTM recorreu ao Tribunal Regional do Trabalho, que determinou a operação de 80% do efetivo nos horários de pico e de 60% nos demais períodos, sob pena de multa diária de R$ 400 mil ao sindicato em caso de descumprimento. Esse tipo de decisão judicial fixando percentual mínimo de operação é comum em greves de serviços essenciais, justamente porque a lei não permite a paralisação total quando ela compromete necessidades inadiáveis da população, mesmo reconhecendo a legitimidade da greve em si.
+Foi com base nesse dispositivo que a CPTM recorreu ao Tribunal Regional do Trabalho, que determinou a operação de 80% do efetivo nos horários de pico e de 60% nos demais períodos, sob pena de multa diária de R$ 400 mil ao sindicato em caso de descumprimento. Esse tipo de decisão judicial fixando percentual mínimo de operação é comum em greves de serviços essenciais, porque a lei não permite a paralisação total quando ela compromete necessidades inadiáveis da população, mesmo reconhecendo a legitimidade da greve em si.
 
 ### A greve pode ser considerada abusiva?
 
@@ -42,7 +42,7 @@ No caso em análise, a existência de negociação prévia frustrada, de assembl
 
 ### O trabalhador em greve continua recebendo salário?
 
-Uma dúvida comum entre quem participa de uma greve, ou entre quem tem familiares na categoria, é sobre o pagamento dos dias parados. A regra geral é que os dias de paralisação podem ser descontados ou compensados, conforme acordo entre as partes, já que a Lei de Greve prevê que a paralisação suspende o contrato de trabalho durante sua duração, sendo as relações obrigacionais durante esse período regidas pelo acordo, convenção, laudo arbitral ou decisão da Justiça do Trabalho. Ou seja, o desconto dos dias parados não é automático nem obrigatório: depende do que for negociado ou decidido entre sindicato e empresa ao final do movimento.
+Uma dúvida comum entre quem participa de uma greve, ou entre quem tem familiares na categoria, é sobre o pagamento dos dias parados. A regra geral é que os dias de paralisação podem ser descontados ou compensados, conforme acordo entre as partes, já que a Lei de Greve prevê que a paralisação suspende o contrato de trabalho durante sua duração, sendo as relações obrigacionais durante esse período regidas pelo acordo, convenção, laudo arbitral ou decisão da Justiça do Trabalho. O desconto dos dias parados não é automático nem obrigatório: depende do que for negociado ou decidido entre sindicato e empresa ao final do movimento.
 
 ### O que os passageiros podem esperar durante a paralisação
 
@@ -67,7 +67,7 @@ Pode haver aplicação de multa diária fixada judicialmente, como ocorreu no ca
 
 ### Acompanhando o desenrolar do caso
 
-A greve dos ferroviários de São Paulo é um bom exemplo de como o direito de greve convive, na prática, com obrigações específicas voltadas à proteção da população usuária de serviços essenciais. O desfecho dessa negociação, e a eventual discussão judicial sobre a legalidade ou abusividade da paralisação, deve continuar se desenvolvendo nos próximos dias, à medida que sindicato, concessionária e governo estadual buscam uma solução.
+Na greve dos ferroviários de São Paulo, o direito de greve existe, mas a categoria precisa manter o percentual mínimo de trens fixado pela Justiça. O desfecho dessa negociação, e a eventual discussão judicial sobre a legalidade ou abusividade da paralisação, deve continuar se desenvolvendo nos próximos dias, à medida que sindicato, concessionária e governo estadual buscam uma solução.
 
 **Fontes:**
 

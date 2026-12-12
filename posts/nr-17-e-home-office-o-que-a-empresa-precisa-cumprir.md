@@ -1,5 +1,5 @@
 ---
-titulo: "NR-17 e Home Office: O Que a Empresa Precisa Cumprir"
+titulo: "NR-17 e home office: o que a empresa precisa cumprir"
 data: 2026-08-31
 tema: Saúde e segurança
 resumo: Entenda as obrigações da empresa com a ergonomia no home office segundo
@@ -14,11 +14,11 @@ tags: NR-17, ergonomia home office, teletrabalho, Lei 14442/2022, artigo 75-E
 
 Muita empresa ainda trata o home office como um território fora do alcance das normas de segurança do trabalho, como se a responsabilidade do empregador terminasse na porta do escritório. Esse entendimento está equivocado, e pode custar caro. A NR-17, norma que trata de ergonomia, deixou claro que as obrigações do empregador acompanham o trabalhador até dentro de casa, mesmo num ambiente que a empresa não controla fisicamente.
 
-Para o RH, o setor de segurança do trabalho e a gestão de qualquer empresa com colaboradores em regime remoto ou híbrido, entender exatamente o que essa norma exige é o que separa uma operação em conformidade de um passivo trabalhista silencioso, que só aparece quando já é tarde: num afastamento por LER/DORT, numa fiscalização ou numa ação judicial.
+Para o RH, o setor de segurança do trabalho e a gestão de qualquer empresa com colaboradores em regime remoto ou híbrido, saber o que essa norma exige evita um passivo trabalhista que só aparece quando já é tarde: num afastamento por LER/DORT, numa fiscalização ou numa ação judicial.
 
 ## Por que o home office não é uma zona de exceção jurídica
 
-A Lei nº 14.442/2022, que regulamentou o teletrabalho dentro da CLT, foi clara ao inserir o artigo 75-E, que estabelece a obrigação de o empregador instruir os empregados, de maneira expressa e ostensiva, sobre as precauções a tomar para evitar doenças e acidentes de trabalho no ambiente domiciliar. Esse dispositivo, combinado com a atualização da NR-17 promovida pela Portaria MTP nº 423, deixou explícito que a casa do colaborador não é um limbo jurídico: as exigências de ergonomia que já valiam para o escritório físico passaram a valer, com as devidas adaptações, para o posto de trabalho remoto.
+A Lei nº 14.442/2022, que regulamentou o teletrabalho na CLT, inseriu o artigo 75-E, que estabelece a obrigação de o empregador instruir os empregados, de maneira expressa e ostensiva, sobre as precauções a tomar para evitar doenças e acidentes de trabalho no ambiente domiciliar. Esse dispositivo, combinado com a atualização da NR-17 promovida pela Portaria MTP nº 423, deixou explícito que a casa do colaborador não é um limbo jurídico: as exigências de ergonomia que já valiam para o escritório físico passaram a valer, com as devidas adaptações, para o posto de trabalho remoto.
 
 Isso não significa que a empresa precisa fiscalizar fisicamente cada cômodo usado pelo trabalhador. Significa que ela precisa cumprir um conjunto de obrigações de orientação, avaliação e suporte que, mesmo à distância, produzem efeito jurídico real sobre a saúde ocupacional daquele colaborador, e sobre a responsabilidade da empresa em caso de problema.
 
@@ -42,9 +42,9 @@ Tratar a ergonomia do home office como algo secundário expõe a empresa a mais 
 
 O primeiro é a fiscalização direta. O trabalhador pode denunciar irregularidades pelo canal do Ministério do Trabalho e Emprego, pelo sindicato da categoria ou presencialmente numa Superintendência Regional do Trabalho, inclusive de forma anônima. Constatada a irregularidade, o fiscal do trabalho tem poder de autuar a empresa e determinar prazo para adequação.
 
-O segundo é o passivo trabalhista individual. Trabalhadores que desenvolvem LER/DORT ou outras lesões musculoesqueléticas relacionadas à falta de estrutura ergonômica adequada em home office podem buscar indenização judicial por danos, com valores que, dependendo da gravidade do caso, costumam variar numa faixa expressiva. A boa notícia para a empresa, nesse cenário, é que a existência de AET documentada, orientações formalizadas, mobiliário adequado fornecido e política clara de pausas costuma fortalecer significativamente a defesa em juízo, por demonstrar ausência de negligência.
+O segundo é o passivo trabalhista individual. Trabalhadores que desenvolvem LER/DORT ou outras lesões musculoesqueléticas relacionadas à falta de estrutura ergonômica adequada em home office podem buscar indenização judicial por danos, com valores que, dependendo da gravidade do caso, costumam variar numa faixa expressiva. A boa notícia para a empresa: AET documentada, orientações formalizadas, mobiliário adequado e política clara de pausas costumam fortalecer bastante a defesa em juízo, por demonstrar ausência de negligência.
 
-O terceiro risco, menos falado mas igualmente relevante, é o reputacional e organizacional: aumento de afastamentos, queda de produtividade e rotatividade em times remotos frequentemente têm raiz em condições de trabalho inadequadas que passaram despercebidas justamente por estarem fora da vista física da gestão.
+O terceiro risco, menos falado mas igualmente relevante, é o reputacional e organizacional: aumento de afastamentos, queda de produtividade e rotatividade em times remotos frequentemente têm raiz em condições de trabalho inadequadas que passaram despercebidas porque ninguém da gestão via o local de trabalho.
 
 ## Como estruturar a conformidade na prática
 
@@ -74,7 +74,7 @@ Pode ser autuada pelo Ministério do Trabalho e Emprego, com prazo determinado p
 **Colaborador em regime híbrido também precisa dessa avaliação?**
 Sim. As exigências se aplicam ao posto de trabalho remoto independentemente de o colaborador estar em regime integralmente remoto ou híbrido, sempre que parte relevante da jornada for cumprida fora do escritório da empresa.
 
-## Como preparar sua empresa para esse cenário
+## Como preparar sua empresa
 
 Se sua empresa ainda não tem um processo estruturado de avaliação ergonômica para o time remoto, o primeiro passo é levantar quais funções e setores concentram maior risco, priorizando onde já existem queixas ou afastamentos. A partir daí, formalizar orientações por escrito e definir uma política clara de fornecimento de equipamentos já reduz consideravelmente a exposição da empresa.
 

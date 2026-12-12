@@ -19,11 +19,11 @@ A Portaria MTE nº 1.115, publicada em 26 de junho de 2026, alterou a Portaria M
 
 O texto trouxe três tipos de garantia que o trabalhador pode oferecer numa operação de crédito consignado:\
 \
-O uso de qualquer uma dessas garantias depende de autorização prévia do trabalhador no momento da contratação do crédito. Sem essa autorização, a garantia simplesmente não existe e o desconto segue outra lógica.
+O uso de qualquer uma dessas garantias depende de autorização prévia do trabalhador no momento da contratação do crédito. Sem essa autorização, a garantia não existe e o desconto segue outra lógica.
 
-## O que muda de fato no cálculo da rescisão
+## O que muda no cálculo da rescisão
 
-A alteração mais sensível está na base de cálculo do desconto. No desconto mensal comum, a base sempre foi enxuta: saldo de salário, décimo terceiro proporcional e outras verbas com incidência previdenciária. Na rescisão, essa base foi ampliada de forma significativa. Passam a compor o cálculo também férias proporcionais, férias vencidas, férias em dobro, férias indenizadas, o terço constitucional de férias e o aviso prévio.
+A alteração mais sensível está na base de cálculo do desconto. No desconto mensal comum, a base sempre foi enxuta: saldo de salário, décimo terceiro proporcional e outras verbas com incidência previdenciária. Na rescisão, essa base ficou bem maior. Passam a compor o cálculo também férias proporcionais, férias vencidas, férias em dobro, férias indenizadas, o terço constitucional de férias e o aviso prévio.
 
 Isso significa uma base maior sobre a qual o percentual de garantia incide, o que, na prática, abre espaço para descontos bem superiores ao que ocorria antes.
 
@@ -33,7 +33,7 @@ Para contratos de consignado já em andamento, existe uma regra de conversão: a
 
 ## O fluxo que o empregador passa a seguir a partir de 23/07
 
-Encerrado o período de transição, o empregador não pode mais simplesmente aplicar o valor da parcela mensal na rescisão. O procedimento passa a ter etapas obrigatórias: consultar o contrato de consignado na Plataforma do Crédito do Trabalhador, verificar o saldo devedor atualizado informado pela instituição financeira, conferir o percentual dado em garantia pelo trabalhador e só então aplicar o desconto correspondente sobre as verbas rescisórias.
+Encerrado o período de transição, o empregador não pode mais aplicar apenas o valor da parcela mensal na rescisão. O procedimento passa a ter etapas obrigatórias: consultar o contrato de consignado na Plataforma do Crédito do Trabalhador, verificar o saldo devedor atualizado informado pela instituição financeira, conferir o percentual dado em garantia pelo trabalhador e só então aplicar o desconto correspondente sobre as verbas rescisórias.
 
 Essa exigência existe porque, durante um bom tempo, parte dos contratos de consignado teve o saldo devedor atualizado disponibilizado de forma incompleta na plataforma, o que comprometia o cálculo correto do desconto no acerto de contas. Por isso o MTE definiu uma regra de transição: para desligamentos entre 26 de junho e 22 de julho de 2026, valia manter o procedimento anterior, descontando apenas a parcela mensal, respeitado o limite de 35%. A partir de 23 de julho, esse período acaba e passa a valer o fluxo completo da Portaria nº 1.115.
 
@@ -43,13 +43,13 @@ Um ponto que tira dúvida de quem já processou desligamentos nesse intervalo: q
 
 Algumas garantias legais permanecem intactas mesmo com a mudança. O limite de 35% da remuneração disponível segue sendo o teto absoluto do desconto, tanto no desconto mensal quanto na rescisão, e isso não pode ser ultrapassado seja qual for a combinação de garantias. Continua também expressamente vedado descontar parcela de consignado sobre valores pagos ao trabalhador depois do desligamento: o desconto só pode incidir sobre remunerações e verbas relativas ao período em que o contrato de trabalho ainda estava vigente.
 
-Outra regra que se mantém, e que vale destacar, é a de que o uso das garantias depende sempre de autorização do trabalhador, e essa autorização, uma vez concedida, abrange o uso integral das garantias disponíveis, dentro dos limites legais.
+Outra regra continua igual: o uso das garantias depende sempre de autorização do trabalhador, e essa autorização, uma vez concedida, abrange o uso integral das garantias disponíveis, dentro dos limites legais.
 
 ## Por que isso importa tanto para quem vai se desligar do emprego
 
-Para o trabalhador, a mudança tem consequência direta e concreta: quem tem consignado em aberto e está prestes a sair da empresa pode receber, na rescisão, um valor líquido bem menor do que receberia sob a regra anterior, já que agora é possível quitar o saldo devedor inteiro de uma vez, dentro do limite de 35%, em vez de descontar apenas a parcela do mês. Isso pode representar diferença relevante no bolso de quem já contava com determinado valor de rescisão para reorganizar as contas após o desligamento.
+Para o trabalhador, o efeito é direto. Quem tem consignado em aberto e vai sair da empresa pode receber, na rescisão, bem menos do que receberia pela regra anterior. Agora a empresa pode quitar o saldo devedor inteiro de uma vez, dentro do limite de 35%, e não só a parcela do mês. Isso pode representar diferença relevante no bolso de quem já contava com determinado valor de rescisão para reorganizar as contas após o desligamento.
 
-Também importa saber que instituições financeiras consignatárias passaram a ter obrigação de informar o saldo devedor atualizado do empréstimo a cada amortização, exatamente para que a garantia seja executada com base em valor correto. E as informações de consignação que a empresa registra no eSocial passam a ser confrontadas com os dados fornecidos pelas instituições de crédito, via Dataprev, o que reforça a necessidade de consistência entre o que o empregador informa e o que o banco declara.
+Também importa saber que instituições financeiras consignatárias passaram a ter obrigação de informar o saldo devedor atualizado do empréstimo a cada amortização, exatamente para que a garantia seja executada com base em valor correto. E as informações de consignação que a empresa registra no eSocial passam a ser confrontadas com os dados fornecidos pelas instituições de crédito, via Dataprev, Por isso, o que o empregador informa precisa bater com o que o banco declara.
 
 ## Perguntas frequentes
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Tragédia da Piedade: Euclides da Cunha e a Legítima Defesa"
+titulo: "Tragédia da Piedade: Euclides da Cunha e a legítima defesa"
 data: 2026-11-03
 tema: Além do trabalho
 resumo: A tragédia da Piedade, a morte de Euclides da Cunha, as três absolvições
@@ -50,7 +50,7 @@ O curioso é a inversão de papéis. Quem estava na posição clássica de quem 
 
 ## Como a lei da época tratava o homicídio passional?
 
-Em 1909, estava em vigor o Código Penal de 1890, o primeiro código da República. Ele já reconhecia a legítima defesa e previa a perturbação completa de sentidos e de inteligência como causa excludente de criminalidade, um dispositivo muito usado em crimes passionais. O Código Penal atual, de 1940, trouxe um dado importante em sentido contrário: o artigo 28, inciso I, diz que a emoção ou a paixão não excluem a imputabilidade penal. Em outras palavras, o fato de o agente estar tomado de fúria, ciúme ou desespero não o torna, por si só, isento de pena.
+Em 1909, estava em vigor o Código Penal de 1890, o primeiro código da República. Ele já reconhecia a legítima defesa e previa a perturbação completa de sentidos e de inteligência como causa excludente de criminalidade, um dispositivo muito usado em crimes passionais. O Código Penal atual, de 1940, trouxe um dado importante em sentido contrário: o artigo 28, inciso I, diz que a emoção ou a paixão não excluem a imputabilidade penal. O fato de o agente estar tomado de fúria, ciúme ou desespero não o torna, por si só, isento de pena.
 
 O tribunal do júri, por sua vez, julga com base na íntima convicção dos jurados, que não precisam fundamentar o voto. Isso explica por que, em casos passionais, a opinião pública e os costumes pesavam tanto: o veredicto refletia o que a sociedade achava aceitável, não só o que a lei dizia.
 
@@ -62,7 +62,7 @@ Vale registrar a divergência: a Wikipédia e um artigo do jus.com.br dão 5 de 
 
 ## A segunda absolvição, que foi definitiva
 
-Com a anulação do primeiro, um novo júri foi convocado. Segundo o relato da Consultor Jurídico, foram convocados sete jurados, justamente para evitar empate, e o resultado foi 5 votos pela absolvição e 2 contra, com base na legítima defesa. A decisão foi confirmada, e Dilermando passou a ser considerado definitivamente absolvido da morte de Euclides da Cunha. Conforme a Revista Bula, a acusação recorreu ainda uma vez, e o Supremo Tribunal Federal manteve a absolvição, informação que, repito, não é uniforme entre as fontes.
+Com a anulação do primeiro, um novo júri foi convocado. Segundo o relato da Consultor Jurídico, foram convocados sete jurados, para evitar empate, e o resultado foi 5 votos pela absolvição e 2 contra, com base na legítima defesa. A decisão foi confirmada, e Dilermando passou a ser considerado definitivamente absolvido da morte de Euclides da Cunha. Conforme a Revista Bula, a acusação recorreu ainda uma vez, e o Supremo Tribunal Federal manteve a absolvição, informação que, repito, não é uniforme entre as fontes.
 
 O que o desfecho mostra é a força do veredicto do júri: não adiantou o prestígio da vítima, nem o clamor da imprensa. Os jurados entenderam que um homem baleado dentro de casa, com o irmão ferido ao lado, reagiu para se defender. O artigo 25 do Código Penal atual, que sucedeu ao tratamento do Código de 1890, teria hoje a mesma lógica: quem enfrenta uma agressão injusta e atual pode repeli-la, e o julgamento do excesso fica para o conselho de sentença.
 
@@ -84,7 +84,7 @@ A ADPF 779 foi ajuizada pelo PDT. A petição inicial foi redigida pelo advogado
 
 ### O julgamento e a decisão
 
-O relator foi o ministro Dias Toffoli, que concedeu liminar em 2021. O Plenário concluiu o julgamento em 1º de agosto de 2023, por unanimidade. A decisão estabeleceu, em síntese, que:
+O relator foi o ministro Dias Toffoli, que concedeu liminar em 2021. O Plenário concluiu o julgamento em 1º de agosto de 2023, por unanimidade. A decisão estabeleceu que:
 
 - **Inconstitucionalidade da tese:** a legítima defesa da honra é inconstitucional, por violar os princípios da dignidade da pessoa humana, da proteção à vida e da igualdade de gênero;
 - **Fundamento técnico:** a tese não se enquadra no artigo 25 do Código Penal, porque quem mata não está repelindo injusta agressão, e sim praticando uma violência desproporcional contra a mulher. E a honra, segundo o relator, não pode ser abalada por ato de terceiro;

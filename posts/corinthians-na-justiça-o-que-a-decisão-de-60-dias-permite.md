@@ -32,7 +32,7 @@ Um aviso de método: os números sobre a crise financeira são os que o próprio
 
 ## O que o Corinthians pediu, e o que não pediu
 
-A distinção é a chave para entender o caso. O artigo 20-B da Lei 11.101/2005, incluído pela reforma de 2020 (Lei 14.112), admite conciliações e mediações antecedentes à recuperação judicial. O inciso IV trata da negociação de dívidas entre a empresa em dificuldade e seus credores antes de qualquer pedido de recuperação. E o parágrafo 1º autoriza quem preencha os requisitos para pedir recuperação a obter uma tutela de urgência cautelar, para que as execuções contra ele sejam suspensas por até 60 dias, enquanto tenta compor-se com os credores em mediação já instaurada.
+Essa diferença explica o caso. O artigo 20-B da Lei 11.101/2005, incluído pela reforma de 2020 (Lei 14.112), admite conciliações e mediações antecedentes à recuperação judicial. O inciso IV trata da negociação de dívidas entre a empresa em dificuldade e seus credores antes de qualquer pedido de recuperação. E o parágrafo 1º autoriza quem preencha os requisitos para pedir recuperação a obter uma tutela de urgência cautelar, para que as execuções contra ele sejam suspensas por até 60 dias, enquanto tenta compor-se com os credores em mediação já instaurada.
 
 Na prática, é um mini stay period, uma espécie de ensaio da proteção da recuperação judicial, sem processar a recuperação. O parágrafo 3º do mesmo artigo determina que, se houver pedido posterior de recuperação judicial ou extrajudicial, esse período será deduzido do prazo de suspensão do artigo 6º da lei.
 
@@ -108,7 +108,7 @@ A petição lista sete frentes simultâneas:
 
 ## O que o clube pediu ao juiz
 
-Em resumo, a petição requereu:
+A petição pediu:
 
 - **Suspensão por 60 dias das execuções**, nos limites do artigo 20-B, parágrafo 1º;
 - **Suspensão das cláusulas ipso facto**, em especial a 7.1, IV, das CCBs da XP, para que o simples ajuizamento da cautelar não permita vencimento antecipado ou resolução de contratos;
@@ -141,11 +141,11 @@ A decisão suspende por 60 dias, contados do deferimento, as execuções contra 
 
 ### Por que a cautelar existe
 
-**Trecho da decisão:** "A cautelar do art. 20-B, § 1º, é instrumento dessa lógica, pois abre um intervalo curto e controlado para que devedor e credores negociem fora do ambiente de execuções individuais concorrentes, aliviando asfixia financeira de modo momentâneo a fim de propiciar um ambiente de negociação equilibrado."
+**Trecho da decisão:** "A cautelar do art. 20-B, parágrafo 1º, é instrumento dessa lógica, pois abre um intervalo curto e controlado para que devedor e credores negociem fora do ambiente de execuções individuais concorrentes, aliviando asfixia financeira de modo momentâneo a fim de propiciar um ambiente de negociação equilibrado."
 
 ### O futebol como patrimônio cultural
 
-O fundamento mais incomum do texto é constitucional. O juiz usou os artigos 215, 216 e 217 da Constituição como vetor interpretativo, e não como dispensa dos requisitos legais.
+O fundamento mais incomum do texto é constitucional. O juiz usou os artigos 215, 216 e 217 da Constituição como critério de interpretação, e não como dispensa dos requisitos legais.
 
 **Trecho da decisão:** "O futebol integra o patrimônio cultural brasileiro no sentido do art. 216 da Constituição Federal, que abrange os bens de natureza imaterial portadores de referência à identidade, à ação e à memória dos diferentes grupos formadores da sociedade brasileira, incluídas as formas de expressão e os modos de criar, fazer e viver."
 
@@ -183,7 +183,7 @@ O fundamento mais incomum do texto é constitucional. O juiz usou os artigos 215
 
 O juiz fundamentou a figura no poder geral de cautela (artigos 139 e 300 do Código de Processo Civil) e numa leitura sistemática do artigo 64 da Lei 11.101, e deixou claro que o agente não administra o clube nem substitui o mediador.
 
-## Cinco pontos jurídicos que merecem atenção
+## Cinco pontos jurídicos do caso
 
 ### 1. Artigo 48 ou artigo 51: o clube perdeu a discussão
 
@@ -256,7 +256,7 @@ Não. O juiz entendeu que a Justiça brasileira não tem competência para suspe
 Não diretamente. O juiz negou a ordem que impediria a rescisão da transação tributária, por falta de competência da Justiça estadual contra a União, e determinou apenas ofício informativo à PGFN.
 
 **Quando acaba a proteção?**
-Em 60 dias contados do deferimento, ou seja, por volta de 27 de janeiro de 2027 pela contagem simples. Antes disso, o clube precisa cumprir as exigências do prazo de 10 dias, sob pena de revogação da liminar.
+Em 60 dias contados do deferimento, por volta de 27 de janeiro de 2027 pela contagem simples. Antes disso, o clube precisa cumprir as exigências do prazo de 10 dias, sob pena de revogação da liminar.
 
 ## Conclusão
 

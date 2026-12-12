@@ -1,5 +1,5 @@
 ---
-titulo: "Fim da Escala 6x1: Regras, Prazos e Exceções da EC 141"
+titulo: "Fim da escala 6x1: regras, prazos e exceções da EC 141"
 data: 2026-10-20
 tema: Jornada
 resumo: Emenda Constitucional 141/2026 acabou com a escala 6x1. Veja prazos,
@@ -35,7 +35,7 @@ O trabalhador passa a ter direito a dois dias de repouso semanal remunerado, e n
 
 ### 2. Redução da jornada de 44 para 40 horas semanais
 
-A jornada máxima, hoje de 44 horas, cai de forma gradual até 40 horas. E há uma garantia que atravessa toda a transição: a emenda proíbe a redução de salário. Ou seja, o trabalhador passa a trabalhar menos horas recebendo o mesmo valor mensal.
+A jornada máxima, hoje de 44 horas, cai de forma gradual até 40 horas. E há uma garantia que atravessa toda a transição: a emenda proíbe a redução de salário. O trabalhador passa a trabalhar menos horas e recebe o mesmo salário.
 
 Segundo levantamento do Ministério do Trabalho e Emprego citado pelo Senado, dos 44,7 milhões de trabalhadores com jornada identificada, cerca de 14,9 milhões, o equivalente a um terço, cumprem hoje a escala 6x1 e serão alcançados pela mudança.
 
@@ -49,7 +49,7 @@ Aqui está o ponto que mais gera dúvida. A mudança não é imediata, mas tamb�
 
 **Marco 3: 12 meses depois da primeira redução (14 meses no total).** A jornada chega a 40 horas semanais, em cinco dias, com limite de oito horas por dia. Esse marco cai por volta de dezembro de 2027. A partir daí, qualquer trabalho além desses limites precisa ser pago como hora extra.
 
-Em resumo, a sequência é: 5x2 e 42 horas em cerca de dois meses, e 40 horas em cerca de 14 meses.
+A sequência é: 5x2 e 42 horas em cerca de dois meses, e 40 horas em cerca de 14 meses.
 
 ## As exceções que a emenda prevê
 
@@ -59,7 +59,7 @@ Como toda mudança de grande alcance, a EC 141 não é uniforme. O texto traz hi
 
 A emenda permite, de forma excepcional, que convenção ou acordo coletivo estabeleça um regime compensatório com escala diferente da 5x2. Isso significa que, em tese, um trabalhador ainda poderá cumprir a escala 6x1, mas apenas se houver previsão em norma coletiva.
 
-Nesse caso, a emenda impõe uma contrapartida: o dia trabalhado a mais deve ser compensado dentro do mesmo mês-calendário, e o trabalhador precisa gozar pelo menos um dos dias de descanso dentro do período máximo de uma semana. Ao final do mês, a média deve ser de duas folgas remuneradas por semana. Ou seja, não é possível usar o acordo coletivo para simplesmente manter a 6x1 como ela era.
+Nesse caso, a emenda impõe uma contrapartida: o dia trabalhado a mais deve ser compensado dentro do mesmo mês-calendário, e o trabalhador precisa gozar pelo menos um dos dias de descanso dentro do período máximo de uma semana. Ao final do mês, a média deve ser de duas folgas remuneradas por semana. Não é possível usar o acordo coletivo só para manter a 6x1 como era.
 
 ### Profissionais de nível superior com remuneração elevada
 
@@ -124,7 +124,7 @@ Com o prazo de 60 dias correndo, algumas providências são prudentes para quem 
 Para quem trabalha em 6x1, o momento é de acompanhar, e não de agir por impulso.
 
 - **Guardar os registros de jornada:** holerites e controles de ponto ajudam a comprovar a jornada anterior e a verificar se o salário foi mantido;
-- **Conferir o holerite depois da mudança:** a emenda proíbe a redução salarial, então qualquer corte de valor ligado à nova jornada merece atenção;
+- **Conferir o holerite depois da mudança:** a emenda proíbe a redução salarial, então qualquer corte de valor ligado à nova jornada deve ser questionado;
 - **Acompanhar o sindicato:** se a empresa tentar manter a escala 6x1 por meio de acordo coletivo, o sindicato precisa ter participado e a compensação mensal deve ser respeitada;
 - **Desconfiar de mudanças informais:** ajustes de escala combinados apenas de forma verbal não substituem o que a emenda e a norma coletiva exigem.
 
@@ -133,7 +133,7 @@ Se, passado o prazo, a empresa continuar exigindo seis dias de trabalho sem ampa
 ## Perguntas frequentes
 
 **Quando a escala 6x1 deixa de valer?**
-Em até 60 dias contados da publicação da Emenda Constitucional 141, que foi promulgada em 16 de outubro de 2026, ou seja, por volta de meados de dezembro de 2026. Para terceirizados que prestam serviço ao poder público, o prazo é de 12 meses.
+Em até 60 dias contados da publicação da Emenda Constitucional 141, que foi promulgada em 16 de outubro de 2026. Isso dá meados de dezembro de 2026. Para terceirizados que prestam serviço ao poder público, o prazo é de 12 meses.
 
 **O salário pode ser reduzido por causa da nova jornada?**
 Não. A emenda proíbe a redução salarial durante toda a transição. A jornada diminui, mas o valor mensal recebido deve ser mantido.
@@ -151,7 +151,7 @@ Não. A emenda não altera a jornada dos servidores públicos da União, dos est
 
 A promulgação da Emenda Constitucional 141 é, do ponto de vista jurídico, uma das mudanças mais significativas na organização do tempo de trabalho no Brasil desde a Constituição de 1988. Ela troca a pergunta se a 6x1 vai acabar pela pergunta de como cada empresa e cada categoria vão se adaptar dentro de prazos já definidos.
 
-Para o trabalhador, o recado é conferir o contracheque, guardar os registros e acompanhar o sindicato. Para a empresa, é planejar agora, porque o primeiro marco chega em poucas semanas. E para ambos, vale lembrar que as exceções existem, mas dependem de negociação coletiva e de compensação concreta, não de decisão unilateral.
+O trabalhador deve conferir o contracheque, guardar os registros e acompanhar o sindicato. Para a empresa, é planejar agora, porque o primeiro marco chega em poucas semanas. Para os dois lados: as exceções existem, mas dependem de negociação coletiva e de compensação concreta, não de decisão unilateral.
 
 Em caso de dúvida sobre como a nova regra se aplica ao seu contrato ou à sua empresa, busque orientação de um advogado trabalhista. Se esse conteúdo foi útil, segue o Ygor.blog no Instagram para acompanhar os próximos passos da regulamentação.
 

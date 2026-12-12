@@ -25,13 +25,13 @@ A lei trabalhista olha para a realidade, não para o papel. Não importa o que e
 
 Os sinais mais comuns são: você cumpre horário definido pela empresa, recebe ordens diretas de um superior, não pode mandar outra pessoa realizar o seu trabalho no seu lugar, trabalha exclusivamente para aquela empresa e recebe um valor fixo todo mês, independentemente de quantas "notas fiscais" emite.
 
-Se você se reconhece nessa descrição, vale a pena investigar melhor a sua situação.
+Se você se reconhece nessa descrição, investigue melhor a sua situação.
 
- O que o MEI realmente garante?
+ O que o MEI garante?
 
 Abrir MEI garante acesso a alguns benefícios do INSS, como auxílio-doença, aposentadoria por idade, salário-maternidade e pensão por morte para dependentes. Isso não é pouco, mas está longe de ser o mesmo que a proteção de um emprego com carteira assinada.
 
-O MEI não garante FGTS, 13º salário, férias remuneradas com o acréscimo de um terço, aviso-prévio, multa em caso de demissão sem justa causa nem seguro-desemprego. Além disso, o próprio recolhimento mensal do MEI muitas vezes fica por conta do trabalhador, ou seja, você arca com o custo da sua "formalização" enquanto a empresa economiza.
+O MEI não garante FGTS, 13º salário, férias remuneradas com o acréscimo de um terço, aviso-prévio, multa em caso de demissão sem justa causa nem seguro-desemprego. E o recolhimento mensal do MEI muitas vezes fica por sua conta: você arca com o custo da sua "formalização" enquanto a empresa economiza.
 
  Se eu for reconhecido como empregado, o que recebo?
 

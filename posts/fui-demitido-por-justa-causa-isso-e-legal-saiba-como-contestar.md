@@ -24,7 +24,7 @@ Na demissão por justa causa, o trabalhador deixa de receber o aviso prévio, a 
 
  Quando a justa causa pode ser contestada?
 
-Mais do que parece. A justa causa pode ser questionada quando a falta alegada não existiu de verdade ou quando o empregador exagerou na gravidade do que ocorreu. Também pode ser inválida quando a punição foi desproporcional, ou seja, quando o empregador deveria ter aplicado antes uma advertência ou suspensão, mas foi direto para a demissão.
+Mais do que parece. A justa causa pode ser questionada quando a falta alegada não existiu de verdade ou quando o empregador exagerou na gravidade do que ocorreu. Também pode ser inválida quando a punição foi desproporcional: o empregador deveria ter aplicado antes uma advertência ou suspensão, mas foi direto para a demissão.
 
 Outro ponto importante é o da imediatidade: a demissão por justa causa precisa ocorrer logo após a falta. Se o empregador ficou sabendo do ocorrido e demorou semanas para agir, sem motivo claro, isso pode caracterizar o chamado "perdão tácito", o que invalida a punição posterior.
 
@@ -38,6 +38,6 @@ O prazo para entrar com uma reclamação trabalhista é de dois anos após a dat
 
  Vale a pena questionar?
 
-Sim, especialmente porque muitas demissões por justa causa são aplicadas de forma equivocada ou desproporcional. Se a justa causa for reconhecida como inválida pela Justiça do Trabalho, ela pode ser convertida em demissão sem justa causa, garantindo todos os direitos que você deixou de receber.
+Sim, especialmente porque muitas demissões por justa causa são aplicadas de forma equivocada ou desproporcional. Se a justa causa for reconhecida como inválida pela Justiça do Trabalho, ela pode ser convertida em demissão sem justa causa, e você recebe todos os direitos que deixou de receber.
 
-Cada caso tem suas particularidades. Se você foi demitido por justa causa e ficou com dúvida se ela foi aplicada corretamente, vale conversar com um advogado trabalhista para entender o que realmente aconteceu, e se existe caminho a seguir. Às vezes, uma conversa rápida já é suficiente para clarear a situação.
+Cada caso tem suas particularidades. Se você foi demitido por justa causa e ficou com dúvida se ela foi aplicada corretamente, converse com um advogado trabalhista para entender o que aconteceu e se existe caminho a seguir.

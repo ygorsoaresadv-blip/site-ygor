@@ -1,5 +1,5 @@
 ---
-titulo: Demitir Aposentado é Discriminação? Caso Casa da Moeda
+titulo: "Demitir aposentado é discriminação? O caso da Casa da Moeda"
 data: 2026-11-17
 resumo: >
   
@@ -43,7 +43,7 @@ O caso é um bom exemplo de como a mesma situação pode ter leituras diferentes
 
 **SDI-1 do TST:** por maioria, reformou a decisão da Turma. Invalidou as dispensas, reconheceu a discriminação por idade e restabeleceu a decisão regional, com reintegração, salários do afastamento, indenização coletiva e multa diária em caso de descumprimento. O relator foi o ministro Augusto César. Ficou vencido o ministro Alexandre Luiz Ramos, para quem o critério foi a situação previdenciária diferenciada, e não a idade.
 
-Essa divergência merece atenção. Há um argumento sério do outro lado: a aposentadoria é uma condição previdenciária, não etária, e uma empresa em crise poderia, em tese, preferir manter quem não tem outra fonte de renda. O que a SDI-1 decidiu foi que, na prática, essa distinção não se sustenta, porque o critério atinge de forma desproporcional os trabalhadores mais velhos.
+Os tribunais ainda divergem nesse ponto. Há um argumento sério do outro lado: a aposentadoria é uma condição previdenciária, não etária, e uma empresa em crise poderia, em tese, preferir manter quem não tem outra fonte de renda. O que a SDI-1 decidiu foi que, na prática, essa distinção não se sustenta, porque o critério atinge de forma desproporcional os trabalhadores mais velhos.
 
 ## Por que a SDI-1 entendeu que houve discriminação?
 
@@ -78,11 +78,11 @@ O artigo 4º da mesma lei diz que, quando o rompimento da relação de trabalho 
 - **Readmissão com ressarcimento integral:** voltar ao emprego, com pagamento de todas as remunerações do período de afastamento, corrigidas monetariamente e com juros legais;
 - **Pagamento em dobro:** receber, em dobro, a remuneração do período de afastamento, também corrigida e com juros.
 
-Além disso, o trabalhador pode pedir indenização por dano moral, quando comprovada a lesão.
+O trabalhador também pode pedir indenização por dano moral, quando comprovada a lesão.
 
 ### Estatuto da Pessoa Idosa
 
-A Lei nº 10.741/2003, o Estatuto da Pessoa Idosa, protege o idoso (pessoa com 60 anos ou mais). Seu artigo 27 proíbe a discriminação e a fixação de limite máximo de idade na admissão em qualquer trabalho ou emprego. A reportagem do caso informa que o relator mencionou o Estatuto, mas aquele dispositivo trata especificamente da admissão. Vale lembrar que nem todo aposentado é idoso: há quem se aposente aos 50 e poucos anos, e a lógica antidiscriminatória vale igualmente.
+A Lei nº 10.741/2003, o Estatuto da Pessoa Idosa, protege o idoso (pessoa com 60 anos ou mais). Seu artigo 27 proíbe a discriminação e a fixação de limite máximo de idade na admissão em qualquer trabalho ou emprego. A reportagem do caso informa que o relator mencionou o Estatuto, mas aquele dispositivo trata especificamente da admissão. Nem todo aposentado é idoso: há quem se aposente aos 50 e poucos anos, e a lógica antidiscriminatória vale igualmente.
 
 ### Aposentadoria não extingue o contrato de trabalho
 
@@ -104,7 +104,7 @@ A reintegração e o pagamento dos salários do período em que ficaram afastado
 
 ## Isso quer dizer que a empresa nunca pode demitir aposentado?
 
-Não. Essa é a conclusão que mais merece cuidado, porque o oposto também seria um erro.
+Não. Aqui é fácil errar para o outro lado.
 
 O trabalhador aposentado continua sujeito às regras do contrato como qualquer outro. Pode ser dispensado sem justa causa, desde que o motivo real não seja a idade ou a condição de aposentado, e pode ser dispensado por justa causa nas hipóteses do artigo 482 da CLT. O que a decisão do TST proíbe é usar a aposentadoria, ou a idade, como critério de escolha de quem será desligado.
 
@@ -129,7 +129,7 @@ Como as reportagens destacam, o resultado depende dos fatos e das provas de cada
 - **Revise os critérios de seleção:** qualquer plano de redução de quadro deve usar critérios técnicos, objetivos e neutros em relação a idade e a aposentadoria, e documentados com antecedência;
 - **Negocie com o sindicato antes de dispensas em massa:** a intervenção sindical prévia é exigida pelo Tema 638 do STF;
 - **Esgote alternativas:** programas de demissão voluntária, redução de jornada, suspensão de contratos e redução de custos não ligados à folha mostram boa-fé;
-- **Cuidado com argumentos de "benefício social":** dizer que o aposentado "não precisa tanto do emprego" é, justamente, o raciocínio que o TST rejeitou.
+- **Cuidado com argumentos de "benefício social":** dizer que o aposentado "não precisa tanto do emprego" é o raciocínio que o TST rejeitou.
 
 ## Exemplos práticos
 
@@ -160,11 +160,11 @@ Não necessariamente. É uma indenização por dano moral coletivo, ligada à of
 
 ## Conclusão
 
-A decisão do TST no caso da Casa da Moeda reforça uma mensagem importante: a aposentadoria é um direito conquistado, e não uma justificativa para o desligamento. Quando a empresa usa essa condição como filtro, mesmo com a melhor das intenções econômicas, o Judiciário pode enxergar discriminação indireta por idade, com consequências pesadas.
+No caso da Casa da Moeda, o TST deixou claro que a aposentadoria é um direito conquistado, e não uma justificativa para o desligamento. Quando a empresa usa essa condição como filtro, mesmo com a melhor das intenções econômicas, o Judiciário pode enxergar discriminação indireta por idade, com consequências pesadas.
 
-Para o trabalhador aposentado que foi dispensado, o primeiro passo é entender por quê. Guarde todos os documentos, peça explicações por escrito sempre que possível, procure colegas que passaram pela mesma situação e consulte um advogado trabalhista antes que o prazo prescricional corra. Para a empresa, a lição é planejar com critérios técnicos, negociar com o sindicato e abandonar a ideia de que quem se aposenta pode ser o primeiro a sair.
+Para o trabalhador aposentado que foi dispensado, o primeiro passo é entender por quê. Guarde todos os documentos, peça explicações por escrito sempre que possível, procure colegas que passaram pela mesma situação e consulte um advogado trabalhista antes que o prazo prescricional corra. A empresa precisa planejar com critérios técnicos, negociar com o sindicato e abandonar a ideia de que quem se aposenta pode ser o primeiro a sair.
 
-Esta é uma decisão da SDI-1, com votação por maioria, e a divergência dentro do próprio TST mostra que o tema ainda pode evoluir. Mas, por ora, o recado é claro. 
+Esta é uma decisão da SDI-1, com votação por maioria, e a divergência dentro do próprio TST mostra que o tema ainda pode evoluir. Por enquanto, essa é a posição do TST. 
 
 Este texto é informativo e não substitui orientação jurídica. As informações sobre o julgamento vêm de reportagens, e não do acórdão integral.
 
@@ -180,7 +180,7 @@ JURINEWS. TST decide que dispensa em massa de 212 empregados da Casa da Moeda co
 
 TST. Emb-ED-RRAg-00339-71.2018.5.01.0037 (Casa da Moeda do Brasil), SDI-1, relator ministro Augusto César, processo citado nas reportagens.
 
-BRASIL. Constituição da República Federativa do Brasil de 1988, artigos 3º (IV), 7º (XXIX e XXX), 37 (§ 14, incluído pela EC 103/2019) e 230. Disponível em: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+BRASIL. Constituição da República Federativa do Brasil de 1988, artigos 3º (IV), 7º (XXIX e XXX), 37 (parágrafo 14, incluído pela EC 103/2019) e 230. Disponível em: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 
 BRASIL. Lei nº 9.029, de 13 de abril de 1995. Proíbe a exigência de atestados de gravidez e esterilização e outras práticas discriminatórias para efeitos admissionais ou de permanência da relação jurídica de trabalho. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l9029.htm
 
@@ -190,7 +190,7 @@ BRASIL. Lei nº 7.347, de 24 de julho de 1985. Lei da Ação Civil Pública, art
 
 BRASIL. Decreto-Lei nº 5.452, de 1º de maio de 1943. Consolidação das Leis do Trabalho, artigos 453 e 482. Disponível em: https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm
 
-STF. ADI 1.721 e ADI 1.770. Aposentadoria espontânea e extinção do contrato de trabalho (art. 453, § 2º, da CLT).
+STF. ADI 1.721 e ADI 1.770. Aposentadoria espontânea e extinção do contrato de trabalho (art. 453, parágrafo 2º, da CLT).
 
 STF. Tema 638 da repercussão geral. Intervenção sindical prévia na dispensa em massa.
 

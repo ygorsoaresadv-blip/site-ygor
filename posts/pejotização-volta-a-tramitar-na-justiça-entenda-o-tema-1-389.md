@@ -1,5 +1,5 @@
 ---
-titulo: "Pejotização Volta a Tramitar na Justiça: Entenda o Tema 1.389"
+titulo: "Pejotização volta a tramitar na Justiça: entenda o Tema 1.389"
 data: 2026-07-27
 tema: Vínculo
 resumo: STF liberou processos sobre pejotização na 1ª e 2ª instâncias. Entenda o
@@ -24,19 +24,19 @@ Em 18 de junho de 2026, o ministro Gilmar Mendes decidiu retirar essa suspensão
 
 A justificativa apresentada pelo próprio ministro foi o represamento significativo de processos que ficaram parados havia mais de um ano, muitos deles já em fase de instrução, com provas ainda pendentes de produção, ou já prontos para julgamento e travados apenas pela suspensão nacional. Ao liberar a tramitação nessas duas instâncias, o STF permitiu que a instrução processual seja concluída e que os casos sejam efetivamente julgados nas Varas e nos TRTs.
 
-É importante entender o que essa decisão não faz: ela não antecipa o mérito do Tema 1.389, não define critérios de validade para contratos de PJ ou autônomo, e não representa qualquer sinalização sobre qual será o entendimento final do STF. A retomada é estritamente processual, destinada a evitar que processos fiquem indefinidamente parados enquanto se aguarda um julgamento de data ainda incerta.
+Veja o que essa decisão não faz: ela não antecipa o mérito do Tema 1.389, não define critérios de validade para contratos de PJ ou autônomo, e não representa qualquer sinalização sobre qual será o entendimento final do STF. A retomada é estritamente processual, destinada a evitar que processos fiquem indefinidamente parados enquanto se aguarda um julgamento de data ainda incerta.
 
 ### O que acontece depois de julgado pela Vara ou pelo TRT
 
 Aqui está o ponto que mais gera confusão: mesmo com a retomada, os processos não seguem um caminho totalmente livre até o trânsito em julgado. Segundo a própria decisão do STF, uma vez julgados pela Vara do Trabalho e, se houver recurso, pelo Tribunal Regional do Trabalho, os processos voltam a ficar suspensos, aguardando agora o julgamento definitivo da tese de repercussão geral pelo Supremo.
 
-Na prática, isso significa que uma ação sobre pejotização pode, dentro deste novo cenário, ser instruída, ter provas produzidas, ouvir testemunhas e receber sentença em primeira instância, e até ser julgada em recurso ordinário pelo TRT, mas a fase seguinte, o recurso de revista ao TST ou o trânsito em julgado definitivo, continuará represada até que o STF decida o mérito da matéria.
+Na prática, uma ação sobre pejotização pode ter provas, testemunhas e sentença em primeira instância, e até ser julgada em recurso ordinário pelo TRT. A fase seguinte, o recurso de revista ao TST ou o trânsito em julgado definitivo, continua parada até o STF decidir o mérito.
 
 ### Nem todo processo que fala em "PJ" entra automaticamente na suspensão
 
 Um detalhe técnico relevante, que já gerou decisões específicas do próprio STF, é que o Tema 1.389 não se aplica a qualquer ação que mencione contratação por pessoa jurídica. A controvérsia que autoriza a suspensão precisa envolver, especificamente, a discussão sobre fraude ou licitude de um contrato civil ou comercial formalizado entre as partes.
 
-Um exemplo concreto disso ocorreu num caso analisado pelo próprio STF envolvendo uma vara do trabalho de Goiás: o Tribunal manteve a decisão do juízo de origem que recusou suspender um processo, por entender que ali não se discutia a validade de um contrato de prestação de serviços, e sim a simples verificação de que estavam presentes os requisitos clássicos da relação de emprego entre pessoa física e empresa, sem qualquer menção à pejotização propriamente dita. Ou seja, quando o caso trata do reconhecimento comum de vínculo empregatício, sem um contrato civil de PJ ou autônomo em disputa, a suspensão do Tema 1.389 simplesmente não se aplica, e o processo segue seu curso normal.
+Um exemplo concreto disso ocorreu num caso analisado pelo próprio STF envolvendo uma vara do trabalho de Goiás: o Tribunal manteve a decisão do juízo de origem que recusou suspender um processo, por entender que ali não se discutia a validade de um contrato de prestação de serviços, e sim a simples verificação de que estavam presentes os requisitos clássicos da relação de emprego entre pessoa física e empresa, sem qualquer menção à pejotização propriamente dita. Quando o caso trata do reconhecimento comum de vínculo de emprego, sem um contrato de PJ ou autônomo em disputa, a suspensão do Tema 1.389 não se aplica, e o processo segue seu curso normal.
 
 ### O que isso significa, na prática, para quem tem processo parado
 
@@ -56,13 +56,13 @@ Não. A decisão de junho de 2026 tratou apenas da retomada processual nas inst�
 Não necessariamente. A suspensão do Tema 1.389 se aplica a casos que discutem especificamente a licitude ou fraude de um contrato civil ou comercial de prestação de serviços. Ações que discutem apenas o reconhecimento comum de vínculo empregatício, sem esse contrato em disputa, podem não se enquadrar na suspensão.
 
 **Processos no TST também voltaram a tramitar?**
-Não. A retirada da suspensão vale apenas para a primeira e a segunda instâncias, ou seja, Varas do Trabalho e Tribunais Regionais do Trabalho. No TST, os processos sobre o tema continuam suspensos.
+Não. A retirada da suspensão vale apenas para a primeira e a segunda instâncias: Varas do Trabalho e Tribunais Regionais do Trabalho. No TST, os processos sobre o tema continuam suspensos.
 
 **Vale a pena entrar com uma ação sobre pejotização agora, mesmo com o tema ainda pendente no STF?**
-A avaliação depende do caso concreto. A ação pode tramitar normalmente até a instância recursal, mas o desfecho definitivo, em última análise, dependerá da tese que o STF fixar no Tema 1.389.
+A avaliação depende do caso concreto. A ação pode tramitar normalmente até a instância recursal, mas o desfecho definitivo depende da tese que o STF fixar no Tema 1.389.
 
 ### O que fazer se seu caso envolve contratação como PJ ou autônomo
 
 Se você tem uma ação parada discutindo se sua contratação como PJ escondia uma relação de emprego, é hora de retomar contato com seu advogado, atualizar documentos e se preparar para a possibilidade de audiências e movimentações processuais nos próximos meses. Reunir provas de subordinação, pessoalidade e habitualidade continua sendo o caminho central para sustentar esse tipo de pedido, independentemente da tese que o STF venha a fixar no futuro.
 
-Se você ainda não entrou com ação e está numa relação de trabalho que parece emprego disfarçado de contrato de PJ, vale conversar com um advogado trabalhista para entender como esse cenário de retomada parcial afeta seu caso específico.
+Se você ainda não entrou com ação e está numa relação de trabalho que parece emprego disfarçado de contrato de PJ, converse com um advogado trabalhista para entender como a retomada parcial afeta o seu caso.

@@ -1,5 +1,5 @@
 ---
-titulo: "Freio com Defeito e Ordem para Seguir Viagem: TST Reconhece Dano"
+titulo: "Freio com defeito e ordem para seguir viagem: TST reconhece dano"
 data: 2026-09-07
 tema: Saúde e segurança
 resumo: TST condena transportadora após motorista avisar sobre freio com defeito
@@ -31,21 +31,21 @@ Tanto o juízo de primeiro grau quanto o Tribunal Regional do Trabalho da 15ª R
 
 O caso chegou à Sexta Turma do Tribunal Superior do Trabalho por meio de recurso de revista do motorista, e o relator, ministro Fabrício Coelho Bezerra, reformou o entendimento das instâncias anteriores. Para o relator, o trabalhador foi exposto a risco de acidente ao ser obrigado a continuar dirigindo o veículo com defeito identificado no sistema de freio, e essa exposição, por si só, já configura dano moral.
 
-O ponto central da decisão está justamente aqui: não é necessário comprovar acidente, lesão física ou sofrimento psicológico específico para que o dano moral seja reconhecido nesse tipo de situação. Basta a exposição indevida ao risco. A Sexta Turma foi unânime ao considerar que a omissão da empresa, ao ignorar o alerta do motorista e determinar que a viagem continuasse, configurou negligência suficiente para caracterizar o dano, independentemente de qualquer consequência física ter ou não se concretizado ao longo do trajeto.
+O ponto central da decisão é este: não é necessário comprovar acidente, lesão física ou sofrimento psicológico específico para que o dano moral seja reconhecido nesse tipo de situação. Basta a exposição indevida ao risco. A Sexta Turma foi unânime ao considerar que a omissão da empresa, ao ignorar o alerta do motorista e determinar que a viagem continuasse, configurou negligência suficiente para caracterizar o dano, independentemente de qualquer consequência física ter ou não se concretizado ao longo do trajeto.
 
 Com esse entendimento, a Turma restabeleceu a condenação e fixou a indenização em R$ 10 mil a ser paga pela transportadora ao motorista.
 
 ## Por que essa lógica faz sentido juridicamente
 
-Essa decisão dialoga com um princípio já consolidado na jurisprudência trabalhista: o de que a obrigação do empregador de zelar pela segurança do trabalhador não se limita a reparar danos já ocorridos, ela existe justamente para prevenir que esses danos aconteçam. O artigo 157 da CLT determina que cabe às empresas cumprir as normas de segurança e medicina do trabalho e instruir os empregados quanto às precauções a tomar no sentido de evitar acidentes.
+Essa decisão dialoga com um princípio já consolidado na jurisprudência trabalhista: o de que a obrigação do empregador de zelar pela segurança do trabalhador não se limita a reparar danos já ocorridos, ela existe para prevenir que esses danos aconteçam. O artigo 157 da CLT determina que cabe às empresas cumprir as normas de segurança e medicina do trabalho e instruir os empregados quanto às precauções a tomar no sentido de evitar acidentes.
 
 Quando a empresa toma conhecimento de um risco concreto, como um defeito grave no sistema de freios de um caminhão em plena rodovia, e opta por não interromper a atividade, ela assume conscientemente esse risco pelo trabalhador, e não por si mesma. Exigir que o dano físico já tenha se materializado para só então reconhecer responsabilidade criaria um incentivo perverso: a empresa só seria penalizada se o acidente de fato acontecesse, e ficaria isenta sempre que, por sorte, nada de grave ocorresse durante a exposição ao risco.
 
 ## O que essa decisão sinaliza para o setor de transporte de cargas
 
-Para transportadoras e empresas que operam frotas, o recado prático dessa decisão é direto: relatos de defeitos mecânicos que comprometam a segurança do veículo, especialmente sistemas críticos como freios, precisam ser tratados com prioridade máxima, e não como obstáculo ao cumprimento de prazos de entrega. A alegação de que o veículo "estava carregado" e por isso a viagem deveria continuar mesmo assim é, à luz dessa decisão, insuficiente para afastar a responsabilidade da empresa.
+Para transportadoras e empresas com frota, a decisão tem uma consequência direta: relatos de defeitos mecânicos que comprometam a segurança do veículo, especialmente sistemas críticos como freios, precisam ser tratados com prioridade máxima, e não como obstáculo ao cumprimento de prazos de entrega. A alegação de que o veículo "estava carregado" e por isso a viagem deveria continuar mesmo assim é, à luz dessa decisão, insuficiente para afastar a responsabilidade da empresa.
 
-Também vale destacar que a tentativa frustrada do motorista de contatar o gerenciador de riscos da empresa, sem resposta, reforça o quadro de omissão organizacional identificado pelo TST. Empresas que possuem canais formais de gerenciamento de risco precisam garantir que esses canais funcionem de fato, sob pena de a própria existência formal do canal, sem funcionamento efetivo, ser usada como evidência da falha na gestão de segurança.
+O motorista também tentou falar com o gerenciador de riscos da empresa e não teve resposta, o que pesou no quadro de omissão organizacional identificado pelo TST. Empresas que possuem canais formais de gerenciamento de risco precisam garantir que esses canais funcionem, sob pena de a própria existência formal do canal, sem funcionamento efetivo, ser usada como evidência da falha na gestão de segurança.
 
 ## Perguntas frequentes
 
